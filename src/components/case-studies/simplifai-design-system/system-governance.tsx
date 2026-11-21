@@ -12,23 +12,23 @@ const metrics = [
         border: "border-emerald-200",
         value: "+20%",
         label: "Client satisfaction",
-        sub: "Through visual consistency alone across 50+ product screens.",
+        sub: "CSAT over the rollout period across 50+ product screens. One input among several, not the sole cause.",
     },
     {
         icon: Clock,
         color: "text-blue-600",
         bg: "bg-blue-50",
         border: "border-blue-200",
-        value: "3wks → 5d",
-        label: "Review cycle time",
-        sub: "Standardized tokens eliminated redundant design debates.",
+        value: "0",
+        label: "Hard forks across 5 teams",
+        sub: "No team kept a local copy of a component. One library, one source of truth.",
     },
     {
         icon: LayoutGrid,
         color: "text-indigo-600",
         bg: "bg-indigo-50",
         border: "border-indigo-200",
-        value: "0 → 120+",
+        value: "0 → 28",
         label: "Reusable components",
         sub: "Built from scratch to cover every AI-native surface.",
     },
@@ -37,8 +37,8 @@ const metrics = [
         color: "text-purple-600",
         bg: "bg-purple-50",
         border: "border-purple-200",
-        value: "5 designers",
-        label: "Team led & mentored",
+        value: "5 teams",
+        label: "Aligned on one library",
         sub: "Cross-functional alignment from product to engineering.",
     },
 ];
@@ -48,7 +48,7 @@ const workflowSteps = [
     { label: "Style Dictionary", detail: "Transforms to CSS, JS, iOS, Android" },
     { label: "Auto-generated PR", detail: "Pushed to github.com/simplifai/ui" },
     { label: "CI Review", detail: "Automated visual regression tests pass" },
-    { label: "Production merge", detail: "All 120+ components updated instantly" },
+    { label: "Production merge", detail: "All 28 components updated instantly" },
 ];
 
 function MetricCard({ icon: Icon, color, bg, border, value, label, sub, delay }: typeof metrics[0] & { delay: number }) {
@@ -131,7 +131,7 @@ export function SystemGovernance() {
                         </div>
                         <div>
                             <h3 className="text-xl font-black text-zinc-900">The "Sync" Workflow</h3>
-                            <p className="text-sm text-zinc-400 mt-0.5">Bidirectional Figma ↔ React handoff, automated end-to-end</p>
+                            <p className="text-sm text-zinc-500 mt-0.5">Bidirectional Figma ↔ React handoff, automated end-to-end</p>
                         </div>
                     </div>
 
@@ -152,7 +152,7 @@ export function SystemGovernance() {
                                     </div>
                                     <div>
                                         <div className="text-sm font-bold text-zinc-800">{step.label}</div>
-                                        <div className="text-xs text-zinc-400 mt-0.5">{step.detail}</div>
+                                        <div className="text-xs text-zinc-500 mt-0.5">{step.detail}</div>
                                     </div>
                                 </motion.div>
                             ))}
@@ -208,7 +208,7 @@ export function SystemGovernance() {
                         {[
                             { label: "Time to adopt", value: "< 1 sprint", desc: "For new devs to be productive" },
                             { label: "Visual regression", value: "0 regressions", desc: "Across 6 months post-launch" },
-                            { label: "Dev velocity", value: "+42%", desc: "Faster UI build time — measured vs. pre-system sprint velocity (avg over 4 sprints)" },
+                            { label: "Component reuse", value: "28 / 28", desc: "Every component sourced from the library, no team-local rebuilds" },
                         ].map((stat, i) => (
                             <motion.div
                                 key={stat.label}
@@ -219,7 +219,7 @@ export function SystemGovernance() {
                             >
                                 <div className="text-xl font-black text-zinc-900">{stat.value}</div>
                                 <div className="text-xs font-bold text-zinc-500 mt-1">{stat.label}</div>
-                                <div className="text-xs text-zinc-400 mt-0.5">{stat.desc}</div>
+                                <div className="text-xs text-zinc-500 mt-0.5">{stat.desc}</div>
                             </motion.div>
                         ))}
                     </div>

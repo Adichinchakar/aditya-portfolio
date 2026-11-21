@@ -51,7 +51,7 @@ export function PatientHome() {
                             <div key={item.name} className={`flex items-center justify-between px-3 py-2.5 rounded-lg mb-1 cursor-pointer transition-colors ${item.active ? "bg-blue-50 text-blue-700 font-bold" : "text-slate-600 hover:bg-slate-100 font-medium"}`}>
                                 <div className="flex items-center gap-3">
                                     <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                                        {item.icon.split(' M').map((d, i) => <path key={i} d={d.trim()} />)}
+                                        <path d={item.icon} />
                                     </svg>
                                     <span className="text-[13px]">{item.name}</span>
                                 </div>
@@ -212,7 +212,8 @@ export function MedSecureUI() {
                     transition={{ delay: 0.1, duration: 0.5 }}
                 >
                     <div className="relative w-full overflow-x-auto pb-6 -mx-6 px-6 sm:mx-0 sm:px-0">
-                        <div className="min-w-[900px]">
+                        {/* Decorative replica — see note in medsecure/hero.tsx. */}
+                        <div inert aria-hidden="true" className="min-w-[900px]">
                             <PatientHome />
                         </div>
                     </div>

@@ -161,7 +161,7 @@ export function CommandMenu() {
                                         Infosys × Imagine Learning
                                     </Command.Item>
                                     <Command.Item 
-                                        onSelect={() => runCommand(() => router.push("/work/nexus-banking"))}
+                                        onSelect={() => runCommand(() => router.push("/work/aulys-code"))}
                                         className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
                                     >
                                         <ExternalLink className="w-4 h-4 text-zinc-400 group-data-[selected=true]:text-zinc-600 transition-colors" />

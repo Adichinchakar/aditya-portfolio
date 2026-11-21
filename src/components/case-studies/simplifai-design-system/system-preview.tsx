@@ -57,12 +57,12 @@ export function SystemPreview() {
                                 <div className="min-w-0">
                                     <div className="text-xs font-bold text-zinc-800">{t.label}</div>
                                     <div className="text-[10px] font-mono text-zinc-500 truncate">{t.name.split(".").slice(1).join(".")}</div>
-                                    <div className="text-[10px] font-mono text-zinc-400">{t.hex}</div>
+                                    <div className="text-[10px] font-mono text-zinc-500">{t.hex}</div>
                                 </div>
                             </div>
                         ))}
                     </div>
-                    <div className="mt-4 pt-4 border-t border-zinc-100 text-[11px] text-zinc-400 font-mono">
+                    <div className="mt-4 pt-4 border-t border-zinc-100 text-[11px] text-zinc-500 font-mono">
                         42 tokens across 6 categories · Figma Variables + CSS custom properties + Tailwind config
                     </div>
                 </div>
@@ -77,7 +77,7 @@ export function SystemPreview() {
             >
                 <p className="text-xs font-mono font-bold text-blue-600 uppercase tracking-[0.2em] mb-3">Type Scale</p>
                 <div className="bg-white rounded-2xl border border-zinc-200 shadow-sm overflow-hidden">
-                    <div className="grid grid-cols-4 text-[10px] font-bold text-zinc-400 uppercase tracking-wider border-b border-zinc-100 px-5 py-2.5">
+                    <div className="grid grid-cols-4 text-[10px] font-bold text-zinc-500 uppercase tracking-wider border-b border-zinc-100 px-5 py-2.5">
                         <div>Style</div>
                         <div>Size / REM</div>
                         <div>Weight</div>
@@ -141,7 +141,7 @@ export function SystemPreview() {
                         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
                             {inputStates.map((s) => (
                                 <div key={s.label}>
-                                    <div className="text-[10px] text-zinc-400 mb-1">{s.label}</div>
+                                    <div className="text-[10px] text-zinc-500 mb-1">{s.label}</div>
                                     <div
                                         className="rounded-lg px-3 py-2 text-xs"
                                         style={{
@@ -183,8 +183,8 @@ export function SystemPreview() {
                         </div>
                     </div>
 
-                    <div className="pt-2 border-t border-zinc-100 text-[11px] text-zinc-400 font-mono">
-                        28 components · Atomic design structure · Auto-layout + tokenized · 42% dev iteration improvement
+                    <div className="pt-2 border-t border-zinc-100 text-[11px] text-zinc-500 font-mono">
+                        28 components · Atomic design structure · Auto-layout + tokenized · CI-synced tokens
                     </div>
                 </div>
             </motion.div>

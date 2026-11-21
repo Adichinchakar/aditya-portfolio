@@ -16,7 +16,7 @@ export default function AiMatchEnginePage() {
             </div>
 
             <CaseStudyTldr
-                hook="I built a fully functional Multi-Agent AI system directly into my portfolio. It reads job descriptions and rigorously debates whether my skills match the role."
+                hook="I built a fully functional Multi-Agent AI system directly into my portfolio. One agent drafts the match against my case studies, a second reviews the draft for specific evidence, and the Analyzer gets one pass to revise."
                 stats={[
                     { value: "Dual", label: "Agent Architecture" },
                     { value: "<15s", label: "Analysis Time" },
@@ -40,11 +40,11 @@ export default function AiMatchEnginePage() {
                     className="mb-32"
                 >
                     <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-8 text-zinc-900">
-                        The 6-Second Problem
+                        The matching problem
                     </h2>
                     <div className="prose prose-zinc prose-lg max-w-3xl">
                         <p>
-                            Recruiters spend an average of 6 seconds scanning a portfolio. In that time, they are pattern-matching against a specific Job Description (JD). If they don't see the exact keywords they are looking for, they bounce.
+                            A reviewer opening my portfolio is pattern-matching it against a specific job description, and nothing on the page does that matching for them. A design systems role and an AI product role want different evidence from the same nine years, and a static case study index makes them hunt for it.
                         </p>
                         <p>
                             But as a Senior Product Designer with deep technical expertise in AI and Design Systems, my background doesn't fit neatly into a standard template. I needed a way to instantly prove alignment to the right teams, while gracefully filtering out the wrong ones.
@@ -88,7 +88,7 @@ export default function AiMatchEnginePage() {
                     </h2>
                     <div className="prose prose-zinc prose-lg max-w-3xl mb-12">
                         <p>
-                            If an AI just says "100% Match!" to everything, it loses all credibility. To prevent LLM sycophancy, I implemented a strict <strong>Analyzer-Critic</strong> workflow.
+                            If an AI just says "100% Match!" to everything, it loses all credibility. To prevent LLM sycophancy, I split the work across an <strong>Analyzer</strong> and a <strong>Critic</strong>.
                         </p>
                     </div>
 
@@ -106,7 +106,7 @@ export default function AiMatchEnginePage() {
                         <div className="col-span-1 bg-amber-50/50 border border-amber-100 p-8 rounded-3xl">
                             <Zap className="w-8 h-8 text-amber-500 mb-4" />
                             <h3 className="text-xl font-bold text-zinc-900 mb-2">Server-Sent Events</h3>
-                            <p className="text-zinc-600">Streaming text generation via Next.js Edge Functions to keep the UI instantly responsive.</p>
+                            <p className="text-zinc-600">The route returns a ReadableStream as text/event-stream, so each agent step reaches the UI as it happens instead of after the whole run.</p>
                         </div>
                         <div className="col-span-1 md:col-span-2 bg-emerald-50/50 border border-emerald-100 p-8 rounded-3xl">
                             <Database className="w-8 h-8 text-emerald-500 mb-4" />
@@ -116,7 +116,7 @@ export default function AiMatchEnginePage() {
                     </div>
                 </motion.section>
 
-                {/* 4. Designing for AI Failure */}
+                {/* 4. Where it breaks */}
                 <motion.section
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -124,32 +124,17 @@ export default function AiMatchEnginePage() {
                     className="mb-32"
                 >
                     <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-8 text-zinc-900">
-                        Designing for AI Failure
+                        Where it breaks
                     </h2>
                     <div className="prose prose-zinc prose-lg max-w-3xl mb-12">
                         <p>
-                            AI is probabilistic—meaning hallucinations and edge cases are inevitable. I design for failure states first.
-                            The Engine includes a strict <strong>Confidence Threshold (95%)</strong>. If the Critic agent detects ambiguity or the score falls below the threshold, the system gracefully degrades to a Human-in-the-Loop (HITL) fallback: <em>"This JD is complex. Let's schedule a call to clarify."</em>
+                            Agent B is a quality gate, not a guarantee. It returns a plain verdict — valid or not, plus written feedback — and the Analyzer gets exactly one chance to revise against that critique. If the second draft still fails, the engine ships it anyway rather than leaving the reviewer with an error screen.
                         </p>
-                    </div>
-                </motion.section>
-
-                {/* 5. The Data Flywheel */}
-                <motion.section
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, margin: "-100px" }}
-                    className="mb-32"
-                >
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-8 text-zinc-900">
-                        The Data Flywheel
-                    </h2>
-                    <div className="prose prose-zinc prose-lg max-w-3xl">
                         <p>
-                            A true enterprise AI product gets better with use. I built a data architecture that captures implicit and explicit feedback. When recruiters provide a "Thumbs Up/Down" on the generated match synthesis, that signal is written back to Supabase. This creates a <strong>Data Flywheel</strong>, allowing me to fine-tune the system's accuracy over time while simultaneously tracking market demand for my skills.
+                            That is a deliberate trade and it has a real cost: a weak analysis can reach the page. I took it because a portfolio tool that sometimes returns a mediocre answer is more useful than one that sometimes returns nothing, and because the alternative — a confidence score I would have had to invent — would have been a number with no measurement behind it.
                         </p>
-                        <p className="text-sm text-zinc-500 italic mt-4">
-                            * Note on Multimodal Readiness: The entire agentic backend is decoupled from the Next.js frontend, meaning this engine is ready to plug into Voice (e.g. OpenAI Realtime API) or ambient interfaces when the time comes.
+                        <p>
+                            The honest version of this architecture is one retry and a known failure mode, not a threshold. If I were building it for a client rather than for myself, the next step is a held-out set of scored job descriptions to calibrate against, so the gate could be tuned instead of trusted.
                         </p>
                     </div>
                 </motion.section>
@@ -165,10 +150,10 @@ export default function AiMatchEnginePage() {
                         
                         <Bot className="w-12 h-12 text-indigo-400 mx-auto mb-6 relative z-10" />
                         <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6 text-white relative z-10">
-                            A Self-Qualifying Portfolio
+                            What it actually does
                         </h2>
                         <p className="text-xl text-zinc-400 max-w-2xl mx-auto mb-10 relative z-10">
-                            The portfolio is no longer just a static document. It is a live SaaS tool that actively qualifies incoming opportunities, saving time for both recruiters and myself.
+                            It answers one question a static case study index cannot: does this specific job description line up with what I have actually built. The output is a match score, named strengths, and named gaps — including the gaps that count against me.
                         </p>
                     </div>
                 </motion.section>

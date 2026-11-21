@@ -141,7 +141,7 @@ const posts: Post[] = [
     },
     {
         slug: "design-systems-are-products",
-        title: "Design Systems Are Products: How We Cut Dev Cycles by 42%",
+        title: "Design Systems Are Products, Not Deliverables",
         excerpt: "Most design systems fail because they're treated as deliverables, not products with users, roadmaps, and adoption metrics. Here's the systems-thinking approach I used at Simplifai — semantic tokens, API contracts, and a two-pizza team rule.",
         date: "Dec 2024",
         readTime: "9 min",
@@ -153,7 +153,7 @@ const posts: Post[] = [
             },
             {
                 type: "p",
-                content: "I've seen this pattern twice. The third time I built a design system — at Simplifai — I decided to treat it as a product, not a deliverable. That meant users, roadmaps, adoption metrics, release cycles, and a support process. It worked. We cut dev cycles by 42% over the following two quarters.",
+                content: "I've seen this pattern twice. The third time I built a design system — at Simplifai — I decided to treat it as a product, not a deliverable. That meant users, roadmaps, adoption metrics, release cycles, and a support process. It worked — teams stopped rebuilding what already existed, and handoff got shorter over the following two quarters.",
             },
             {
                 type: "h2",
@@ -222,11 +222,11 @@ const posts: Post[] = [
             },
             {
                 type: "h2",
-                content: "Where the 42% Came From",
+                content: "What Actually Got Faster",
             },
             {
                 type: "p",
-                content: "Before the system, our Figma-to-code handoff took an average of 11 working days for a medium-complexity feature (3–5 screens, 10–20 components). After 6 months with the new system, that dropped to 6.4 days. We measured this by tracking Jira ticket cycle times for UI implementation tasks across 8 feature releases, before and after system adoption.",
+                content: "I want to be careful here, because this is where design system write-ups usually reach for a number. Handoff for a medium-complexity feature — three to five screens, ten to twenty components — clearly got shorter over the six months after adoption. But I never set up a clean before-and-after measurement: no fixed baseline, no controlled comparison, and the team composition changed over the same period. Any percentage I quoted would be a guess wearing a lab coat. What I can describe is the mechanism, which is the part that transfers to your team anyway.",
             },
             {
                 type: "ul",

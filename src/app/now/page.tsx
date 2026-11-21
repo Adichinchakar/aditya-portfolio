@@ -57,7 +57,7 @@ export default function NowPage() {
                             <div>
                                 <h2 className="text-lg font-bold text-zinc-900 mb-2">Career Focus</h2>
                                 <p className="text-zinc-600 leading-relaxed mb-4">
-                                                                    I am actively interviewing for my next big role. I can start immediately after August 2026 — conversations should start now.
+                                                                    I am a Senior Product Designer at Infosys, working on GenAI tooling for education. Alongside that I am studying for the IAAP CPACC certification — formalising the accessibility work I have been doing in practice through Aulys and the WCAG 2.2 tooling I build.
                                                                 </p>
                                 <ul className="list-disc list-inside text-zinc-600 space-y-1.5 marker:text-zinc-400">
                                     <li>Targeting <strong className="text-zinc-900">Founding Designer</strong>, <strong className="text-zinc-900">Staff Product Designer</strong>, <strong className="text-zinc-900">Lead Product Designer</strong>, or <strong className="text-zinc-900">Senior Product Designer</strong> positions.</li>

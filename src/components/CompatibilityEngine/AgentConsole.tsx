@@ -91,11 +91,11 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
           </div>
           <div>
             <h3 className="text-sm font-bold text-zinc-900">AI Analysis in Progress</h3>
-            <p className="text-[10px] font-mono text-zinc-400 mt-0.5">Multi-agent · NVIDIA NIM Orchestrator</p>
+            <p className="text-[10px] font-mono text-zinc-500 mt-0.5">Multi-agent · NVIDIA NIM Orchestrator</p>
           </div>
         </div>
         <div className="flex items-center gap-3">
-          <div className="flex items-center gap-1.5 text-zinc-400">
+          <div className="flex items-center gap-1.5 text-zinc-500">
             <Clock aria-hidden="true" className="w-3.5 h-3.5" />
             <span className="text-xs font-mono tabular-nums">{formatElapsed(elapsed)}</span>
           </div>
@@ -125,7 +125,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
                     isDone ? 'bg-indigo-500' : isActive ? 'bg-indigo-400/60 animate-pulse' : 'bg-zinc-200'
                   }`} />
                   <span className={`text-[9px] font-mono font-bold uppercase tracking-wider text-center whitespace-nowrap transition-colors duration-300 ${
-                    isDone ? 'text-indigo-500' : isActive ? 'text-zinc-700' : 'text-zinc-300'
+                    isDone ? 'text-indigo-500' : isActive ? 'text-zinc-700' : 'text-zinc-500'
                   }`}>
                     {stage}
                   </span>
@@ -153,7 +153,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
         }`}>
           <div className="flex items-center justify-between mb-2.5">
             <div className="flex items-center gap-2">
-              <Terminal aria-hidden="true" className={`w-3.5 h-3.5 ${agents.a.state === 'active' ? 'text-indigo-500' : 'text-zinc-400'}`} />
+              <Terminal aria-hidden="true" className={`w-3.5 h-3.5 ${agents.a.state === 'active' ? 'text-indigo-500' : 'text-zinc-500'}`} />
               <span className={`text-[10px] font-mono font-bold uppercase tracking-wider ${agents.a.state === 'active' ? 'text-indigo-700' : 'text-zinc-500'}`}>
                 Agent A · Analyzer
               </span>
@@ -173,14 +173,14 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
           </p>
           <div className="mt-2.5 flex items-center justify-between">
             <div className={`text-[9px] font-mono font-bold uppercase tracking-wider ${
-              agents.a.state === 'active' ? 'text-indigo-500' : agents.a.state === 'done' ? 'text-emerald-500' : 'text-zinc-300'
+              agents.a.state === 'active' ? 'text-indigo-500' : agents.a.state === 'done' ? 'text-emerald-500' : 'text-zinc-500'
             }`}>
               {agents.a.label}
             </div>
             <div className={`text-[8px] font-mono font-bold uppercase tracking-wider px-1.5 py-0.5 rounded-sm ${
-              agents.a.state === 'done' ? 'bg-emerald-100/50 text-emerald-600' : 'bg-zinc-100 text-zinc-400'
+              agents.a.state === 'done' ? 'bg-emerald-100/50 text-emerald-600' : 'bg-zinc-100 text-zinc-500'
             }`}>
-              Conf: &gt;95%
+              {agents.a.state === 'active' ? 'Running' : agents.a.state === 'done' ? 'Done' : 'Idle'}
             </div>
           </div>
         </div>
@@ -195,7 +195,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
         }`}>
           <div className="flex items-center justify-between mb-2.5">
             <div className="flex items-center gap-2">
-              <Cpu aria-hidden="true" className={`w-3.5 h-3.5 ${agents.b.state === 'active' ? 'text-violet-500' : 'text-zinc-400'}`} />
+              <Cpu aria-hidden="true" className={`w-3.5 h-3.5 ${agents.b.state === 'active' ? 'text-violet-500' : 'text-zinc-500'}`} />
               <span className={`text-[10px] font-mono font-bold uppercase tracking-wider ${agents.b.state === 'active' ? 'text-violet-700' : 'text-zinc-500'}`}>
                 Agent B · Critic
               </span>
@@ -215,14 +215,14 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
           </p>
           <div className="mt-2.5 flex items-center justify-between">
             <div className={`text-[9px] font-mono font-bold uppercase tracking-wider ${
-              agents.b.state === 'active' ? 'text-violet-500' : agents.b.state === 'done' ? 'text-emerald-500' : 'text-zinc-300'
+              agents.b.state === 'active' ? 'text-violet-500' : agents.b.state === 'done' ? 'text-emerald-500' : 'text-zinc-500'
             }`}>
               {agents.b.label}
             </div>
             <div className={`text-[8px] font-mono font-bold uppercase tracking-wider px-1.5 py-0.5 rounded-sm ${
-              agents.b.state === 'active' ? 'bg-rose-100/50 text-rose-600' : 'bg-zinc-100 text-zinc-400'
+              agents.b.state === 'active' ? 'bg-rose-100/50 text-rose-600' : 'bg-zinc-100 text-zinc-500'
             }`}>
-              HITL Fallback: Ready
+              {agents.b.state === 'active' ? 'Reviewing' : agents.b.state === 'done' ? 'Done' : 'Idle'}
             </div>
           </div>
         </div>
@@ -249,7 +249,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
               >
                 <div className="mt-0.5 shrink-0">{getIconForLog(log.message)}</div>
                 <div className={`flex-1 font-mono text-xs leading-relaxed ${isLatest ? 'text-zinc-800 font-medium' : 'text-zinc-500'}`}>
-                  <span className="mr-2 text-zinc-300 select-none tabular-nums">{log.ts}</span>
+                  <span className="mr-2 text-zinc-500 select-none tabular-nums">{log.ts}</span>
                   {log.message}
                   {isLatest && (
                     <m.span

@@ -26,22 +26,22 @@ Senior Product Designer and Design Engineer. Has operated as Founding Designer (
 Solo-built. AI-directed development with 30 beta users. Scans 500 Figma layers in under 10 seconds. Achieves WCAG 2.2 AAA compliance. Built end-to-end: designed, coded, shipped. Addresses $250K+ ADA compliance risk.
 
 ### Simplifai Workflow Engine — Enterprise AI SaaS (Lead Product Designer)
-Redesigned end-to-end product experience for enterprise AI workflow builder. Before state: 5+ support tickets/week, 3-day onboarding. After: 73% increase in workflow completion rate, 40% efficiency gain. Led design across 3 product squads, collaborated directly with PMs on quarterly roadmap.
+Redesigned end-to-end product experience for enterprise AI workflow builder. After the redesign, workflow completion rate rose 73% (product analytics, one quarter). Failure diagnosis moved from a developer task to an ops task. Led design across 3 product squads, collaborated directly with PMs on quarterly roadmap.
 
 ### Simplifai Design System (Design Systems Lead)
-Built from scratch for 5 product teams, adopted by 50+ engineers. Reduced frontend engineering time by 40%. Defined token architecture, component governance, and contribution model.
+Built from scratch for 5 product teams. 28 components on a semantic token architecture, with a Figma-to-React sync pipeline and no hard forks. Defined token architecture, component governance, and contribution model.
 
 ### TalentBridge — Infosys Enterprise AI Workbench (Senior Product Designer)
-Led 0-to-1 design of an AI workbench for data scientists. Built component library from scratch. Adopted by 500+ data scientists. Designed for 4 distinct user personas (data scientist, ML engineer, business analyst, admin).
+Led 0-to-1 design of an AI workbench for data scientists. Built component library from scratch. Designed for 4 distinct user personas (data scientist, ML engineer, business analyst, admin).
 
 ### Aulys Code — VS Code Extension (Design Engineer)
 Real-time WCAG violation detection inline as developers type. Shipped as production VS Code extension.
 
 ### MedSecure — Healthcare Mobile App (UX/UI Designer)
-Reduced patient enrollment failure from 30% to under 4%. Designed for high-stakes, low-literacy users across farmer and urban professional segments.
+Concept project, not deployed. V1 enrollment depended on OTP delivery and failed for rural users on low-bandwidth networks; a QR-scan fallback via PHC kiosks fixed it in prototype testing. Designed for high-stakes, low-literacy users across farmer and urban professional segments.
 
 ### AI Match Engine — Multi-agent Portfolio Tool (Design Engineer)
-Built a live multi-agent AI system (NVIDIA NIM → Groq) into this portfolio. SSE streaming, Supabase persistence, agent critic loop. Demonstrates ability to ship real AI products.
+Built a live multi-agent AI system (Groq, with a Gemini fallback) into this portfolio. SSE streaming, Supabase persistence, agent critic loop. Demonstrates ability to ship real AI products.
 
 ## Tools & Stack
 Figma (expert), Framer, React/Next.js (production-level), TypeScript, Supabase, Python (AI integrations), Storybook, Playwright

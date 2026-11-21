@@ -34,7 +34,7 @@ const glanceCards = [
         id: "timeline",
         icon: Clock,
         iconBg: "bg-blue-500/10",
-        iconColor: "text-blue-500",
+        iconColor: "text-blue-700",
         spotlight: "rgba(59, 130, 246, 0.10)",
         hoverBorder: "hover:border-blue-300/50",
         label: "Timeline & Scope",
@@ -81,8 +81,8 @@ export default function SimplifaiPage() {
                 hook="When an automation fails at 2am, who does the ops manager call — and what do they even look at? I redesigned Simplifai so the answer stopped being 'a developer.'"
                 stats={[
                     { value: "73%", label: "workflow completion rate" },
-                    { value: "42%", label: "faster dev cycles" },
-                    { value: "5+", label: "enterprise clients shipped" },
+                    { value: "$1.2M", label: "pipeline, sales-attributed" },
+                    { value: "8", label: "enterprise clients interviewed" },
                 ]}
                 contribution="led product design end-to-end — research, workflow redesign, and rollout with engineering."
                 role="Product Design & UX Lead"
@@ -156,7 +156,7 @@ export default function SimplifaiPage() {
                             {
                                 num: "04",
                                 heading: "Established the first design system",
-                                body: "Built Simplifai's component library from nothing — semantic tokens, contribution rules, a 2-day workshop to drive adoption. Dev cycles got 42% faster.",
+                                body: "Built Simplifai's component library from nothing — semantic tokens, contribution rules, a 2-day workshop to drive adoption. 28 components, adopted by 5 teams with no hard forks.",
                                 color: "text-amber-600",
                                 bg: "bg-amber-50",
                             },
@@ -231,7 +231,7 @@ export default function SimplifaiPage() {
                         >
                             <div className="flex items-start gap-4">
                                 <div className="w-10 h-10 rounded-2xl flex items-center justify-center shrink-0 bg-blue-500/10">
-                                    <Lightbulb className="w-5 h-5 text-blue-500" />
+                                    <Lightbulb className="w-5 h-5 text-blue-700" />
                                 </div>
                                 <div>
                                     <h3 className="text-lg font-bold text-zinc-900 mb-3">If I started over: involve engineers earlier in IA decisions</h3>

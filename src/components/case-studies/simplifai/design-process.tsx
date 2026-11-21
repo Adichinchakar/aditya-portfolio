@@ -12,7 +12,7 @@ const steps = [
         num: "01",
         icon: Search,
         title: "Research",
-        tagline: "100+ user interviews & contextual inquiries",
+        tagline: "Interviews & contextual inquiries across 8 enterprise clients",
         description:
             "Embedded within the Simplifai team for 3 weeks, interviewing operations leads across 8 enterprise clients. Uncovered the core tension: users needed power without complexity.",
         tags: ["User Interviews", "Journey Mapping", "Competitive Audit"],
@@ -40,9 +40,9 @@ const steps = [
         num: "03",
         icon: Layers,
         title: "Design System",
-        tagline: "Built 120+ components in Figma",
+        tagline: "Built 28 components in Figma",
         description:
-            "Established the Simplifai Design System from scratch — semantic tokens, component library, and a documentation site. Reduced engineer handoff time from 3 weeks to 5 days.",
+            "Established the Simplifai Design System from scratch — semantic tokens, a 28-component library, and a documentation site.",
         tags: ["Component Library", "Token Architecture", "Figma → React"],
         color: "text-emerald-800",
         bg: "bg-emerald-500/8",

@@ -101,7 +101,7 @@ export default function MedSecurePage() {
             <CaseStudyTldr
                 hook="A heart attack patient reaches the ER and the doctor knows nothing about them — no allergies, no history. 60 seconds to make a life-or-death call, blind. MedSecure is the record that travels with the patient instead."
                 stats={[
-                    { value: "30→<4%", label: "enrollment failure, V1 to V2" },
+                    { value: "High→Minimal", label: "V1→V2 enrollment failure in prototype testing" },
                     { value: "8", label: "languages, fully offline-capable" },
                     { value: "<60s", label: "to pull a full record at the bedside" },
                 ]}

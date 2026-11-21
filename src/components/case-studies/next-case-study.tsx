@@ -35,18 +35,6 @@ export const CASE_STUDIES = [
         description: "Blockchain medical records giving every Indian patient a sovereign health identity.",
         conceptual: true,
     },
-    {
-        slug: "nexus-banking",
-        title: "Nexus Fintech App",
-        description: "Solving the 'Super-App' paradox with an Intent-Led architectural strategy.",
-        conceptual: true,
-    },
-    {
-        slug: "orbit",
-        title: "Orbit",
-        description: "AI agent-guided spatial onboarding for Apple Vision Pro.",
-        conceptual: true,
-    },
 ];
 
 // The NextCaseStudy component was removed in favor of NextCaseStudyHero

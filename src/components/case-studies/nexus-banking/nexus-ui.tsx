@@ -141,7 +141,7 @@ export function AfterDashboard() {
                                     Nexus Secure Card
                                 </div>
                                 <div className="text-3xl font-black tracking-tighter text-white flex items-center gap-1">
-                                    <span className="text-white/40 font-normal">$</span>14,209<span className="text-white/40 text-xl">.52</span>
+                                    <span className="text-white/65 font-normal">$</span>14,209<span className="text-white/65 text-xl">.52</span>
                                 </div>
                             </div>
                             <svg className="w-8 h-8 opacity-80" viewBox="0 0 24 24" fill="none"><path d="M2 8.5C2 5.46243 4.46243 3 7.5 3H16.5C19.5376 3 22 5.46243 22 8.5V15.5C22 18.5376 19.5376 21 16.5 21H7.5C4.46243 21 2 18.5376 2 15.5V8.5Z" stroke="white" strokeWidth="1.5"/><circle cx="8" cy="12" r="3" fill="white" fillOpacity="0.5"/><circle cx="16" cy="12" r="3" fill="white" fillOpacity="0.5"/></svg>
@@ -154,7 +154,7 @@ export function AfterDashboard() {
                                 <span>••••</span>
                                 <span className="text-white">4092</span>
                             </div>
-                            <div className="text-[11px] font-bold text-white/40 uppercase tracking-widest">08/28</div>
+                            <div className="text-[11px] font-bold text-white/65 uppercase tracking-widest">08/28</div>
                         </div>
                     </div>
                 </div>
@@ -201,7 +201,7 @@ export function AfterDashboard() {
                                     </div>
                                     <div>
                                         <div className="font-bold text-[14px] text-white tracking-tight mb-0.5">{t.name}</div>
-                                        <div className="text-[11px] font-medium text-white/40">{t.cat} • {t.date}</div>
+                                        <div className="text-[11px] font-medium text-white/65">{t.cat} • {t.date}</div>
                                     </div>
                                 </div>
                                 <div className={`font-bold tracking-tight ${t.in ? 'text-emerald-400' : 'text-white'}`}>{t.amount}</div>
@@ -218,9 +218,9 @@ export function AfterDashboard() {
                         { label: "Cards", icon: "M21 4H3a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z M1 10h22", active: false },
                         { label: "Profile", icon: "M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z", active: false },
                     ].map((item, i) => (
-                        <div key={i} className={`flex flex-col items-center gap-1.5 ${item.active ? "text-white" : "text-white/30"}`}>
+                        <div key={i} className={`flex flex-col items-center gap-1.5 ${item.active ? "text-white" : "text-white/60"}`}>
                             <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                                {item.icon.split(' M').map((d, j) => <path key={j} d={d.trim()} />)}
+                                <path d={item.icon} />
                             </svg>
                             <div className={`w-1 h-1 rounded-full ${item.active ? "bg-white" : "bg-transparent"}`} />
                         </div>

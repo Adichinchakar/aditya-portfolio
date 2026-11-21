@@ -3,12 +3,12 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
 export const metadata: Metadata = {
-    title: "About — Aditya Chinchakar | Senior Product Designer Available for Hire",
-    description: "Aditya Chinchakar is a Senior Product Designer with 9+ years shipping AI products, design systems, and 0→1 builds. Founder of Aulys. Immediately available for Founding Designer, Staff Designer, and Lead Designer roles worldwide.",
+    title: "About — Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
+    description: "Aditya Chinchakar is a Senior Product Designer with 9+ years shipping AI products, design systems, and 0→1 builds. Founder of Aulys, a WCAG 2.2 accessibility plugin built solo. Works at the intersection of accessibility and AI-native enterprise products.",
     alternates: { canonical: "https://adityachinchakar.com/about" },
     openGraph: {
-        title: "About Aditya Chinchakar | Senior Product Designer — Available Now",
-        description: "9+ years shipping AI products, design systems, and 0→1 builds. Founder of Aulys. Immediately available for hire.",
+        title: "About Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
+        description: "9+ years shipping AI products, design systems, and 0→1 builds. Founder of Aulys. Accessibility and AI-native enterprise product design.",
         url: "https://adityachinchakar.com/about",
         type: "profile",
     },
@@ -34,11 +34,11 @@ const timeline = [
     {
         company: "Infosys",
         role: "Product Designer",
-        period: "Aug 2024 – Aug 2026 · Notice Period",
+        period: "Aug 2024 – Present",
         type: "Enterprise",
         color: "bg-blue-50 border-blue-200 text-blue-700",
         dot: "bg-blue-500",
-        description: "Shipped a 5-tool AI Teacher Assistant Suite from 0-to-1 — driving adoption across 10,000+ teachers and 50,000+ students. Architected a 60+ component design system across 5 cross-functional teams, cutting stakeholder review from 3 weeks to 5 days.",
+        description: "Shipped a 5-tool AI Teacher Assistant Suite from 0-to-1. The client reported reach of 10,000+ teachers and 50,000+ students — their figure, not mine. Architected a 60+ component design system across 5 cross-functional teams, cutting stakeholder review from 3 weeks to 5 days.",
     },
     {
         company: "Simplifai Cognitive Services",
@@ -57,6 +57,15 @@ const timeline = [
         color: "bg-amber-50 border-amber-200 text-amber-700",
         dot: "bg-amber-400",
         description: "Redesigned 3 core CRM dashboards through research with 100+ users — cutting data access time by 12% and driving a 45% jump in team adoption. Elevated product experience through motion design and visual storytelling.",
+    },
+    {
+        company: "Green Earth Translogistics (Shell Petroleum) & Windows Film Production",
+        role: "Visual & Motion Designer",
+        period: "2017 – 2020",
+        type: "Agency",
+        color: "bg-zinc-50 border-zinc-200 text-zinc-700",
+        dot: "bg-zinc-400",
+        description: "Where the craft started — visual and motion design for an industrial client and a film production house. Not product work, but it is where the typography, timing and composition habits came from.",
     },
 ];
 
@@ -82,7 +91,7 @@ export default function AboutPage() {
                         Aulys
                     </Link>
                     , a WCAG 2.2 accessibility plugin I conceived, designed, and coded solo. Previously at Infosys and Simplifai.
-                    <strong className="text-zinc-900"> Immediately available</strong> for full-time and contract roles worldwide.
+                    Currently a Senior Product Designer at Infosys, building GenAI tooling for education. My specialism is accessibility — not as a review step, but as something I build tooling for.
                 </p>
 
                 <p className="text-base text-zinc-500 max-w-3xl leading-relaxed mb-6">

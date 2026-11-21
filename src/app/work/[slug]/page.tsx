@@ -6,9 +6,7 @@ import AulysPage from "@/components/case-studies/aulys/content";
 import AulysCodePage from "@/components/case-studies/aulys-code/content";
 import SimplifaiDesignSystemPage from "@/components/case-studies/simplifai-design-system/content";
 import MedSecurePage from "@/components/case-studies/medsecure/content";
-import NexusBankingPage from "@/components/case-studies/nexus-banking/content";
 import InfosysPage from "@/components/case-studies/infosys/content";
-import OrbitPage from "@/components/case-studies/orbit/content";
 import { NextCaseStudyHero } from "@/components/case-studies/next-case-study-hero";
 import AiMatchEnginePage from "@/components/case-studies/ai-match-engine/content";
 
@@ -16,7 +14,7 @@ const CASE_STUDIES = {
     "ai-match-engine": {
         component: AiMatchEnginePage,
         title: "AI Match Engine — Case Study | Aditya Chinchakar",
-        description: "Built a fully functional Multi-Agent AI system directly into my portfolio. It reads job descriptions and rigorously debates whether my skills match the role.",
+        description: "Built a fully functional Multi-Agent AI system directly into my portfolio. One agent drafts the match against my case studies, a second reviews the draft for specific evidence, and the Analyzer gets one pass to revise.",
     },
     "simplifai": {
         component: SimplifaiPage,
@@ -36,29 +34,28 @@ const CASE_STUDIES = {
     "simplifai-design-system": {
         component: SimplifaiDesignSystemPage,
         title: "Simplifai Design System — Case Study | Aditya Chinchakar",
-        description: "Enterprise design system scaling across 5+ product teams. Semantic token architecture and automated Figma to React handoff pipelines. 42% faster dev cycles.",
+        description: "Enterprise design system across 5 product teams. 28 components, semantic token architecture, and an automated Figma to React handoff pipeline with zero hard forks.",
     },
     "medsecure": {
         component: MedSecurePage,
         title: "MedSecure Blockchain Medical Records — Case Study | Aditya Chinchakar",
         description: "Concept for a blockchain medical-records platform giving every Indian patient a sovereign health identity. Projected to meaningfully reduce avoidable medical errors.",
     },
-    "nexus-banking": {
-        component: NexusBankingPage,
-        title: "Nexus Fintech App — Strategy Case Study | Aditya Chinchakar",
-        description: "Solving the Super-App paradox with an Intent-Led architectural strategy for Tier-1 Neobanks. An unsolicited UX audit and strategic proposal.",
-    },
     "infosys": {
         component: InfosysPage,
         title: "Infosys × Imagine Learning — Case Study | Aditya Chinchakar",
         description: "GenAI-powered assessment tools for enterprise-scale educational platforms. Designed rubric generators and recommendation engines serving multiple product teams, materially cutting assessment time.",
     },
-    "orbit": {
-        component: OrbitPage,
-        title: "Orbit — Spatial Onboarding for Apple Vision Pro | Aditya Chinchakar",
-        description: "AI agent-guided enterprise onboarding on Apple Vision Pro. Collapses 3 weeks of context-building into 3 hours through spatial mapping and gaze-first navigation.",
-    },
 };
+
+// Only these slugs are routes. Without this, Next served every unknown /work/* URL
+// as a soft 404 — "page could not be found" body with an HTTP 200 status, which
+// search engines treat as a thin duplicate rather than a removed page.
+export function generateStaticParams() {
+    return Object.keys(CASE_STUDIES).map((slug) => ({ slug }));
+}
+
+export const dynamicParams = false;
 
 export async function generateMetadata(
     { params }: { params: Promise<{ slug: string }> }

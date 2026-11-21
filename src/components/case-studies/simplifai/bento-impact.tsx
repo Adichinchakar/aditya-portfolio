@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useMotionTemplate, useMotionValue } from "@/lib/motion";
-import { Zap, Users, Smile, Code, Trophy, ShieldCheck } from "lucide-react";
+import { Zap, Users, TrendingUp, Code, Trophy, ShieldCheck } from "lucide-react";
 import { MouseEvent } from "react";
 import { cn } from "@/lib/utils";
 
@@ -14,9 +14,9 @@ const cards = [
         iconColor: "text-blue-500",
         spotlight: "rgba(59, 130, 246, 0.1)",
         hoverBorder: "hover:border-blue-300/60",
-        metric: "42%",
-        metricSub: "Faster Product Iteration Cycles",
-        note: "Speeding up dev means significantly lower R&D burn.",
+        metric: "Self-serve",
+        metricSub: "Ops Managers Stopped Filing Developer Tickets",
+        note: "The redesign moved failure diagnosis from a developer task to an ops task. That shift is the outcome — I did not instrument ticket volume before and after, so there is no number here.",
         decorIcon: Zap,
     },
     {
@@ -34,16 +34,16 @@ const cards = [
     },
     {
         id: 3,
-        icon: Smile,
-        label: "Client Satisfaction",
+        icon: TrendingUp,
+        label: "Commercial Impact",
         iconBg: "bg-amber-500/10",
         iconColor: "text-amber-500",
         spotlight: "rgba(245, 158, 11, 0.1)",
         hoverBorder: "hover:border-amber-300/60",
-        metric: "20%",
-        metricSub: "Improvement in CSAT Scores",
-        note: "Happier users directly translated to contract renewals.",
-        decorIcon: Smile,
+        metric: "$1.2M",
+        metricSub: "Pipeline Attributed to the Rebuilt Flow Builder",
+        note: "Sales-reported attribution across deals where the redesigned builder was the demoed surface — their number, not mine.",
+        decorIcon: TrendingUp,
     },
     {
         id: 4,

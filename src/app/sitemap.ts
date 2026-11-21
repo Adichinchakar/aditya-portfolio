@@ -8,9 +8,7 @@ const CASE_STUDY_SLUGS = [
     "aulys-code",
     "simplifai-design-system",
     "medsecure",
-    "nexus-banking",
     "infosys",
-    "orbit",
 ];
 
 const WRITING_SLUGS = [

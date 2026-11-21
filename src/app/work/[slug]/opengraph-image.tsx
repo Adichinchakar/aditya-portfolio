@@ -36,7 +36,7 @@ const CASE_STUDIES: Record<string, {
         title: "Design System",
         company: "Simplifai",
         category: "Design Systems · Enterprise",
-        metric: "42% faster dev cycles",
+        metric: "28 components, 5 teams",
         accent: "#6366f1",
     },
     medsecure: {

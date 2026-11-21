@@ -6,7 +6,7 @@ const urls = [
   `${B}/`, `${B}/about`, `${B}/now`, `${B}/resume`, `${B}/work`, `${B}/writing`,
   `${B}/work/aulys`, `${B}/work/aulys-code`, `${B}/work/simplifai`,
   `${B}/work/simplifai-design-system`, `${B}/work/medsecure`,
-  `${B}/work/nexus-banking`, `${B}/work/infosys`, `${B}/work/orbit`,
+  `${B}/work/infosys`, `${B}/work/ai-match-engine`, `${B}/compatibility`,
 ];
 const browser = await chromium.launch();
 const context = await browser.newContext();

@@ -3,46 +3,6 @@
 import React from "react";
 import { motion } from "@/lib/motion";
 import { TrendingDown, IndianRupee, Users, ShieldCheck, Award, BarChart3, AlertTriangle } from "lucide-react";
-import { AnimatedNumber } from "@/components/ui/animated-number";
-
-const STATS = [
-    {
-        icon: TrendingDown,
-        value: "Major",
-        label: "Projected Reduction in Medical Errors",
-        desc: "Modeled across representative deployment scenarios.",
-        color: "text-emerald-400",
-        bg: "bg-emerald-500/10",
-        featured: true,
-    },
-    {
-        icon: IndianRupee,
-        value: "Lower",
-        label: "Projected Patient Cost",
-        desc: "Per year — from eliminated duplicate tests and reduced emergency readmissions.",
-        color: "text-amber-400",
-        bg: "bg-amber-500/10",
-        featured: false,
-    },
-    {
-        icon: Users,
-        value: "55M",
-        label: "People in Target Scope",
-        desc: "Indians pushed below poverty line annually by preventable healthcare costs.",
-        color: "text-blue-400",
-        bg: "bg-blue-500/10",
-        featured: false,
-    },
-    {
-        icon: ShieldCheck,
-        value: "0",
-        label: "Public-Facing Endpoints",
-        desc: "Permissioned Hyperledger architecture keeps records off any public network by default.",
-        color: "text-violet-400",
-        bg: "bg-violet-500/10",
-        featured: false,
-    },
-];
 
 export function Impact() {
     return (
@@ -72,7 +32,6 @@ export function Impact() {
 
                 {/* Bento Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-                    {/* Hero stat — 34% */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -83,16 +42,15 @@ export function Impact() {
                         <div className="relative z-10">
                             <TrendingDown className="w-10 h-10 text-emerald-400 mb-8" aria-hidden="true" />
                             <div className="text-8xl font-black tracking-tighter text-emerald-400 mb-2">
-                                <AnimatedNumber value={34} />%
+                                &lt;60s
                             </div>
-                            <h3 className="text-2xl font-bold mb-3">Projected Reduction in Medical Errors</h3>
+                            <h3 className="text-2xl font-bold mb-3">From bedside to full medical history</h3>
                             <p className="text-zinc-400 max-w-md leading-relaxed">
-                                Modeled across representative deployment scenarios. With complete medication history and allergy records available at point-of-care, adverse drug events are projected to drop significantly.
+                                That&apos;s the design target: complete medication history and allergy records at the point of care, offline if the network is down. Whether it moves adverse drug events at scale is the hypothesis this concept exists to test — I have no deployment data, and error-reduction figures modelled on other countries&apos; health systems wouldn&apos;t transfer cleanly to India&apos;s.
                             </p>
                         </div>
                     </motion.div>
 
-                    {/* ₹6,200 savings */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -102,9 +60,9 @@ export function Impact() {
                     >
                         <IndianRupee className="w-8 h-8 text-blue-100 mb-6" aria-hidden="true" />
                         <div className="text-5xl font-black mb-2 tracking-tighter">
-                            ₹<AnimatedNumber value={6200} />
+                            One record
                         </div>
-                        <p className="text-blue-100 font-medium">Average patient savings per year from eliminated duplicate diagnostics.</p>
+                        <p className="text-blue-100 font-medium">The cost line this targets: repeat diagnostics ordered because the last hospital&apos;s results are unreachable. Patients pay for the same test twice.</p>
                     </motion.div>
 
                     {/* 0 breaches */}
@@ -164,7 +122,7 @@ export function Impact() {
                                 </div>
                                 <span className="text-xs font-mono font-bold text-amber-400 uppercase tracking-widest">Design Failure → Fix</span>
                             </div>
-                            <h3 className="text-2xl font-bold text-white mb-4">V1 Enrollment Tripped Up Rural Users. Here's What We Missed.</h3>
+                            <h3 className="text-2xl font-bold text-white mb-4">V1 enrollment tripped up rural users. Here&apos;s what I missed.</h3>
                             <p className="text-zinc-300 leading-relaxed mb-6 max-w-3xl">
                                 The initial ABHA enrollment flow assumed reliable OTP delivery via SMS. In prototype testing with representative rural users, a large share couldn&apos;t complete first-attempt enrollment on low-bandwidth networks — SMS delay killed the flow. The design had over-indexed on the technical architecture and under-indexed on last-mile connectivity.
                             </p>

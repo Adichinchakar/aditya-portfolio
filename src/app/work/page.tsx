@@ -33,7 +33,7 @@ export default function WorkIndex() {
                     transition={{ delay: 0.05 }}
                     className="text-lg text-zinc-600 leading-relaxed font-medium mb-12 max-w-2xl"
                 >
-                    Real products with real outcomes — shipped across AI tooling, enterprise SaaS, and design systems.
+                    Shipped work, accessibility first: two products I built and released myself, then the enterprise AI and design-system engagements behind them.
                 </motion.p>
 
                 <div className="flex flex-col gap-8">

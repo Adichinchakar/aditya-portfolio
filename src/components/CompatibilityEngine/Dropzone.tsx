@@ -52,7 +52,7 @@ export function Dropzone({ onSubmit, isLoading }: DropzoneProps) {
               <CornerDownRight aria-hidden="true" className="w-5 h-5 text-indigo-500" />
               Input Job Description
             </h3>
-            <span className="text-xs font-mono font-bold text-zinc-400 bg-zinc-100 px-3 py-1 rounded-full uppercase tracking-wider">
+            <span className="text-xs font-mono font-bold text-zinc-500 bg-zinc-100 px-3 py-1 rounded-full uppercase tracking-wider">
               TXT / Paste Supported
             </span>
           </div>
@@ -69,7 +69,7 @@ export function Dropzone({ onSubmit, isLoading }: DropzoneProps) {
             onDrop={handleDrop}
           >
             <textarea
-              className="w-full h-52 p-6 bg-transparent text-zinc-800 placeholder:text-zinc-400 resize-none outline-none focus:ring-0 font-mono text-sm leading-relaxed"
+              className="w-full h-52 p-6 bg-transparent text-zinc-800 placeholder:text-zinc-500 resize-none outline-none focus:ring-0 font-mono text-sm leading-relaxed"
               placeholder="Paste the full job description here...&#10;&#10;e.g. 'We are looking for a Senior Product Designer to lead our enterprise SaaS platform...'"
               value={text}
               onChange={(e) => setText(e.target.value)}
@@ -93,11 +93,11 @@ export function Dropzone({ onSubmit, isLoading }: DropzoneProps) {
           </div>
 
           <div className="flex justify-between items-center">
-            <div className="flex items-center gap-3 text-zinc-400 text-sm">
+            <div className="flex items-center gap-3 text-zinc-500 text-sm">
               <FileText aria-hidden="true" className="w-4 h-4 flex-shrink-0" />
-              <span>Processed securely via edge functions</span>
+              <span>Analysed server-side, streamed back as it runs</span>
               {text.length > 0 && (
-                <span className="text-xs font-mono text-zinc-300 border border-zinc-200 bg-zinc-50 px-2 py-0.5 rounded-md">
+                <span className="text-xs font-mono text-zinc-500 border border-zinc-200 bg-zinc-50 px-2 py-0.5 rounded-md">
                   {text.length.toLocaleString()} chars
                 </span>
               )}

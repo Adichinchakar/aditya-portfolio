@@ -41,7 +41,7 @@ const summaryItems = [
         content: (
             <>
                 <p className="text-lg font-semibold text-zinc-900">8 Months</p>
-                <p className="text-zinc-400 text-sm font-medium mt-1">2022 · Enterprise SaaS · 60+ Components</p>
+                <p className="text-zinc-500 text-sm font-medium mt-1">2022 · Enterprise SaaS · 28 components</p>
             </>
         ),
     },
@@ -77,14 +77,14 @@ export default function SimplifaiDesignSystemPage() {
             <CaseStudyTldr
                 hook="Five product teams shipping five different-looking products. I built the one system that made them agree — without a single hard fork."
                 stats={[
-                    { value: "40%", label: "less front-end build time" },
+                    { value: "28", label: "components, zero hard forks" },
                     { value: "5→1", label: "teams on one shared library" },
-                    { value: "60+", label: "components, zero hard forks" },
+                    { value: "CI", label: "token sync, Figma to production" },
                 ]}
-                contribution="built the system solo — token architecture, 60+ components, documentation — then drove adoption across 5 teams."
+                contribution="built the system solo — token architecture, 28 components, documentation — then drove adoption across 5 teams."
                 role="Design Systems Lead"
                 timeline="2022 · Enterprise SaaS"
-                readTime="15 min read"
+                readTime="6 min read"
                 accentClass="text-indigo-700"
                 spotlight="rgba(99, 102, 241, 0.10)"
             />

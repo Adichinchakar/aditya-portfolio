@@ -70,7 +70,7 @@ export const resumeData = {
             period: "Aug 2024 — Present",
             location: "Pune, India",
             highlights: [
-                "Led design across 5 cross-functional product teams for a US-based EdTech client — 10,000+ teachers — 50,000+ students",
+                "Led design across 5 cross-functional product teams for a US-based EdTech client; client-reported reach of 10,000+ teachers and 50,000+ students",
                 "Cut teacher assessment time by 70% through a 5-tool AI Teacher Assistant Suite shipped from 0-to-1 — Rubric Generator, Recommendation Engine, Math Practice, Email Drafter, and PD Chatbot.",
                 "Improved AI rubric acceptance from 41% to 74% through iterative research and interaction redesign — directly reduced manual correction burden on teaching staff.",
                 "Built a 60+ component design system from scratch across 5 teams — zero component forks, one source of truth; earned a Certificate of Recognition from Jason Fournier, SVP at Imagine Learning.",
@@ -87,7 +87,7 @@ export const resumeData = {
             highlights: [
                 "Founding designer — built the entire design practice from zero — 12+ enterprise clients — 950+ users",
                 "Drove a 73% increase in Flow Builder adoption through progressive-disclosure onboarding that reduced drop-off by 28% across 950+ users.",
-                "Founded Simplifai's design practice as first designer: design system, research cadence, and dev-handoff process — 42% faster dev cycles, 60% less handoff friction.",
+                "Founded Simplifai's design practice as first designer: a 28-component design system on semantic tokens, a research cadence, and a Figma-to-React handoff pipeline adopted by 5 teams with no hard forks.",
                 "Defined interaction models for complex AI automation workflows; aligned product, engineering, and stakeholders on a fast-moving roadmap with no design precedent.",
             ],
         },

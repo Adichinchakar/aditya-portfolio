@@ -13,7 +13,7 @@ const beforePains = [
 const afterGains = [
     "Single source of truth — one Figma library",
     "Semantic token layer: color, spacing, radius, type",
-    "42% faster product iteration cycles",
+    "Teams assembling from the library instead of rebuilding per product",
     "Token-driven Figma → React sync via Style Dictionary + auto-generated PRs",
     "Design and engineering speaking the same language",
 ];
@@ -37,7 +37,7 @@ export function ProblemContext() {
                     viewport={{ once: true }}
                     className="mb-12"
                 >
-                    <p className="text-xs font-mono font-bold text-blue-500 uppercase tracking-[0.2em] mb-4">
+                    <p className="text-xs font-mono font-bold text-blue-700 uppercase tracking-[0.2em] mb-4">
                         01 — Before State
                     </p>
                     <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-6">

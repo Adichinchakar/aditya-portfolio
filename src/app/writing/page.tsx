@@ -70,7 +70,7 @@ const posts: Post[] = [
         href: "/writing/designing-for-bharat",
     },
     {
-        title: "Design Systems Are Products: How We Cut Dev Cycles by 42%",
+        title: "Design Systems Are Products, Not Deliverables",
         excerpt: "Most design systems fail because they're treated as deliverables, not products with users, roadmaps, and adoption metrics. Here's the systems-thinking approach I used at Simplifai — semantic tokens, API contracts, and a two-pizza team rule.",
         date: "Dec 2024",
         readTime: "9 min",

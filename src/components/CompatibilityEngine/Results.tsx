@@ -27,7 +27,7 @@ function getVerdict(score: number): {
   badgeBg: string;
   badgeText: string;
   dotColor: string;
-  Icon: React.ElementType;
+  Icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
 } {
   if (score >= 85) return { label: 'Exceptional Fit', action: 'Recommend for interview', ringColor: '#10b981', badgeBg: 'bg-emerald-100 border-emerald-200', badgeText: 'text-emerald-800', dotColor: 'bg-emerald-500', Icon: CheckCircle2 };
   if (score >= 70) return { label: 'Strong Fit', action: 'Recommend for interview', ringColor: '#10b981', badgeBg: 'bg-emerald-100 border-emerald-200', badgeText: 'text-emerald-800', dotColor: 'bg-emerald-500', Icon: TrendingUp };
@@ -174,7 +174,7 @@ export function Results({ result }: ResultsProps) {
                 <span className="text-2xl font-black text-rose-500">{result.gaps.length}</span>
               </div>
               <div>
-                <span className="text-[9px] font-mono font-bold uppercase tracking-widest text-zinc-400 block mb-1">Confidence</span>
+                <span className="text-[9px] font-mono font-bold uppercase tracking-widest text-zinc-400 block mb-1">Score band</span>
                 <span className="text-2xl font-black text-zinc-700">
                   {result.match_score >= 70 ? 'High' : result.match_score >= 50 ? 'Med' : 'Low'}
                 </span>

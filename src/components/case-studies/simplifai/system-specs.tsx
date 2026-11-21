@@ -24,7 +24,7 @@ const tokenRows = [
 ];
 
 const componentStats = [
-    { icon: Layers, label: "Components built", value: "120+", color: "text-purple-600", bg: "bg-purple-50", border: "border-purple-200" },
+    { icon: Layers, label: "Components built", value: "28", color: "text-purple-600", bg: "bg-purple-50", border: "border-purple-200" },
     { icon: Palette, label: "Token categories", value: "8", color: "text-blue-600", bg: "bg-blue-50", border: "border-blue-200" },
     { icon: Type, label: "Type scales", value: "12", color: "text-amber-600", bg: "bg-amber-50", border: "border-amber-200" },
     { icon: Grid3x3, label: "Layout patterns", value: "24", color: "text-emerald-600", bg: "bg-emerald-50", border: "border-emerald-200" },

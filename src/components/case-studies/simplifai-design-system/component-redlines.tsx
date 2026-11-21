@@ -126,9 +126,9 @@ export function ComponentRedlines() {
                                 </div>
                                 <div className="space-y-1">
                                     <h4 className="text-purple-700 font-bold">Development Velocity</h4>
-                                    <div className="text-3xl font-bold text-zinc-900">42% <span className="text-lg font-normal text-purple-700">faster</span></div>
+                                    <div className="text-3xl font-bold text-zinc-900">28 <span className="text-lg font-normal text-purple-700">components</span></div>
                                     <p className="text-sm text-purple-600">
-                                        Reduction in UI dev time after implementing the tokenized system.
+                                        Assembled from tokens instead of rebuilt per team. Builds got faster; I never instrumented it properly, so there is no number here.
                                     </p>
                                 </div>
                             </div>

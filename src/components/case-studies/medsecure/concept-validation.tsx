@@ -19,7 +19,7 @@ export function ConceptValidation() {
                         Concept Validation & Testing
                     </h2>
                     <p className="text-zinc-600 leading-relaxed max-w-2xl text-lg">
-                        We tested our core hypotheses in a 2-week field study with representative users before writing any production code.
+                        I tested the core assumptions in field research in rural Pune, with patients and health workers, before committing to a direction. Nothing here was built for production — the findings shaped the concept, not a shipped product.
                     </p>
                 </motion.div>
 

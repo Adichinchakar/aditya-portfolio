@@ -1,0 +1,251 @@
+/* =============================================================================
+   Finance Dashboard — Design Tokens & Theme
+   Isolated from the portfolio site's global styles
+   ============================================================================= */
+
+/* ---- Dark Mode (default) ---- */
+.dashboard-root {
+  --dash-bg: #06060e;
+  --dash-bg-secondary: #0c0c1a;
+  --dash-card: #0f0f1e;
+  --dash-card-hover: #14142a;
+  --dash-card-border: #1a1a35;
+  --dash-card-border-hover: #2a2a50;
+
+  --dash-text-primary: #f1f5f9;
+  --dash-text-secondary: #94a3b8;
+  --dash-text-muted: #64748b;
+
+  --dash-sidebar-bg: #08081a;
+  --dash-sidebar-border: #141430;
+  --dash-sidebar-active: #0f172a;
+  --dash-sidebar-hover: #0c0c22;
+
+  --dash-topbar-bg: rgba(6, 6, 14, 0.8);
+  --dash-topbar-border: #141430;
+
+  --dash-gain: #22c55e;
+  --dash-gain-bg: rgba(34, 197, 94, 0.1);
+  --dash-loss: #ef4444;
+  --dash-loss-bg: rgba(239, 68, 68, 0.1);
+
+  --dash-accent: #06b6d4;
+  --dash-accent-hover: #22d3ee;
+  --dash-accent-muted: rgba(6, 182, 212, 0.15);
+
+  --dash-purple: #8b5cf6;
+  --dash-purple-muted: rgba(139, 92, 246, 0.15);
+
+  --dash-input-bg: #0f0f1e;
+  --dash-input-border: #1a1a35;
+  --dash-input-focus: #06b6d4;
+
+  --dash-overlay: rgba(0, 0, 0, 0.7);
+
+  --dash-radius: 12px;
+  --dash-radius-sm: 8px;
+  --dash-radius-lg: 16px;
+}
+
+/* ---- Light Mode ---- */
+.dashboard-root.light {
+  --dash-bg: #f8fafc;
+  --dash-bg-secondary: #f1f5f9;
+  --dash-card: #ffffff;
+  --dash-card-hover: #f8fafc;
+  --dash-card-border: #e2e8f0;
+  --dash-card-border-hover: #cbd5e1;
+
+  --dash-text-primary: #0f172a;
+  --dash-text-secondary: #475569;
+  --dash-text-muted: #94a3b8;
+
+  --dash-sidebar-bg: #ffffff;
+  --dash-sidebar-border: #e2e8f0;
+  --dash-sidebar-active: #f1f5f9;
+  --dash-sidebar-hover: #f8fafc;
+
+  --dash-topbar-bg: rgba(248, 250, 252, 0.85);
+  --dash-topbar-border: #e2e8f0;
+
+  --dash-gain: #16a34a;
+  --dash-gain-bg: rgba(22, 163, 74, 0.08);
+  --dash-loss: #dc2626;
+  --dash-loss-bg: rgba(220, 38, 38, 0.08);
+
+  --dash-accent: #0891b2;
+  --dash-accent-hover: #0e7490;
+  --dash-accent-muted: rgba(8, 145, 178, 0.1);
+
+  --dash-purple: #7c3aed;
+  --dash-purple-muted: rgba(124, 58, 237, 0.08);
+
+  --dash-input-bg: #ffffff;
+  --dash-input-border: #e2e8f0;
+  --dash-input-focus: #0891b2;
+
+  --dash-overlay: rgba(0, 0, 0, 0.4);
+}
+
+/* ---- Base Styles ---- */
+.dashboard-root {
+  background-color: var(--dash-bg);
+  color: var(--dash-text-primary);
+  min-height: 100vh;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Dashboard card shared styles */
+.dash-card {
+  background: var(--dash-card);
+  border: 1px solid var(--dash-card-border);
+  border-radius: var(--dash-radius);
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dash-card:hover {
+  border-color: var(--dash-card-border-hover);
+  background: var(--dash-card-hover);
+}
+
+/* Glow effect for hero cards */
+.dash-card-glow {
+  position: relative;
+  overflow: hidden;
+}
+
+.dash-card-glow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--dash-accent), transparent);
+  opacity: 0.6;
+}
+
+/* Scrollbar */
+.dashboard-root ::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.dashboard-root ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dashboard-root ::-webkit-scrollbar-thumb {
+  background: var(--dash-card-border);
+  border-radius: 3px;
+}
+
+.dashboard-root ::-webkit-scrollbar-thumb:hover {
+  background: var(--dash-text-muted);
+}
+
+/* Input styles */
+.dash-input {
+  background: var(--dash-input-bg);
+  border: 1px solid var(--dash-input-border);
+  border-radius: var(--dash-radius-sm);
+  color: var(--dash-text-primary);
+  padding: 8px 12px;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  outline: none;
+  width: 100%;
+}
+
+.dash-input:focus {
+  border-color: var(--dash-input-focus);
+  box-shadow: 0 0 0 3px var(--dash-accent-muted);
+}
+
+.dash-input::placeholder {
+  color: var(--dash-text-muted);
+}
+
+/* Recharts overrides */
+.dashboard-root .recharts-text {
+  fill: var(--dash-text-muted) !important;
+  font-size: 12px;
+}
+
+.dashboard-root .recharts-cartesian-grid line {
+  stroke: var(--dash-card-border) !important;
+}
+
+/* Keyframes */
+@keyframes dash-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes dash-slide-in-left {
+  from { opacity: 0; transform: translateX(-12px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes dash-scale-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes dash-pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(6, 182, 212, 0.1); }
+  50% { box-shadow: 0 0 30px rgba(6, 182, 212, 0.2); }
+}
+
+.dash-animate-in {
+  animation: dash-fade-in 0.4s ease-out forwards;
+}
+
+.dash-animate-slide {
+  animation: dash-slide-in-left 0.3s ease-out forwards;
+}
+
+.dash-animate-scale {
+  animation: dash-scale-in 0.3s ease-out forwards;
+}
+
+/* ==========================================================================
+   Override root layout elements when dashboard is active.
+   The portfolio site's Header, Footer, grain overlay, and skip-link
+   are rendered by the root layout. We hide them and reset padding
+   so the dashboard layout owns the full viewport.
+
+   Actual DOM structure (from SmoothScroll wrapper):
+   body > div[aria-hidden] (grain) > ...
+   body > div (SmoothScroll) > a (skip-link) + header + main + footer
+   ========================================================================== */
+
+/* Hide portfolio header (fixed, z-50) and footer */
+body:has(.dashboard-root) header:not(.dashboard-root header) {
+  display: none !important;
+}
+body:has(.dashboard-root) footer:not(.dashboard-root footer) {
+  display: none !important;
+}
+
+/* Hide the skip-to-content link */
+body:has(.dashboard-root) a[href="#main-content"] {
+  display: none !important;
+}
+
+/* Remove the grain overlay */
+body:has(.dashboard-root) > div[aria-hidden="true"] {
+  display: none !important;
+}
+
+/* Reset the root main padding */
+body:has(.dashboard-root) #main-content {
+  padding-top: 0 !important;
+  min-height: auto !important;
+}
+
+/* Let dashboard take full viewport height */
+body:has(.dashboard-root) {
+  overflow: hidden;
+}
+

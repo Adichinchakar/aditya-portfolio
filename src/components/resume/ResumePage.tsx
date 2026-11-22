@@ -126,20 +126,6 @@ export function ResumePage({ data }: ResumePageProps) {
                                 </span>
                             </motion.div>
 
-                            {/* Open To badges */}
-                            {data.openTo && data.openTo.length > 0 && (
-                                <motion.div
-                                    {...fadeUpProps(0.4)}
-                                    className="flex flex-wrap gap-2"
-                                >
-                                    <span className="text-xs font-semibold text-zinc-400 self-center mr-1">Open to:</span>
-                                    {data.openTo.map((role) => (
-                                        <span key={role} className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-blue-50 text-blue-700 border border-blue-100">
-                                            {role}
-                                        </span>
-                                    ))}
-                                </motion.div>
-                            )}
                         </div>
 
                         {/* ── Main Body ─────────────────────────── */}

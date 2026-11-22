@@ -44,21 +44,6 @@ export function Hero() {
 
                 <div className="flex flex-col items-start gap-6 w-full">
 
-                    {/* Availability pill */}
-                    <motion.button
-                        initial={{ opacity: 0, y: 10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.4, ease: "easeOut" }}
-                        onClick={() => setIsContactSheetOpen(true)}
-                        className="group flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-zinc-50 border border-zinc-200/90 hover:border-zinc-300 transition-colors cursor-pointer"
-                    >
-                        <span className="inline-flex h-2 w-2 rounded-full bg-emerald-500 shrink-0" aria-hidden="true" />
-                        <span className="text-xs font-medium text-zinc-600 group-hover:text-zinc-900 transition-colors">
-                            Open to the right conversation
-                        </span>
-                        <ChevronRight className="w-3.5 h-3.5 text-zinc-400 group-hover:text-zinc-700 transition-colors group-hover:translate-x-0.5" />
-                    </motion.button>
-
                     {/* H1 — calm, authoritative positioning */}
                     <motion.h1
                         initial={{ opacity: 0, y: 16 }}

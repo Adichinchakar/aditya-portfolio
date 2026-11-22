@@ -40,8 +40,7 @@ export default function NowPage() {
                             <div>
                                 <h2 className="text-lg font-bold text-zinc-900 mb-2">Location</h2>
                                 <p className="text-zinc-600 leading-relaxed">
-                                    I am currently based in <strong className="text-zinc-900 font-semibold">Pune, India</strong>. 
-                                    I am fully open to remote, hybrid, or onsite roles across the globe and am ready to relocate for the right opportunity.
+                                    I am currently based in <strong className="text-zinc-900 font-semibold">Pune, India</strong>.
                                 </p>
                             </div>
                         </div>
@@ -59,11 +58,7 @@ export default function NowPage() {
                                 <p className="text-zinc-600 leading-relaxed mb-4">
                                                                     I am a Senior Product Designer at Infosys, working on GenAI tooling for education. Alongside that I am studying for the IAAP CPACC certification — formalising the accessibility work I have been doing in practice through Aulys and the WCAG 2.2 tooling I build.
                                                                 </p>
-                                <ul className="list-disc list-inside text-zinc-600 space-y-1.5 marker:text-zinc-400">
-                                    <li>Targeting <strong className="text-zinc-900">Founding Designer</strong>, <strong className="text-zinc-900">Staff Product Designer</strong>, <strong className="text-zinc-900">Lead Product Designer</strong>, or <strong className="text-zinc-900">Senior Product Designer</strong> positions.</li>
-                                    <li>Particularly interested in AI-native products, Developer Tools, or highly technical B2B SaaS.</li>
-                                    <li>Taking on select freelance contracts in the meantime.</li>
-                                </ul>
+                                <p className="text-zinc-600 leading-relaxed">The work that interests me most: AI-native products, developer tools and technical B2B SaaS.</p>
                             </div>
                         </div>
                     </div>

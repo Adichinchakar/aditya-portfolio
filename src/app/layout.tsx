@@ -37,7 +37,7 @@ const epilogue = Epilogue({
 export const metadata: Metadata = {
   metadataBase: new URL("https://adityachinchakar.com"),
   title: {
-    default: "Aditya Chinchakar | Senior Product Designer — Freelance AI UX & Enterprise Design",
+    default: "Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
     template: "%s | Aditya Chinchakar",
   },
   description: "Senior Product Designer with 9+ years shipping AI-powered enterprise products, working at the intersection of accessibility and AI. Founder of Aulys, a WCAG 2.2 Figma plugin built solo.",
@@ -60,12 +60,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://adityachinchakar.com",
     siteName: "Aditya Chinchakar — Senior Product Designer",
-    title: "Aditya Chinchakar | Senior Product Designer — Freelance AI UX & Enterprise Design",
-    description: "9+ years shipping AI enterprise products. Open to remote, hybrid, and onsite roles globally. Founder of Aulys (WCAG 2.2 Figma Plugin).",
+    title: "Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
+    description: "9+ years shipping AI enterprise products. Founder of Aulys (WCAG 2.2 Figma Plugin).",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aditya Chinchakar | Senior Product Designer — Freelance & Contract",
+    title: "Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
     description: "9+ years shipping AI enterprise products. Founder of Aulys (WCAG 2.2 Figma Plugin). Fortune 500 at Infosys.",
     creator: "@adityachinchakar",
   },
@@ -151,19 +151,6 @@ const jsonLd = {
         },
       ],
       award: "Simplifai Hackathon 2.0 Winner — 1st place, AI-driven workflow builder",
-      makesOffer: {
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "Senior Product Designer — Freelance & Contract",
-          description: "AI UX design, enterprise product design, design systems architecture, 0→1 product development, and design leadership for remote clients worldwide. Senior product design with a focus on accessibility and AI-native enterprise tools.",
-          serviceType: "Product Design Consulting",
-        },
-        availableAtOrFrom: {
-          "@type": "Place",
-          name: "Remote — Worldwide",
-        },
-      },
     },
     {
       "@type": "WebSite",

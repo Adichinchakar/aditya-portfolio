@@ -12,9 +12,8 @@ export const resumeData = {
         phone: "+91 93252 32544",
         website: "adityachinchakar.com",
         linkedin: "linkedin.com/in/adityachinchakar",
-        location: "Pune, India · Open to remote & relocation",
+        location: "Pune, India",
     },
-    openTo: ["Founding Designer", "Senior Product Designer", "Product Designer"],
     skills: [
         {
             category: "Product & Strategy",

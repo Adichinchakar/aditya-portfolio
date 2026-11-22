@@ -48,7 +48,7 @@ const NEW_JOURNEY = [
 
 export function JourneyMap() {
     return (
-        <section className="py-32 px-6 bg-zinc-50 border-t border-zinc-200 overflow-x-hidden">
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 border-t border-zinc-200 overflow-x-hidden">
             <div className="container mx-auto max-w-5xl">
                 <div className="text-center mb-20">
                     <motion.div
@@ -82,11 +82,11 @@ export function JourneyMap() {
                 <div className="space-y-16 lg:space-y-24">
                     {/* The Old Way */}
                     <div className="relative">
-                        <div className="absolute top-1/2 left-0 w-full h-0.5 bg-red-100 -translate-y-1/2 hidden md:block" />
+                        <div className="absolute top-1/2 left-0 w-full h-0.5 bg-zinc-100 -translate-y-1/2 hidden md:block" />
 
                         <div className="flex flex-col md:flex-row gap-8 relative z-10">
-                            <div className="md:w-48 shrink-0 flex items-center md:justify-end md:pr-8 md:border-r-2 border-red-200">
-                                <h3 className="text-2xl font-black text-red-400 tracking-tight">Before</h3>
+                            <div className="md:w-48 shrink-0 flex items-center md:justify-end md:pr-8 md:border-r-2 border-zinc-200">
+                                <h3 className="text-2xl font-black text-zinc-500 tracking-tight">Before</h3>
                             </div>
 
                             <div className="grid md:grid-cols-3 gap-6 flex-1">
@@ -97,7 +97,7 @@ export function JourneyMap() {
                                         whileInView={{ opacity: 1, x: 0 }}
                                         viewport={{ once: true }}
                                         transition={{ delay: i * 0.15 }}
-                                        className="bg-white border border-red-100 rounded-2xl p-6 shadow-sm relative group"
+                                        className="bg-white border border-zinc-200 rounded-2xl p-6 shadow-sm relative group"
                                     >
                                         <div className={`w-10 h-10 rounded-xl flex items-center justify-center mb-4 border ${step.color}`}>
                                             <step.icon className="w-5 h-5" />
@@ -106,7 +106,7 @@ export function JourneyMap() {
                                         <p className="text-sm text-zinc-500 font-medium leading-relaxed">{step.desc}</p>
 
                                         {i < OLD_JOURNEY.length - 1 && (
-                                            <ArrowRight className="absolute -right-6 top-1/2 -translate-y-1/2 text-red-300 w-6 h-6 hidden md:block" />
+                                            <ArrowRight strokeWidth={1.5} className="absolute -right-6 top-1/2 -translate-y-1/2 text-zinc-500 w-4.5 h-4.5 hidden md:block" />
                                         )}
                                     </motion.div>
                                 ))}
@@ -116,11 +116,11 @@ export function JourneyMap() {
 
                     {/* The New Way */}
                     <div className="relative">
-                        <div className="absolute top-1/2 left-0 w-full h-0.5 bg-emerald-100 -translate-y-1/2 hidden md:block" />
+                        <div className="absolute top-1/2 left-0 w-full h-0.5 bg-zinc-100 -translate-y-1/2 hidden md:block" />
 
                         <div className="flex flex-col md:flex-row gap-8 relative z-10">
-                            <div className="md:w-48 shrink-0 flex items-center md:justify-end md:pr-8 md:border-r-2 border-emerald-200">
-                                <h3 className="text-2xl font-black text-emerald-500 tracking-tight">MedSecure</h3>
+                            <div className="md:w-48 shrink-0 flex items-center md:justify-end md:pr-8 md:border-r-2 border-zinc-200">
+                                <h3 className="text-2xl font-black text-zinc-600 tracking-tight">MedSecure</h3>
                             </div>
 
                             <div className="grid md:grid-cols-3 gap-6 flex-1">
@@ -131,10 +131,10 @@ export function JourneyMap() {
                                         whileInView={{ opacity: 1, x: 0 }}
                                         viewport={{ once: true }}
                                         transition={{ delay: 0.3 + (i * 0.15) }}
-                                        className="bg-white border border-emerald-100/50 rounded-2xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] relative ring-1 ring-emerald-500/10 group hover:-translate-y-1 transition-transform"
+                                        className="bg-white border border-zinc-200/50 rounded-2xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] relative ring-1 ring-zinc-900/10 group hover:-translate-y-1 transition-transform"
                                     >
                                         {/* Glow effect */}
-                                        <div className="absolute inset-x-0 -bottom-px h-px bg-gradient-to-r from-transparent via-emerald-500/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
+                                        <div className="absolute inset-x-0 -bottom-px h-px opacity-0 group-hover:opacity-100 transition-opacity bg-zinc-100" />
 
                                         <div className={`w-10 h-10 rounded-xl flex items-center justify-center mb-4 border ${step.color}`}>
                                             <step.icon className="w-5 h-5" />
@@ -143,7 +143,7 @@ export function JourneyMap() {
                                         <p className="text-sm text-zinc-500 font-medium leading-relaxed">{step.desc}</p>
 
                                         {i < NEW_JOURNEY.length - 1 && (
-                                            <ArrowRight className="absolute -right-6 top-1/2 -translate-y-1/2 text-emerald-300 w-6 h-6 hidden md:block" />
+                                            <ArrowRight strokeWidth={1.5} className="absolute -right-6 top-1/2 -translate-y-1/2 text-zinc-500 w-4.5 h-4.5 hidden md:block" />
                                         )}
                                     </motion.div>
                                 ))}

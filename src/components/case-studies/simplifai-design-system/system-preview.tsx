@@ -154,7 +154,7 @@ export function SystemPreview() {
                                         {s.placeholder}
                                     </div>
                                     {s.tag === "error" && (
-                                        <div className="text-[9px] text-red-500 mt-0.5">This field is required</div>
+                                        <div className="text-[9px] text-red-600 mt-0.5">This field is required</div>
                                     )}
                                 </div>
                             ))}

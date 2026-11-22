@@ -26,7 +26,7 @@ export default function AiMatchEnginePage() {
                 role="Design Engineer"
                 timeline="3 Days"
                 readTime="4 min read"
-                accentClass="text-indigo-600"
+                accentClass="text-zinc-600"
                 spotlight="rgba(99, 102, 241, 0.10)"
             />
 
@@ -39,7 +39,7 @@ export default function AiMatchEnginePage() {
                     viewport={{ once: true, margin: "-100px" }}
                     className="mb-32"
                 >
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-8 text-zinc-900">
+                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6 text-zinc-900">
                         The matching problem
                     </h2>
                     <div className="prose prose-zinc prose-lg max-w-3xl">
@@ -59,7 +59,7 @@ export default function AiMatchEnginePage() {
                     viewport={{ once: true, margin: "-100px" }}
                     className="mb-32"
                 >
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-8 text-zinc-900">
+                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6 text-zinc-900">
                         The "Agent Console" Pattern
                     </h2>
                     <div className="prose prose-zinc prose-lg max-w-3xl mb-12">
@@ -83,7 +83,7 @@ export default function AiMatchEnginePage() {
                     viewport={{ once: true, margin: "-100px" }}
                     className="mb-32"
                 >
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-8 text-zinc-900">
+                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6 text-zinc-900">
                         Dual-Agent Architecture
                     </h2>
                     <div className="prose prose-zinc prose-lg max-w-3xl mb-12">
@@ -93,23 +93,23 @@ export default function AiMatchEnginePage() {
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                        <div className="col-span-1 md:col-span-2 bg-indigo-50/50 border border-indigo-100 p-8 rounded-3xl">
-                            <BrainCircuit className="w-8 h-8 text-indigo-500 mb-4" />
+                        <div className="col-span-1 md:col-span-2 bg-zinc-100/50 border border-zinc-200 p-8 rounded-3xl">
+                            <BrainCircuit strokeWidth={1.5} className="w-8 h-8 text-zinc-600 mb-4" />
                             <h3 className="text-xl font-bold text-zinc-900 mb-2">The Analyzer</h3>
                             <p className="text-zinc-600">Parses the JD against my experience and drafts an initial compatibility score, strengths, and gaps.</p>
                         </div>
-                        <div className="col-span-1 bg-rose-50/50 border border-rose-100 p-8 rounded-3xl">
-                            <Target className="w-8 h-8 text-rose-500 mb-4" />
+                        <div className="col-span-1 bg-zinc-100/50 border border-zinc-200 p-8 rounded-3xl">
+                            <Target strokeWidth={1.5} className="w-8 h-8 text-zinc-600 mb-4" />
                             <h3 className="text-xl font-bold text-zinc-900 mb-2">The Critic</h3>
                             <p className="text-zinc-600">A secondary LLM prompt designed exclusively to find flaws in the Analyzer's logic.</p>
                         </div>
-                        <div className="col-span-1 bg-amber-50/50 border border-amber-100 p-8 rounded-3xl">
-                            <Zap className="w-8 h-8 text-amber-500 mb-4" />
+                        <div className="col-span-1 bg-zinc-100/50 border border-zinc-200 p-8 rounded-3xl">
+                            <Zap strokeWidth={1.5} className="w-8 h-8 text-zinc-600 mb-4" />
                             <h3 className="text-xl font-bold text-zinc-900 mb-2">Server-Sent Events</h3>
                             <p className="text-zinc-600">The route returns a ReadableStream as text/event-stream, so each agent step reaches the UI as it happens instead of after the whole run.</p>
                         </div>
-                        <div className="col-span-1 md:col-span-2 bg-emerald-50/50 border border-emerald-100 p-8 rounded-3xl">
-                            <Database className="w-8 h-8 text-emerald-500 mb-4" />
+                        <div className="col-span-1 md:col-span-2 bg-zinc-100/50 border border-zinc-200 p-8 rounded-3xl">
+                            <Database strokeWidth={1.5} className="w-8 h-8 text-zinc-600 mb-4" />
                             <h3 className="text-xl font-bold text-zinc-900 mb-2">Supabase Analytics</h3>
                             <p className="text-zinc-600">Every analyzed JD is stored securely in PostgreSQL to help me track inbound demand.</p>
                         </div>
@@ -123,7 +123,7 @@ export default function AiMatchEnginePage() {
                     viewport={{ once: true, margin: "-100px" }}
                     className="mb-32"
                 >
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-8 text-zinc-900">
+                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6 text-zinc-900">
                         Where it breaks
                     </h2>
                     <div className="prose prose-zinc prose-lg max-w-3xl mb-12">
@@ -145,14 +145,13 @@ export default function AiMatchEnginePage() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, margin: "-100px" }}
                 >
-                    <div className="bg-zinc-900 rounded-3xl p-12 text-center relative overflow-hidden border border-zinc-800">
-                        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-indigo-500/20 rounded-full blur-[100px] pointer-events-none" />
+                    <div className="bg-zinc-900 rounded-3xl p-8 text-center relative overflow-hidden border border-zinc-800">
                         
-                        <Bot className="w-12 h-12 text-indigo-400 mx-auto mb-6 relative z-10" />
+                        <Bot strokeWidth={1.5} className="w-12 h-12 text-zinc-500 mx-auto mb-6 relative z-10" />
                         <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6 text-white relative z-10">
                             What it actually does
                         </h2>
-                        <p className="text-xl text-zinc-400 max-w-2xl mx-auto mb-10 relative z-10">
+                        <p className="text-xl text-zinc-500 max-w-2xl mx-auto mb-10 relative z-10">
                             It answers one question a static case study index cannot: does this specific job description line up with what I have actually built. The output is a match score, named strengths, and named gaps — including the gaps that count against me.
                         </p>
                     </div>

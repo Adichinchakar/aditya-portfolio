@@ -3,7 +3,7 @@ import { motion } from "@/lib/motion";
 
 export function Setup() {
     return (
-        <section className="py-24 bg-white">
+        <section className="py-24 md:py-32 bg-white">
             <div className="container mx-auto px-6 max-w-4xl">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -26,7 +26,7 @@ export function Setup() {
                         </div>
                     </div>
 
-                    <h2 className="text-3xl md:text-5xl font-black text-zinc-900 tracking-tight mb-8">
+                    <h2 className="text-3xl md:text-5xl font-black text-zinc-900 tracking-tight mb-6">
                         The "Super-App" Paradox
                     </h2>
 
@@ -40,7 +40,7 @@ export function Setup() {
                         <p className="mb-4">
                             The pattern was consistent: support ticket spikes correlate with feature launches, not outages. Users aren't failing because the product is broken — they're failing because the navigation model no longer matches their intent.
                         </p>
-                        <p className="text-sm text-zinc-400 font-mono border-l-2 border-zinc-200 pl-4">
+                        <p className="text-sm text-zinc-500 font-mono border-l-2 border-zinc-200 pl-4">
                             Methodology note: This is an unsolicited competitive audit. Validation would require instrumented A/B testing in production — estimated feasibility: 8-week sprint with analytics infrastructure in place.
                         </p>
                     </div>

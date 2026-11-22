@@ -80,7 +80,7 @@ export function Hero() {
                             className="px-6 py-3 rounded-lg bg-zinc-900 text-white font-medium text-sm flex items-center gap-2 hover:bg-zinc-800 active:scale-[0.98] transition-colors shadow-sm group"
                         >
                             See the work
-                            <ChevronRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+                            <ChevronRight strokeWidth={1.5} className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                         </Link>
                         <button
                             onClick={() => setIsContactSheetOpen(true)}
@@ -108,7 +108,7 @@ export function Hero() {
                                             <span className="text-3xl font-semibold tracking-tight text-zinc-900 leading-none tabular-nums">
                                                 {stat.value}
                                             </span>
-                                            <ArrowUpRight className="w-4 h-4 text-zinc-400 group-hover:text-zinc-700 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" aria-hidden="true" />
+                                            <ArrowUpRight strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-hover:text-zinc-700 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" aria-hidden="true" />
                                         </div>
                                         <span className="text-sm text-zinc-500 leading-snug">
                                             {stat.label}

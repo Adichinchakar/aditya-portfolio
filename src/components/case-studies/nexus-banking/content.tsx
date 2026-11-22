@@ -18,7 +18,7 @@ const summaryItems = [
         id: "role",
         icon: Layout,
         iconBg: "bg-blue-500/10",
-        iconColor: "text-blue-500",
+        iconColor: "text-blue-700",
         spotlight: "rgba(59, 130, 246, 0.10)",
         hoverBorder: "hover:border-blue-300/50",
         label: "My Role",
@@ -39,7 +39,7 @@ const summaryItems = [
         content: (
             <>
                 <p className="text-lg font-semibold text-zinc-900">3 Weeks</p>
-                <p className="text-zinc-400 text-sm font-medium mt-1">Unsolicited UX Strategy · FinTech</p>
+                <p className="text-zinc-500 text-sm font-medium mt-1">Unsolicited UX Strategy · FinTech</p>
             </>
         ),
     },

@@ -14,7 +14,7 @@ export const Card = React.forwardRef<HTMLDivElement, CardProps>(
             <motion.div
                 ref={ref}
                 className={cn(
-                    "bg-zinc-900/50 backdrop-blur-xl border border-zinc-800 rounded-xl",
+                    "bg-white border border-zinc-200/80 shadow-[0_2px_12px_rgba(0,0,0,0.02)] rounded-2xl transition-all hover:shadow-[0_4px_24px_rgba(0,0,0,0.04)]",
                     className
                 )}
                 {...props}

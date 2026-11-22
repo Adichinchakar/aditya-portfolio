@@ -68,7 +68,7 @@ export default async function Image() {
                         }}
                     />
                     <span style={{ color: "#86efac", fontSize: 14, fontWeight: 700, letterSpacing: "0.08em" }}>
-                        OPEN TO REMOTE · LEAD / STAFF DESIGNER
+                        ACCESSIBILITY · AI · DESIGN SYSTEMS
                     </span>
                 </div>
 

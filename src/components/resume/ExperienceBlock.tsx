@@ -31,7 +31,7 @@ export function ExperienceBlock({ company, role, period, location, highlights, i
                     <h3 className="text-base font-semibold text-zinc-900 tracking-tight">{role}</h3>
                     <p className="text-sm font-medium text-zinc-500">{company} · {location}</p>
                 </div>
-                <span className="shrink-0 text-xs font-medium text-zinc-400 bg-zinc-100 px-2.5 py-1 rounded-full h-fit mt-0.5">
+                <span className="shrink-0 text-xs font-medium text-zinc-500 bg-zinc-100 px-2.5 py-1 rounded-full h-fit mt-0.5">
                     {period}
                 </span>
             </div>

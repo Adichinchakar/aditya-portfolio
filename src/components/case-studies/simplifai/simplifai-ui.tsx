@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from "@/lib/motion";
 /* ─── Browser Frame Helper ─────────────────────────────── */
 export function BrowserFrame({ url, children }: { url: string; children: React.ReactNode }) {
     return (
-        <div className="rounded-lg overflow-hidden border border-slate-300 shadow-2xl bg-slate-50 flex flex-col font-sans text-sm">
+        <div className="product rounded-lg overflow-hidden border border-slate-300 shadow-2xl bg-slate-50 flex flex-col font-sans text-sm">
             <div className="h-10 bg-[#f1f5f9] border-b border-slate-300 flex items-center px-4 gap-4 shrink-0">
                 <div className="flex gap-1.5">
                     <div className="w-3 h-3 rounded-full bg-[#ff5f56]" />
@@ -26,7 +26,7 @@ export function BrowserFrame({ url, children }: { url: string; children: React.R
 /* ─── Screen 1: The Builder Canvas ─────────────────────── */
 export function FlowBuilder() {
     return (
-        <div className="flex h-[600px] bg-[#fafafa]">
+        <div className="product flex h-[600px] bg-[#fafafa]">
             {/* Sidebar Tools */}
             <div className="w-64 border-r border-slate-200 bg-white flex flex-col shrink-0">
                 <div className="p-4 border-b border-slate-200 flex items-center gap-3">
@@ -91,7 +91,7 @@ export function FlowBuilder() {
 
                 <div className="absolute top-4 right-4 flex gap-2 z-10">
                     <button className="bg-white border border-slate-200 text-slate-600 px-3 py-1.5 rounded-md text-[12px] font-bold shadow-sm hover:bg-slate-50">Test Run</button>
-                    <button className="bg-indigo-600 text-white px-4 py-1.5 rounded-md text-[12px] font-bold shadow-sm shadow-indigo-600/20 hover:bg-indigo-700">Publish</button>
+                    <button className="bg-indigo-600 text-white px-4 py-1.5 rounded-md text-[12px] font-bold shadow-sm hover:bg-indigo-700">Publish</button>
                 </div>
 
                 {/* Nodes & Edges SVG */}
@@ -118,7 +118,7 @@ export function FlowBuilder() {
                 </div>
 
                 {/* Node: OpenAI */}
-                <div className="absolute left-[380px] top-[115px] w-[200px] bg-white border-2 border-emerald-500 rounded-xl shadow-lg shadow-emerald-500/10 flex flex-col overflow-hidden z-20">
+                <div className="absolute left-[380px] top-[115px] w-[200px] bg-white border-2 border-emerald-500 rounded-xl shadow-lg flex flex-col overflow-hidden z-20">
                     <div className="bg-emerald-50 px-3 py-2 border-b border-emerald-100 flex items-center gap-2">
                         <div className="w-5 h-5 bg-emerald-100 text-emerald-600 rounded flex items-center justify-center text-xs">✨</div>
                         <div className="text-[12px] font-bold text-slate-700">Extract Details</div>
@@ -321,7 +321,7 @@ export function SimplifaiUI() {
     const [view, setView] = useState<"canvas" | "logs">("canvas");
 
     return (
-        <section className="py-24 px-6 bg-slate-50 relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-slate-50 relative overflow-hidden">
             {/* Background pattern */}
             <div className="absolute inset-0 z-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#000 1px, transparent 1px)', backgroundSize: '24px 24px' }} />
 
@@ -336,7 +336,7 @@ export function SimplifaiUI() {
                         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-100 border border-indigo-200 text-indigo-700 text-[11px] font-black uppercase tracking-[0.2em] mb-6">
                             04b — B2B Workflow Automation
                         </div>
-                        <h2 className="text-4xl md:text-5xl font-black tracking-tight text-slate-900 mb-4">
+                        <h2 className="text-4xl md:text-5xl font-black tracking-tight text-slate-900 mb-6">
                             Production-Grade Reality
                         </h2>
                         <p className="text-lg text-slate-600 font-medium leading-relaxed">
@@ -361,7 +361,8 @@ export function SimplifaiUI() {
                 </motion.div>
 
                 <div className="relative w-full overflow-x-auto pb-6 -mx-6 px-6 sm:mx-0 sm:px-0">
-                    <div className="min-w-[900px]">
+                    {/* Decorative replica — see note in simplifai/hero.tsx. */}
+                    <div inert aria-hidden="true" className="min-w-[900px]">
                         <AnimatePresence mode="wait">
                             <motion.div
                                 key={view}

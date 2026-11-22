@@ -7,7 +7,7 @@ import { Atom, Component, Layers, ChevronRight, Zap } from "lucide-react";
 type Level = "atoms" | "molecules" | "organisms";
 
 const levels: Record<Level, {
-    icon: React.ElementType;
+    icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
     color: string;
     bgColor: string;
     borderColor: string;
@@ -105,7 +105,7 @@ function MoleculePreview() {
         <div className="grid grid-cols-2 gap-4">
             {/* Button */}
             <div className="flex flex-col items-start gap-2">
-                <div className="text-[10px] font-bold text-zinc-400 uppercase tracking-widest">Button</div>
+                <div className="text-[10px] font-bold text-zinc-500 uppercase tracking-widest">Button</div>
                 <button
                     onMouseDown={() => setPressed(true)}
                     onMouseUp={() => setPressed(false)}
@@ -117,7 +117,7 @@ function MoleculePreview() {
             </div>
             {/* Input */}
             <div className="flex flex-col items-start gap-2">
-                <div className="text-[10px] font-bold text-zinc-400 uppercase tracking-widest">Input</div>
+                <div className="text-[10px] font-bold text-zinc-500 uppercase tracking-widest">Input</div>
                 <input
                     className="w-full px-3 py-2 rounded-lg border border-zinc-200 text-sm text-zinc-700 bg-white focus:outline-none focus:ring-2 focus:ring-purple-500/30 focus:border-purple-400 placeholder:text-zinc-400"
                     placeholder="Search flows..."
@@ -126,7 +126,7 @@ function MoleculePreview() {
             </div>
             {/* Badge */}
             <div className="flex flex-col items-start gap-2">
-                <div className="text-[10px] font-bold text-zinc-400 uppercase tracking-widest">Badge</div>
+                <div className="text-[10px] font-bold text-zinc-500 uppercase tracking-widest">Badge</div>
                 <div className="flex gap-2">
                     <span className="px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold">Active</span>
                     <span className="px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-xs font-semibold">Review</span>
@@ -134,12 +134,12 @@ function MoleculePreview() {
             </div>
             {/* Avatar row */}
             <div className="flex flex-col items-start gap-2">
-                <div className="text-[10px] font-bold text-zinc-400 uppercase tracking-widest">User Row</div>
+                <div className="text-[10px] font-bold text-zinc-500 uppercase tracking-widest">User Row</div>
                 <div className="flex items-center gap-2">
-                    <div className="w-8 h-8 rounded-full bg-gradient-to-br from-purple-500 to-blue-500 ring-2 ring-white" />
+                    <div className="w-8 h-8 rounded-full bg-zinc-300 ring-2 ring-white" />
                     <div>
                         <div className="text-xs font-semibold text-zinc-800">Aditya C.</div>
-                        <div className="text-[10px] text-zinc-400">Lead Designer</div>
+                        <div className="text-[10px] text-zinc-500">Lead Designer</div>
                     </div>
                     <div className="w-2 h-2 rounded-full bg-emerald-500 ml-auto ring-1 ring-white" />
                 </div>
@@ -167,7 +167,7 @@ function OrganismPreview() {
                         <button
                             key={t}
                             onClick={() => setActiveTab(i)}
-                            className={`px-3 py-1 rounded-md text-xs font-semibold transition-all ${activeTab === i ? "bg-white shadow-sm text-purple-700 border border-zinc-200" : "text-zinc-400 hover:text-zinc-600"}`}
+                            className={`px-3 py-1 rounded-md text-xs font-semibold transition-all ${activeTab === i ? "bg-white shadow-sm text-purple-700 border border-zinc-200" : "text-zinc-500 hover:text-zinc-600"}`}
                         >
                             {t}
                         </button>
@@ -184,7 +184,7 @@ function OrganismPreview() {
                     <div key={i} className="flex items-center justify-between p-3 rounded-xl border border-zinc-100 hover:border-zinc-200 hover:bg-zinc-50 transition-all">
                         <div>
                             <div className="text-xs font-semibold text-zinc-800">{row.name}</div>
-                            <div className="text-[10px] text-zinc-400 mt-0.5">{row.runs} runs this week</div>
+                            <div className="text-[10px] text-zinc-500 mt-0.5">{row.runs} runs this week</div>
                         </div>
                         <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${row.status === "Active" ? "bg-emerald-50 text-emerald-700 border border-emerald-200" : "bg-amber-50 text-amber-700 border border-amber-200"}`}>
                             {row.status}
@@ -202,7 +202,7 @@ export function AtomicExplorer() {
     const LevelIcon = level.icon;
 
     return (
-        <section className="py-24 px-6 bg-white border-t border-zinc-100">
+        <section className="py-24 md:py-32 px-6 bg-white border-t border-zinc-100">
             <div className="container mx-auto max-w-6xl">
 
                 {/* Header */}
@@ -224,7 +224,7 @@ export function AtomicExplorer() {
                         className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4"
                     >
                         Built from the ground up,<br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">
+                        <span className="">
                             one atom at a time.
                         </span>
                     </motion.h2>
@@ -260,7 +260,7 @@ export function AtomicExplorer() {
                                         }`}
                                 >
                                     <div className={`mt-0.5 w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 ${isActive ? levels[lvl].bgColor : "bg-white border border-zinc-200"}`}>
-                                        <LvlIcon className={`w-4 h-4 ${isActive ? levels[lvl].color : "text-zinc-400"}`} />
+                                        <LvlIcon className={`w-4 h-4 ${isActive ? levels[lvl].color : "text-zinc-500"}`} />
                                     </div>
                                     <div className="flex-1 min-w-0">
                                         <div className="flex items-center gap-2 mb-1">
@@ -308,7 +308,7 @@ export function AtomicExplorer() {
                                 <div className="w-2.5 h-2.5 rounded-full bg-amber-400" />
                                 <div className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
                             </div>
-                            <div className="ml-2 text-xs font-mono text-zinc-400 bg-white px-3 py-1 rounded-lg border border-zinc-200">
+                            <div className="ml-2 text-xs font-mono text-zinc-500 bg-white px-3 py-1 rounded-lg border border-zinc-200">
                                 design-system / {activeLevel}
                             </div>
                         </div>
@@ -337,8 +337,8 @@ export function AtomicExplorer() {
                                                 </div>
                                                 <div className="text-center">
                                                     <div className="text-xs font-bold text-zinc-700">{atom.label}</div>
-                                                    <div className="text-[10px] font-mono text-blue-500 mt-0.5">{atom.token}</div>
-                                                    <div className="text-[10px] text-zinc-400 mt-0.5">{atom.value}</div>
+                                                    <div className="text-[10px] font-mono text-blue-600 mt-0.5">{atom.token}</div>
+                                                    <div className="text-[10px] text-zinc-500 mt-0.5">{atom.value}</div>
                                                 </div>
                                             </motion.div>
                                         ))}
@@ -346,13 +346,13 @@ export function AtomicExplorer() {
                                 )}
                                 {activeLevel === "molecules" && (
                                     <div className="bg-white rounded-2xl border border-zinc-200 p-6">
-                                        <div className="text-xs font-bold text-zinc-400 uppercase tracking-widest mb-5">Interactive Components</div>
+                                        <div className="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-5">Interactive Components</div>
                                         <MoleculePreview />
                                     </div>
                                 )}
                                 {activeLevel === "organisms" && (
                                     <div className="flex flex-col gap-4">
-                                        <div className="text-xs font-bold text-zinc-400 uppercase tracking-widest">Flow Dashboard — Full Page Section</div>
+                                        <div className="text-xs font-bold text-zinc-500 uppercase tracking-widest">Flow Dashboard — Full Page Section</div>
                                         <OrganismPreview />
                                     </div>
                                 )}

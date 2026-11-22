@@ -6,7 +6,7 @@ import { Lightbulb, ArrowRight, BrainCircuit } from "lucide-react";
 
 export function Insight() {
     return (
-        <section className="py-24 px-6 bg-zinc-950 relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-zinc-950 relative overflow-hidden">
             {/* Background elements */}
             <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-blue-900/10 to-transparent pointer-events-none" aria-hidden="true" />
             <div className="absolute -top-24 -right-24 w-96 h-96 bg-blue-500/10 rounded-full blur-[100px] pointer-events-none" aria-hidden="true" />

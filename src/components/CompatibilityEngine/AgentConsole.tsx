@@ -46,9 +46,9 @@ function getAgentStates(logs: LogEntry[]) {
 }
 
 function getIconForLog(message: string) {
-  if (message.includes('[Agent A]')) return <Terminal aria-hidden="true" className="w-3.5 h-3.5 text-indigo-500" />;
-  if (message.includes('[Agent B]')) return <Cpu aria-hidden="true" className="w-3.5 h-3.5 text-violet-500" />;
-  return <Database aria-hidden="true" className="w-3.5 h-3.5 text-emerald-500" />;
+  if (message.includes('[Agent A]')) return <Terminal strokeWidth={1.5} aria-hidden="true" className="w-4 h-4 text-indigo-500" />;
+  if (message.includes('[Agent B]')) return <Cpu strokeWidth={1.5} aria-hidden="true" className="w-4 h-4 text-violet-500" />;
+  return <Database strokeWidth={1.5} aria-hidden="true" className="w-4 h-4 text-emerald-500" />;
 }
 
 export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
@@ -80,7 +80,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
   };
 
   return (
-    <div className="w-full bg-white/70 backdrop-blur-xl rounded-[2rem] border border-zinc-200/60 shadow-[0_8px_40px_-12px_rgb(0,0,0,0.07)] overflow-hidden">
+    <div className="w-full bg-white rounded-[2rem] border border-zinc-200/60 shadow-[0_8px_40px_-12px_rgb(0,0,0,0.07)] overflow-hidden">
 
       {/* Header */}
       <div className="flex items-center justify-between px-7 pt-6 pb-5">
@@ -96,7 +96,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
         </div>
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-1.5 text-zinc-500">
-            <Clock aria-hidden="true" className="w-3.5 h-3.5" />
+            <Clock strokeWidth={1.5} aria-hidden="true" className="w-4 h-4" />
             <span className="text-xs font-mono tabular-nums">{formatElapsed(elapsed)}</span>
           </div>
           {onAbort && (
@@ -105,7 +105,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-100 hover:bg-rose-50 border border-zinc-200 hover:border-rose-200 text-zinc-500 hover:text-rose-500 transition-all duration-200 text-[10px] font-mono font-bold uppercase tracking-wider"
               aria-label="Stop analysis"
             >
-              <Square aria-hidden="true" className="w-2.5 h-2.5 fill-current" />
+              <Square strokeWidth={1.5} aria-hidden="true" className="w-4 h-4 fill-current" />
               Stop
             </button>
           )}
@@ -153,7 +153,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
         }`}>
           <div className="flex items-center justify-between mb-2.5">
             <div className="flex items-center gap-2">
-              <Terminal aria-hidden="true" className={`w-3.5 h-3.5 ${agents.a.state === 'active' ? 'text-indigo-500' : 'text-zinc-500'}`} />
+              <Terminal strokeWidth={1.5} aria-hidden="true" className={`w-3.5 h-3.5 ${agents.a.state === 'active' ? 'text-indigo-500' : 'text-zinc-500'}`} />
               <span className={`text-[10px] font-mono font-bold uppercase tracking-wider ${agents.a.state === 'active' ? 'text-indigo-700' : 'text-zinc-500'}`}>
                 Agent A · Analyzer
               </span>
@@ -165,7 +165,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
               </span>
             )}
             {agents.a.state === 'done' && (
-              <CheckCircle aria-label="Agent A complete" className="w-3.5 h-3.5 text-emerald-500" />
+              <CheckCircle strokeWidth={1.5} aria-label="Agent A complete" className="w-4 h-4 text-emerald-500" />
             )}
           </div>
           <p className="text-[11px] text-zinc-500 leading-snug line-clamp-2">
@@ -195,7 +195,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
         }`}>
           <div className="flex items-center justify-between mb-2.5">
             <div className="flex items-center gap-2">
-              <Cpu aria-hidden="true" className={`w-3.5 h-3.5 ${agents.b.state === 'active' ? 'text-violet-500' : 'text-zinc-500'}`} />
+              <Cpu strokeWidth={1.5} aria-hidden="true" className={`w-3.5 h-3.5 ${agents.b.state === 'active' ? 'text-violet-500' : 'text-zinc-500'}`} />
               <span className={`text-[10px] font-mono font-bold uppercase tracking-wider ${agents.b.state === 'active' ? 'text-violet-700' : 'text-zinc-500'}`}>
                 Agent B · Critic
               </span>
@@ -207,7 +207,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
               </span>
             )}
             {agents.b.state === 'done' && (
-              <CheckCircle aria-label="Agent B complete" className="w-3.5 h-3.5 text-emerald-500" />
+              <CheckCircle strokeWidth={1.5} aria-label="Agent B complete" className="w-4 h-4 text-emerald-500" />
             )}
           </div>
           <p className="text-[11px] text-zinc-500 leading-snug line-clamp-2">

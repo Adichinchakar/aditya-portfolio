@@ -34,11 +34,11 @@ export function ComponentPlayground() {
     const surfaceAlt = isDark ? "bg-zinc-800" : "bg-zinc-50";
     const border = isDark ? "border-zinc-700" : "border-zinc-200";
     const textPrimary = isDark ? "text-white" : "text-zinc-900";
-    const textSecondary = isDark ? "text-zinc-400" : "text-zinc-500";
-    const iconColor = isDark ? "text-zinc-400" : "text-zinc-500";
+    const textSecondary = isDark ? "text-zinc-500" : "text-zinc-500";
+    const iconColor = isDark ? "text-zinc-500" : "text-zinc-500";
 
     return (
-        <section className="py-24 px-6 bg-white border-t border-zinc-100">
+        <section className="py-24 md:py-32 px-6 bg-white border-t border-zinc-100">
             <div className="container mx-auto max-w-6xl">
 
                 {/* Header */}
@@ -60,7 +60,7 @@ export function ComponentPlayground() {
                         className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4"
                     >
                         Tweak the knobs.<br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600">
+                        <span className="">
                             Watch the system flex.
                         </span>
                     </motion.h2>
@@ -87,11 +87,11 @@ export function ComponentPlayground() {
 
                         {/* Theme */}
                         <div>
-                            <label className="text-xs font-bold uppercase tracking-widest text-zinc-400 mb-3 block">
-                                Theme <span className="font-mono text-zinc-300 normal-case tracking-normal">--color-scheme</span>
+                            <label className="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-3 block">
+                                Theme <span className="font-mono text-zinc-500 normal-case tracking-normal">--color-scheme</span>
                             </label>
                             <div className="flex gap-2 p-1 bg-white border border-zinc-200 rounded-xl">
-                                {([["light", Sun], ["dark", Moon]] as [Theme, React.ElementType][]).map(([t, Icon]) => (
+                                {([["light", Sun], ["dark", Moon]] as [Theme, React.ComponentType<React.SVGProps<SVGSVGElement>>][]).map(([t, Icon]) => (
                                     <button
                                         key={t}
                                         onClick={() => setTheme(t)}
@@ -111,11 +111,11 @@ export function ComponentPlayground() {
 
                         {/* Density */}
                         <div>
-                            <label className="text-xs font-bold uppercase tracking-widest text-zinc-400 mb-3 block">
-                                Density <span className="font-mono text-zinc-300 normal-case tracking-normal">--space-scale</span>
+                            <label className="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-3 block">
+                                Density <span className="font-mono text-zinc-500 normal-case tracking-normal">--space-scale</span>
                             </label>
                             <div className="flex gap-2 p-1 bg-white border border-zinc-200 rounded-xl">
-                                {([["comfortable", AlignJustify], ["compact", AlignCenterHorizontal]] as [Density, React.ElementType][]).map(([d, Icon]) => (
+                                {([["comfortable", AlignJustify], ["compact", AlignCenterHorizontal]] as [Density, React.ComponentType<React.SVGProps<SVGSVGElement>>][]).map(([d, Icon]) => (
                                     <button
                                         key={d}
                                         onClick={() => setDensity(d)}
@@ -133,8 +133,8 @@ export function ComponentPlayground() {
 
                         {/* Radius */}
                         <div>
-                            <label className="text-xs font-bold uppercase tracking-widest text-zinc-400 mb-3 block">
-                                Border Radius <span className="font-mono text-zinc-300 normal-case tracking-normal">--radius</span>
+                            <label className="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-3 block">
+                                Border Radius <span className="font-mono text-zinc-500 normal-case tracking-normal">--radius</span>
                             </label>
                             <div className="grid grid-cols-4 gap-2">
                                 {(["none", "sm", "lg", "full"] as Radius[]).map((r) => (
@@ -154,18 +154,18 @@ export function ComponentPlayground() {
 
                         {/* Token readout */}
                         <div className="pt-2 border-t border-zinc-200">
-                            <div className="text-xs font-bold uppercase tracking-widest text-zinc-400 mb-3">Active Token Set</div>
+                            <div className="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-3">Active Token Set</div>
                             <div className="space-y-2 font-mono text-xs">
                                 <div className="flex justify-between">
-                                    <span className="text-zinc-400">color-scheme:</span>
+                                    <span className="text-zinc-500">color-scheme:</span>
                                     <span className="text-purple-600 font-semibold">{theme}</span>
                                 </div>
                                 <div className="flex justify-between">
-                                    <span className="text-zinc-400">space-scale:</span>
+                                    <span className="text-zinc-500">space-scale:</span>
                                     <span className="text-blue-600 font-semibold">{density === "comfortable" ? "1.0×" : "0.75×"}</span>
                                 </div>
                                 <div className="flex justify-between">
-                                    <span className="text-zinc-400">radius:</span>
+                                    <span className="text-zinc-500">radius:</span>
                                     <span className="text-indigo-600 font-semibold">--radius-{radius}</span>
                                 </div>
                             </div>
@@ -201,7 +201,7 @@ export function ComponentPlayground() {
                                     <div className="flex items-center gap-3">
                                         <Search className={`w-4 h-4 ${iconColor}`} />
                                         <Bell className={`w-4 h-4 ${iconColor}`} />
-                                        <div className="w-7 h-7 rounded-full bg-gradient-to-br from-purple-500 to-blue-500" />
+                                        <div className="w-7 h-7 rounded-full bg-zinc-300" />
                                     </div>
                                 </div>
 
@@ -244,7 +244,7 @@ export function ComponentPlayground() {
                                                     </div>
                                                     <span className={`text-[10px] font-bold px-2 py-0.5 ${radiusMap[radius]} ${row.status === "Active"
                                                         ? isDark ? "bg-emerald-900/30 text-emerald-400 border border-emerald-800" : "bg-emerald-50 text-emerald-700 border border-emerald-200"
-                                                        : isDark ? "bg-zinc-800 text-zinc-400 border border-zinc-700" : "bg-zinc-100 text-zinc-500 border border-zinc-200"
+                                                        : isDark ? "bg-zinc-800 text-zinc-500 border border-zinc-700" : "bg-zinc-100 text-zinc-500 border border-zinc-200"
                                                         }`}>{row.status}</span>
                                                 </div>
                                             ))}

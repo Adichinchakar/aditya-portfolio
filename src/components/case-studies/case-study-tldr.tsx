@@ -19,7 +19,7 @@ export interface CaseStudyTldrProps {
     timeline: string;
     /** Reuse the readTime value from src/data/projects.ts */
     readTime: string;
-    /** Tailwind text color for stat numbers, e.g. "text-emerald-600". Must pass AA on the card bg. */
+    /** Tailwind text color for stat numbers, e.g. "text-zinc-600". Must pass AA on the card bg. */
     accentClass?: string;
     /** rgba() string for the cursor spotlight, e.g. "rgba(16,185,129,0.10)" */
     spotlight?: string;
@@ -58,12 +58,12 @@ export function CaseStudyTldr({
         card: dark
             ? "bg-zinc-900 border-white/10 shadow-[0_4px_24px_rgb(0,0,0,0.4)]"
             : "bg-white border-zinc-200/80 shadow-[0_4px_24px_rgb(0,0,0,0.07)] hover:shadow-[0_8px_32px_rgb(0,0,0,0.12)]",
-        label: dark ? "text-zinc-500" : "text-zinc-400",
+        label: dark ? "text-zinc-500" : "text-zinc-500",
         hook: dark ? "text-white" : "text-zinc-900",
-        accent: accentClass ?? (dark ? "text-indigo-400" : "text-zinc-900"),
-        statLabel: dark ? "text-zinc-400" : "text-zinc-500",
+        accent: accentClass ?? (dark ? "text-zinc-500" : "text-zinc-900"),
+        statLabel: dark ? "text-zinc-500" : "text-zinc-500",
         divider: dark ? "border-white/10" : "border-zinc-100",
-        metaText: dark ? "text-zinc-400" : "text-zinc-500",
+        metaText: dark ? "text-zinc-500" : "text-zinc-500",
         metaRole: dark ? "text-zinc-200" : "text-zinc-700",
         metaDot: dark ? "text-zinc-700" : "text-zinc-300",
     };
@@ -98,8 +98,8 @@ export function CaseStudyTldr({
                                 <span className={cn(
                                     "px-2 py-0.5 rounded-full border text-[11px] font-bold uppercase tracking-wider",
                                     dark
-                                        ? "border-amber-400/40 bg-amber-400/10 text-amber-300"
-                                        : "border-amber-300 bg-amber-50 text-amber-800"
+                                        ? "border-zinc-300/40 bg-zinc-300/10 text-zinc-500"
+                                        : "border-zinc-300 bg-zinc-100 text-zinc-900"
                                 )}>
                                     {badge}
                                 </span>
@@ -134,7 +134,7 @@ export function CaseStudyTldr({
                             <span>{timeline}</span>
                             <span aria-hidden className={t.metaDot}>·</span>
                             <span className="inline-flex items-center gap-1.5">
-                                <Clock className="w-3.5 h-3.5" />
+                                <Clock strokeWidth={1.5} className="w-4 h-4" />
                                 {readTime}
                             </span>
                         </div>

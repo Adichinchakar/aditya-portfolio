@@ -19,10 +19,10 @@ const glanceCards = [
     {
         id: "role",
         icon: Layout,
-        iconBg: "bg-purple-500/10",
-        iconColor: "text-purple-500",
+        iconBg: "bg-zinc-900/10",
+        iconColor: "text-zinc-600",
         spotlight: "rgba(168, 85, 247, 0.10)",
-        hoverBorder: "hover:border-purple-300/50",
+        hoverBorder: "hover:border-zinc-300/50",
         label: "My Role",
         content: (
             <p className="text-lg font-semibold text-zinc-900 leading-snug">
@@ -33,10 +33,10 @@ const glanceCards = [
     {
         id: "timeline",
         icon: Clock,
-        iconBg: "bg-blue-500/10",
-        iconColor: "text-blue-700",
+        iconBg: "bg-zinc-900/10",
+        iconColor: "text-zinc-600",
         spotlight: "rgba(59, 130, 246, 0.10)",
-        hoverBorder: "hover:border-blue-300/50",
+        hoverBorder: "hover:border-zinc-300/50",
         label: "Timeline & Scope",
         content: (
             <>
@@ -48,10 +48,10 @@ const glanceCards = [
     {
         id: "tools",
         icon: Wrench,
-        iconBg: "bg-emerald-500/10",
-        iconColor: "text-emerald-500",
+        iconBg: "bg-zinc-900/10",
+        iconColor: "text-zinc-600",
         spotlight: "rgba(16, 185, 129, 0.10)",
-        hoverBorder: "hover:border-emerald-300/50",
+        hoverBorder: "hover:border-zinc-300/50",
         label: "Tools",
         content: (
             <div className="flex flex-wrap gap-2">
@@ -72,7 +72,7 @@ const glanceCards = [
 
 export default function SimplifaiPage() {
     return (
-        <div className="min-h-screen bg-zinc-50 text-zinc-800 selection:bg-purple-500/30">
+        <div className="min-h-screen bg-zinc-50 text-zinc-800 selection:bg-zinc-900/30">
             {/* Hero */}
             <Hero />
 
@@ -88,7 +88,7 @@ export default function SimplifaiPage() {
                 role="Product Design & UX Lead"
                 timeline="2021 – 2023 · B2B SaaS"
                 readTime="8 min read"
-                accentClass="text-purple-700"
+                accentClass="text-zinc-600"
                 spotlight="rgba(168, 85, 247, 0.10)"
             />
 
@@ -97,7 +97,7 @@ export default function SimplifaiPage() {
 
             {/* Hook Model */}
             <HookModel
-                accentColor="text-purple-400"
+                accentColor="text-zinc-500"
                 external="Operations manager files a support ticket: 'I need IT to change a workflow rule.' That ticket takes 3–5 days. The business rule changed yesterday."
                 internal="Manager frustration: 'Why do I need a developer to do something I could explain in one sentence?'"
                 action="Open Flow Builder. Drag one node onto the canvas. Connect it."
@@ -115,7 +115,7 @@ export default function SimplifaiPage() {
             <DesignProcess />
 
             {/* Design Leadership */}
-            <section className="py-24 px-6 bg-white border-y border-zinc-100">
+            <section className="py-24 md:py-32 px-6 bg-white border-y border-zinc-100">
                 <div className="container mx-auto max-w-5xl">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -123,8 +123,8 @@ export default function SimplifaiPage() {
                         viewport={{ once: true }}
                         className="mb-12"
                     >
-                        <p className="text-xs font-mono font-bold text-purple-600 uppercase tracking-[0.2em] mb-4">03 — Design Leadership</p>
-                        <h2 className="text-4xl font-black tracking-tighter text-zinc-900 mb-4">Beyond the Screen</h2>
+                        <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">03 — Design Leadership</p>
+                        <h2 className="text-4xl font-black tracking-tighter text-zinc-900 mb-6">Beyond the Screen</h2>
                         <p className="text-lg text-zinc-600 max-w-2xl">
                             As the only senior designer on the product team, I owned the design function end-to-end — not just the pixels.
                         </p>
@@ -136,29 +136,29 @@ export default function SimplifaiPage() {
                                 num: "01",
                                 heading: "Weekly design crits",
                                 body: "Ran a standing Thursday critique with 3 designers and 2 frontend engineers. A simple feedback rubric cut revision cycles from 3+ rounds to 1.4.",
-                                color: "text-purple-600",
-                                bg: "bg-purple-50",
+                                color: "text-zinc-600",
+                                bg: "bg-zinc-100",
                             },
                             {
                                 num: "02",
                                 heading: "Mentored a junior designer",
                                 body: "Built a 60-day onboarding plan for the junior UX designer who joined in Q2 2022. They shipped their first solo feature within 10 weeks.",
-                                color: "text-blue-600",
-                                bg: "bg-blue-50",
+                                color: "text-zinc-600",
+                                bg: "bg-zinc-100",
                             },
                             {
                                 num: "03",
                                 heading: "Stakeholder alignment process",
                                 body: "Took design decisions to the VP of Product and CTO monthly as one-page decision logs: problem, options, call, success metric. Most change requests got resolved before high-fidelity.",
-                                color: "text-emerald-600",
-                                bg: "bg-emerald-50",
+                                color: "text-zinc-600",
+                                bg: "bg-zinc-100",
                             },
                             {
                                 num: "04",
                                 heading: "Established the first design system",
                                 body: "Built Simplifai's component library from nothing — semantic tokens, contribution rules, a 2-day workshop to drive adoption. 28 components, adopted by 5 teams with no hard forks.",
-                                color: "text-amber-600",
-                                bg: "bg-amber-50",
+                                color: "text-zinc-600",
+                                bg: "bg-zinc-100",
                             },
                         ].map((item) => (
                             <motion.div
@@ -190,7 +190,7 @@ export default function SimplifaiPage() {
             <BentoImpact />
 
             {/* Reflections */}
-            <section className="py-24 px-6 bg-white border-t border-zinc-100">
+            <section className="py-24 md:py-32 px-6 bg-white border-t border-zinc-100">
                 <div className="container mx-auto max-w-4xl">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -198,7 +198,7 @@ export default function SimplifaiPage() {
                         viewport={{ once: true }}
                         className="mb-12"
                     >
-                        <p className="text-xs font-mono font-bold text-purple-600 uppercase tracking-[0.2em] mb-4">Reflections</p>
+                        <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">Reflections</p>
                         <h2 className="text-4xl font-black tracking-tighter text-zinc-900">What Failed & What I'd Change</h2>
                     </motion.div>
 
@@ -210,8 +210,8 @@ export default function SimplifaiPage() {
                             className="rounded-[1.5rem] border border-zinc-200 bg-zinc-50/50 p-8"
                         >
                             <div className="flex items-start gap-4">
-                                <div className="w-10 h-10 rounded-2xl flex items-center justify-center shrink-0 bg-amber-500/10">
-                                    <AlertTriangle className="w-5 h-5 text-amber-500" />
+                                <div className="w-10 h-10 rounded-2xl flex items-center justify-center shrink-0 bg-zinc-900/10">
+                                    <AlertTriangle strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                                 </div>
                                 <div>
                                     <h3 className="text-lg font-bold text-zinc-900 mb-3">What didn&apos;t work: the canvas-first architecture</h3>
@@ -230,8 +230,8 @@ export default function SimplifaiPage() {
                             className="rounded-[1.5rem] border border-zinc-200 bg-zinc-50/50 p-8"
                         >
                             <div className="flex items-start gap-4">
-                                <div className="w-10 h-10 rounded-2xl flex items-center justify-center shrink-0 bg-blue-500/10">
-                                    <Lightbulb className="w-5 h-5 text-blue-700" />
+                                <div className="w-10 h-10 rounded-2xl flex items-center justify-center shrink-0 bg-zinc-900/10">
+                                    <Lightbulb strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                                 </div>
                                 <div>
                                     <h3 className="text-lg font-bold text-zinc-900 mb-3">If I started over: involve engineers earlier in IA decisions</h3>

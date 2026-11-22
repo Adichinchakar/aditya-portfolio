@@ -14,8 +14,7 @@ const JOURNEY = [
 
 export function TheInsight() {
     return (
-        <section className="py-24 px-6 bg-zinc-50 relative overflow-hidden">
-            <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-blue-500/5 rounded-full blur-[100px] pointer-events-none" aria-hidden="true" />
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 relative overflow-hidden">
 
             <div className="container mx-auto max-w-5xl relative z-10">
                 <motion.div
@@ -24,7 +23,7 @@ export function TheInsight() {
                     viewport={{ once: true }}
                     className="mb-12"
                 >
-                    <p className="text-xs font-mono font-bold text-blue-600 uppercase tracking-[0.2em] mb-4">
+                    <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">
                         02 — The Insight
                     </p>
                     <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-6">
@@ -44,9 +43,9 @@ export function TheInsight() {
                     initial={{ opacity: 0, x: -20 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
-                    className="relative pl-6 border-l-4 border-blue-500 mb-16"
+                    className="relative pl-6 border-l-4 border-zinc-900 mb-16"
                 >
-                    <MessageSquareQuote className="w-6 h-6 text-blue-400 mb-3" />
+                    <MessageSquareQuote strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-500 mb-3" />
                     <blockquote className="text-2xl font-bold text-zinc-800 leading-snug max-w-2xl mb-3">
                         &ldquo;I check contrast in a separate tool, copy values back to Figma, and still miss things — it breaks my flow completely.&rdquo;
                     </blockquote>
@@ -62,22 +61,22 @@ export function TheInsight() {
                 >
                     <div className="flex flex-wrap items-baseline justify-between gap-2 mb-6">
                         <h3 className="text-lg font-bold text-zinc-900">The friction map I drew from those conversations</h3>
-                        <p className="text-sm font-semibold text-rose-700">7 steps · 3 tool-switches · every switch a dropout point</p>
+                        <p className="text-sm font-semibold text-zinc-600">7 steps · 3 tool-switches · every switch a dropout point</p>
                     </div>
 
                     <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6" aria-label="Old accessibility-fix workflow, seven steps">
                         {JOURNEY.map((item, i) => (
                             <li
                                 key={i}
-                                className={`relative p-4 rounded-2xl border ${item.switchPoint ? "bg-rose-50 border-rose-200" : "bg-white border-zinc-200"}`}
+                                className={`relative p-4 rounded-2xl border ${item.switchPoint ? "bg-zinc-100 border-zinc-200" : "bg-white border-zinc-200"}`}
                             >
                                 <div className="flex items-center justify-between mb-2">
-                                    <span className={`text-[10px] font-mono font-bold ${item.switchPoint ? "text-rose-700" : "text-zinc-500"}`}>
+                                    <span className={`text-[10px] font-mono font-bold ${item.switchPoint ? "text-zinc-600" : "text-zinc-500"}`}>
                                         {String(i + 1).padStart(2, "0")}
                                     </span>
                                     {item.switchPoint && (
-                                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-rose-700 uppercase tracking-wider">
-                                            <ExternalLink className="w-3 h-3" aria-hidden="true" /> switch
+                                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-zinc-600 uppercase tracking-wider">
+                                            <ExternalLink strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" /> switch
                                         </span>
                                     )}
                                 </div>
@@ -87,8 +86,8 @@ export function TheInsight() {
                         ))}
                     </ol>
 
-                    <div className="flex items-center gap-3 p-4 rounded-2xl bg-blue-600 text-white">
-                        <ArrowRight className="w-5 h-5 shrink-0" aria-hidden="true" />
+                    <div className="flex items-center gap-3 p-4 rounded-2xl bg-zinc-900 text-white">
+                        <ArrowRight strokeWidth={1.5} className="w-4.5 h-4.5 shrink-0" aria-hidden="true" />
                         <p className="text-sm font-semibold leading-snug">
                             With Aulys: <strong>1 step, 0 switches.</strong> Spot, fix, and verify — without leaving the Figma canvas. The fix wasn&apos;t better tooling. It was <em>fewer tools</em>.
                         </p>
@@ -120,11 +119,11 @@ export function TheInsight() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.1 }}
-                            className="p-6 rounded-[1.5rem] bg-white border border-zinc-200 hover:border-blue-200 hover:shadow-md transition-all"
+                            className="p-6 rounded-[1.5rem] bg-white border border-zinc-200 hover:border-zinc-200 hover:shadow-md transition-all"
                         >
                             <div className="flex items-center gap-2 mb-3">
-                                <Lightbulb className="w-4 h-4 text-blue-600" />
-                                <span className="text-xs font-bold text-blue-600 uppercase tracking-widest">{item.label}</span>
+                                <Lightbulb strokeWidth={1.5} className="w-4 h-4 text-zinc-600" />
+                                <span className="text-xs font-bold text-zinc-600 uppercase tracking-widest">{item.label}</span>
                             </div>
                             <h3 className="text-base font-bold text-zinc-900 mb-2">{item.title}</h3>
                             <p className="text-sm text-zinc-700 leading-relaxed">{item.desc}</p>

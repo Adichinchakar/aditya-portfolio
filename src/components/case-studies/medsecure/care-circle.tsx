@@ -7,7 +7,7 @@ import { Shield, Eye, ClipboardCheck, AlertTriangle, ChevronDown, ChevronUp, Use
 type Permission = {
     id: string;
     label: string;
-    icon: React.ElementType;
+    icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
     description: string;
 };
 
@@ -78,6 +78,7 @@ function MemberCard({ member, onToggle }: { member: FamilyMember; onToggle: (mem
     return (
         <motion.div
             layout
+            role="listitem"
             className="rounded-2xl border border-zinc-200 bg-white overflow-hidden shadow-sm"
         >
             {/* Card Header */}
@@ -104,8 +105,8 @@ function MemberCard({ member, onToggle }: { member: FamilyMember; onToggle: (mem
                         {status.label}
                     </div>
                     {expanded
-                        ? <ChevronUp className="w-4 h-4 text-zinc-400" aria-hidden="true" />
-                        : <ChevronDown className="w-4 h-4 text-zinc-400" aria-hidden="true" />
+                        ? <ChevronUp className="w-4 h-4 text-zinc-500" aria-hidden="true" />
+                        : <ChevronDown className="w-4 h-4 text-zinc-500" aria-hidden="true" />
                     }
                 </div>
             </button>
@@ -132,11 +133,11 @@ function MemberCard({ member, onToggle }: { member: FamilyMember; onToggle: (mem
                                     >
                                         <div className="flex items-center gap-3">
                                             <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${enabled ? "bg-[#005EB8]/10" : "bg-zinc-100"}`}>
-                                                <perm.icon className={`w-4 h-4 ${enabled ? "text-[#005EB8]" : "text-zinc-400"}`} aria-hidden="true" />
+                                                <perm.icon className={`w-4 h-4 ${enabled ? "text-[#005EB8]" : "text-zinc-500"}`} aria-hidden="true" />
                                             </div>
                                             <div>
                                                 <div className={`text-sm font-semibold ${enabled ? "text-zinc-900" : "text-zinc-500"}`}>{perm.label}</div>
-                                                <div className="text-xs text-zinc-400">{perm.description}</div>
+                                                <div className="text-xs text-zinc-500">{perm.description}</div>
                                             </div>
                                         </div>
 
@@ -181,7 +182,7 @@ export function CareCircle() {
     const activeCount = members.filter(m => m.status !== "revoked").length;
 
     return (
-        <section className="py-24 px-6 bg-white">
+        <section className="py-24 md:py-32 px-6 bg-white">
             <div className="container mx-auto max-w-6xl">
                 <div className="grid lg:grid-cols-2 gap-16 items-start">
                     {/* Left — Section intro */}
@@ -251,15 +252,15 @@ export function CareCircle() {
 
                             {/* Footer note */}
                             <div className="px-6 py-4 border-t border-zinc-200 bg-white">
-                                <p className="text-xs text-zinc-400 text-center font-medium flex items-center justify-center gap-1.5">
+                                <p className="text-xs text-zinc-500 text-center font-medium flex items-center justify-center gap-1.5">
                                     <Lock className="w-3 h-3" aria-hidden="true" />
                                     All changes logged to Hyperledger Fabric blockchain
                                 </p>
                             </div>
                         </div>
 
-                        <p className="text-center text-xs text-zinc-400 mt-4 font-medium">
-                            💡 Click any family member to toggle permissions
+                        <p className="text-center text-xs text-zinc-500 mt-4 font-medium">
+                            Click any family member to toggle permissions
                         </p>
                     </motion.div>
                 </div>

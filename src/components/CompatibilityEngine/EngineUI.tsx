@@ -138,7 +138,7 @@ export default function EngineUI() {
       <Dropzone onSubmit={handleAnalyze} isLoading={isLoading} />
 
       {error && (
-        <div className="w-full p-4 bg-rose-50/80 border border-rose-200 rounded-xl text-rose-700 text-sm text-center shadow-sm backdrop-blur-sm">
+        <div className="w-full p-4 bg-rose-50/80 border border-rose-200 rounded-xl text-rose-700 text-sm text-center shadow-sm">
           {error}
         </div>
       )}

@@ -81,7 +81,7 @@ export function TokenGraph() {
     const isHighlighting = activeToken !== null || activeComponent !== null;
 
     return (
-        <section className="py-24 px-6 bg-zinc-50 border-t border-zinc-100">
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 border-t border-zinc-100">
             <div className="container mx-auto max-w-6xl">
 
                 {/* Header */}
@@ -103,7 +103,7 @@ export function TokenGraph() {
                         className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4"
                     >
                         One change.<br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-blue-600">
+                        <span className="">
                             Everywhere, instantly.
                         </span>
                     </motion.h2>
@@ -123,13 +123,13 @@ export function TokenGraph() {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="bg-white border border-zinc-200 rounded-3xl p-8 md:p-12 overflow-x-auto"
+                    className="bg-white border border-zinc-200 rounded-3xl p-8 md:p-8 overflow-x-auto"
                 >
                     <div className="min-w-[760px] grid grid-cols-[1fr_80px_1fr_80px_1fr] items-start gap-0">
 
                         {/* Column 1: Primitives */}
                         <div>
-                            <div className="text-[10px] font-bold uppercase tracking-widest text-zinc-400 mb-5 text-center">Primitive Tokens</div>
+                            <div className="text-[10px] font-bold uppercase tracking-widest text-zinc-500 mb-5 text-center">Primitive Tokens</div>
                             <div className="space-y-3">
                                 {primitives.map((p) => {
                                     const lit = !isHighlighting || litPrimitives.has(p.id);
@@ -153,7 +153,7 @@ export function TokenGraph() {
                                             </div>
                                             <div className="overflow-hidden">
                                                 <div className="text-xs font-mono font-semibold text-zinc-700 truncate">{p.label}</div>
-                                                <div className="text-[10px] text-zinc-400 truncate">{p.raw}</div>
+                                                <div className="text-[10px] text-zinc-500 truncate">{p.raw}</div>
                                             </div>
                                         </button>
                                     );
@@ -163,12 +163,12 @@ export function TokenGraph() {
 
                         {/* Arrow 1 */}
                         <div className="flex items-center justify-center pt-10">
-                            <ArrowRight className="w-5 h-5 text-zinc-300" />
+                            <ArrowRight className="w-5 h-5 text-zinc-500" />
                         </div>
 
                         {/* Column 2: Semantic tokens */}
                         <div>
-                            <div className="text-[10px] font-bold uppercase tracking-widest text-purple-500 mb-5 text-center">Semantic Tokens</div>
+                            <div className="text-[10px] font-bold uppercase tracking-widest text-purple-600 mb-5 text-center">Semantic Tokens</div>
                             <div className="space-y-3">
                                 {semantics.map((s) => {
                                     const lit = !isHighlighting || litSemantics.has(s.id);
@@ -181,11 +181,11 @@ export function TokenGraph() {
                                                 }`}
                                         >
                                             <div className={`w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0 ${lit ? "bg-purple-100" : "bg-zinc-100"}`}>
-                                                <CornerUpRight className={`w-3.5 h-3.5 ${lit ? "text-purple-500" : "text-zinc-400"}`} />
+                                                <CornerUpRight className={`w-3.5 h-3.5 ${lit ? "text-purple-600" : "text-zinc-500"}`} />
                                             </div>
                                             <div className="overflow-hidden">
                                                 <div className={`text-xs font-mono font-semibold truncate ${lit ? "text-purple-700" : "text-zinc-500"}`}>{s.label}</div>
-                                                <div className="text-[10px] text-zinc-400 truncate">{s.alias}</div>
+                                                <div className="text-[10px] text-zinc-500 truncate">{s.alias}</div>
                                             </div>
                                         </div>
                                     );
@@ -195,12 +195,12 @@ export function TokenGraph() {
 
                         {/* Arrow 2 */}
                         <div className="flex items-center justify-center pt-10">
-                            <ArrowRight className="w-5 h-5 text-zinc-300" />
+                            <ArrowRight className="w-5 h-5 text-zinc-500" />
                         </div>
 
                         {/* Column 3: Components */}
                         <div>
-                            <div className="text-[10px] font-bold uppercase tracking-widest text-blue-500 mb-5 text-center">Components</div>
+                            <div className="text-[10px] font-bold uppercase tracking-widest text-blue-700 mb-5 text-center">Components</div>
                             <div className="space-y-3">
                                 {components.map((c) => {
                                     const isActive = activeComponent === c.id;
@@ -220,7 +220,7 @@ export function TokenGraph() {
                                                 }`}
                                         >
                                             <span>{c.id}</span>
-                                            <span className="text-[10px] font-mono font-normal text-zinc-400">{c.uses.length} tokens</span>
+                                            <span className="text-[10px] font-mono font-normal text-zinc-500">{c.uses.length} tokens</span>
                                         </button>
                                     );
                                 })}

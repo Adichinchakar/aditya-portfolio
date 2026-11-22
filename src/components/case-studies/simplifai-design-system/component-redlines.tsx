@@ -10,7 +10,7 @@ export function ComponentRedlines() {
     const [hoveredElement, setHoveredElement] = useState<string | null>(null);
 
     return (
-        <section className="py-24 px-6 bg-zinc-50 border-t border-zinc-100 overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 border-t border-zinc-100 overflow-hidden">
             <div className="max-w-7xl mx-auto space-y-16">
 
                 {/* Header */}
@@ -21,7 +21,7 @@ export function ComponentRedlines() {
                     </div>
                     <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900">
                         Designed to spec.<br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-600 to-blue-600">Built to precision.</span>
+                        <span className="">Built to precision.</span>
                     </h2>
                     <p className="text-lg text-zinc-500 font-medium max-w-xl">
                         Every component is a precise assembly of tokens. Hover the node in inspect mode to reveal its full token specification.
@@ -32,7 +32,7 @@ export function ComponentRedlines() {
                     {/* Main Showcase Area */}
                     <div className="lg:col-span-2 relative">
                         {/* Toolbar */}
-                        <div className="absolute top-4 left-1/2 -translate-x-1/2 z-20 bg-white/90 backdrop-blur border border-zinc-200 rounded-full p-1.5 flex gap-2 shadow-xl">
+                        <div className="absolute top-4 left-1/2 -translate-x-1/2 z-20 bg-white border border-zinc-200 rounded-full p-1.5 flex gap-2 shadow-xl">
                             <button
                                 onClick={() => setIsInspectMode(false)}
                                 className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${!isInspectMode ? "bg-white text-zinc-900" : "text-zinc-600 hover:text-zinc-900"

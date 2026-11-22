@@ -6,7 +6,7 @@ import { CheckCircle2, XCircle } from "lucide-react";
 
 export function ConceptValidation() {
     return (
-        <section className="py-24 px-6 bg-zinc-950 relative overflow-hidden border-y border-white/5">
+        <section className="py-24 md:py-32 px-6 bg-zinc-950 relative overflow-hidden border-y border-white/5">
             <div className="container mx-auto max-w-4xl relative z-10">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -14,12 +14,12 @@ export function ConceptValidation() {
                     viewport={{ once: true }}
                     className="mb-12"
                 >
-                    <p className="text-xs font-mono font-bold text-blue-400 uppercase tracking-[0.2em] mb-4">Methodology</p>
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tighter text-white mb-4">
-                        Concept Validation & Testing
+                    <p className="text-xs font-mono font-bold text-blue-400 uppercase tracking-[0.2em] mb-4">Design rationale</p>
+                    <h2 className="text-3xl md:text-4xl font-black tracking-tighter text-white mb-6">
+                        The calls I made without a research budget
                     </h2>
                     <p className="text-zinc-400 leading-relaxed max-w-2xl text-lg">
-                        We ran a 3-week user research sprint with 40 participants across 3 continents to validate the intent-based architecture.
+                        Unsolicited audit — no client, no participants, no budget. Every decision here came out of the heuristic evaluation and sentiment analysis of public App Store and Trustpilot reviews. Where a call rests on an assumption, I&apos;ve said so.
                     </p>
                 </motion.div>
 
@@ -32,19 +32,19 @@ export function ConceptValidation() {
                     >
                         <div className="flex items-center gap-3 mb-6">
                             <XCircle className="w-6 h-6 text-red-400" />
-                            <h3 className="text-xl font-bold text-white">What Failed</h3>
+                            <h3 className="text-xl font-bold text-white">Ruled out</h3>
                         </div>
                         <ul className="space-y-4">
                             <li className="flex gap-3 items-start">
                                 <span className="w-1.5 h-1.5 rounded-full bg-red-400 mt-2 shrink-0" />
                                 <p className="text-sm text-zinc-400 leading-relaxed">
-                                    <strong className="text-zinc-200">The "Voice Only" AI concept:</strong> We tested a voice-driven financial assistant. Users hated speaking about their finances out loud in public or shared spaces. Privacy trumped convenience.
+                                    <strong className="text-zinc-200">A voice-first assistant.</strong> Banking happens on commutes, in offices, in shared rooms. An interface that requires saying your balance out loud fails in most of the places it would actually be opened, so the demo appeal never survives the context.
                                 </p>
                             </li>
                             <li className="flex gap-3 items-start">
                                 <span className="w-1.5 h-1.5 rounded-full bg-red-400 mt-2 shrink-0" />
                                 <p className="text-sm text-zinc-400 leading-relaxed">
-                                    <strong className="text-zinc-200">Auto-categorization limits:</strong> Our AI categorized 95% of transactions correctly, but the 5% error rate caused outsized anxiety. Users needed an obvious "edit category" escape hatch.
+                                    <strong className="text-zinc-200">Silent auto-categorisation.</strong> Any classifier gets a slice wrong, and in a finance app a wrong category reads as a wrong transaction. I designed for the error case first — visible category, one-tap correction — rather than assuming accuracy I had no way to measure.
                                 </p>
                             </li>
                         </ul>
@@ -59,19 +59,19 @@ export function ConceptValidation() {
                     >
                         <div className="flex items-center gap-3 mb-6">
                             <CheckCircle2 className="w-6 h-6 text-emerald-400" />
-                            <h3 className="text-xl font-bold text-white">What Survived</h3>
+                            <h3 className="text-xl font-bold text-white">Kept — and what would test it</h3>
                         </div>
                         <ul className="space-y-4">
                             <li className="flex gap-3 items-start">
                                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 shrink-0" />
                                 <p className="text-sm text-zinc-400 leading-relaxed">
-                                    <strong className="text-zinc-200">The "Crisis Mode":</strong> A dedicated panic button to freeze cards, block transfers, and initiate fraud claims was universally praised for reducing cognitive load during stressful moments.
+                                    <strong className="text-zinc-200">Crisis mode.</strong> Freeze cards, block transfers, open a fraud claim from one control. The review sentiment analysis showed panic-moment friction is where users write one-star reviews. <span className="text-zinc-500">Test: does a always-visible panic control cause accidental freezes?</span>
                                 </p>
                             </li>
                             <li className="flex gap-3 items-start">
                                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 shrink-0" />
                                 <p className="text-sm text-zinc-400 leading-relaxed">
-                                    <strong className="text-zinc-200">Intent-based IA:</strong> Organizing by "Pay," "Save," and "Borrow" rather than checking/savings accounts resonated with users across all demographic groups.
+                                    <strong className="text-zinc-200">Intent-based IA</strong> — Pay, Save, Borrow instead of checking and savings. Product structure mirrors the bank&apos;s ledger; intent mirrors the reason the app was opened. <span className="text-zinc-500">Test: where do users who think in account balances get lost?</span>
                                 </p>
                             </li>
                         </ul>

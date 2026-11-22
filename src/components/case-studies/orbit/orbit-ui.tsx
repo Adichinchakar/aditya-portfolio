@@ -45,7 +45,7 @@ export function OrgMapScreen() {
                 <div className="bg-white/5 border border-white/10 rounded-[24px] backdrop-blur-[60px] shadow-[0_20px_40px_-10px_rgba(0,0,0,0.5),inset_0_1px_0_rgba(255,255,255,0.2)] flex-1 flex flex-col overflow-hidden">
                     
                     {/* Table Header */}
-                    <div className="grid grid-cols-[minmax(200px,1fr)_120px_160px_140px_100px] gap-4 px-6 py-4 border-b border-white/10 bg-black/20 text-[10px] font-bold uppercase tracking-widest text-white/40">
+                    <div className="grid grid-cols-[minmax(200px,1fr)_120px_160px_140px_100px] gap-4 px-6 py-4 border-b border-white/10 bg-black/20 text-[10px] font-bold uppercase tracking-widest text-white/65">
                         <div>Employee</div>
                         <div>Department</div>
                         <div>Current Status</div>
@@ -84,8 +84,8 @@ export function OrgMapScreen() {
                                     {emp.status === "In a meeting" && <svg className="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 10l3 3 3-3"/></svg>}
                                     {emp.status === "Focus Mode" && <svg className="w-4 h-4 text-purple-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/></svg>}
                                     {emp.status === "Active" && <svg className="w-4 h-4 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>}
-                                    {emp.status === "Offline" && <svg className="w-4 h-4 text-white/30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>}
-                                    <span className={`text-[12px] font-medium ${emp.status === "Offline" ? "text-white/30" : "text-white/80"}`}>{emp.status}</span>
+                                    {emp.status === "Offline" && <svg className="w-4 h-4 text-white/60" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>}
+                                    <span className={`text-[12px] font-medium ${emp.status === "Offline" ? "text-white/60" : "text-white/80"}`}>{emp.status}</span>
                                 </div>
 
                                 {/* Jira Col */}
@@ -96,7 +96,7 @@ export function OrgMapScreen() {
                                             <span className="text-[11px] font-mono text-blue-300">{emp.jira}</span>
                                         </div>
                                     ) : (
-                                        <span className="text-[11px] text-white/30 italic">No active task</span>
+                                        <span className="text-[11px] text-white/60 italic">No active task</span>
                                     )}
                                 </div>
 
@@ -155,7 +155,7 @@ function AIAssistantScreen() {
 
                     {/* System Tool Execution */}
                     <div className="flex items-center gap-3 justify-center my-2">
-                        <div className="px-3 py-1.5 bg-black/40 border border-white/10 rounded-full text-[10px] font-mono text-white/40 uppercase tracking-widest flex items-center gap-2">
+                        <div className="px-3 py-1.5 bg-black/40 border border-white/10 rounded-full text-[10px] font-mono text-white/65 uppercase tracking-widest flex items-center gap-2">
                             <svg className="w-3 h-3 animate-spin text-[#00f0ff]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
                             Querying Calendars (Exchange API)
                         </div>
@@ -231,7 +231,7 @@ export function OrbitUI() {
     const [view, setView] = useState<"directory" | "ai">("directory");
 
     return (
-        <section className="py-24 px-6 bg-[#000000] relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-[#000000] relative overflow-hidden">
             {/* Ambient Background Light */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-white/5 rounded-full blur-[120px] pointer-events-none" />
 
@@ -246,7 +246,7 @@ export function OrbitUI() {
                         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/20 text-white/80 text-[11px] font-black uppercase tracking-[0.2em] mb-6 backdrop-blur-md">
                             04e — Spatial Workspace
                         </div>
-                        <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white mb-4">
+                        <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white mb-6">
                             Production-Grade Reality
                         </h2>
                         <p className="text-lg text-white/50 font-medium leading-relaxed">

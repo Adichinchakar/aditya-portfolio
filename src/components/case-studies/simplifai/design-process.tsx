@@ -16,10 +16,10 @@ const steps = [
         description:
             "Embedded within the Simplifai team for 3 weeks, interviewing operations leads across 8 enterprise clients. Uncovered the core tension: users needed power without complexity.",
         tags: ["User Interviews", "Journey Mapping", "Competitive Audit"],
-        color: "text-blue-800",
-        bg: "bg-blue-500/8",
-        border: "border-blue-500/20",
-        activeBg: "bg-blue-600",
+        color: "text-zinc-900",
+        bg: "bg-zinc-900/8",
+        border: "border-zinc-900/20",
+        activeBg: "bg-zinc-900",
     },
     {
         id: "wireframes",
@@ -30,10 +30,10 @@ const steps = [
         description:
             "Explored three distinct interaction models for the flow builder. Ultimately selected a canvas-first approach with inline property panels — reducing context switches by 60%.",
         tags: ["Lo-Fi Sketches", "Usability Testing", "A/B Concepts"],
-        color: "text-purple-700",
-        bg: "bg-purple-500/8",
-        border: "border-purple-500/20",
-        activeBg: "bg-purple-600",
+        color: "text-zinc-600",
+        bg: "bg-zinc-900/8",
+        border: "border-zinc-900/20",
+        activeBg: "bg-zinc-900",
     },
     {
         id: "system",
@@ -44,10 +44,10 @@ const steps = [
         description:
             "Established the Simplifai Design System from scratch — semantic tokens, a 28-component library, and a documentation site.",
         tags: ["Component Library", "Token Architecture", "Figma → React"],
-        color: "text-emerald-800",
-        bg: "bg-emerald-500/8",
-        border: "border-emerald-500/20",
-        activeBg: "bg-emerald-600",
+        color: "text-zinc-900",
+        bg: "bg-zinc-900/8",
+        border: "border-zinc-900/20",
+        activeBg: "bg-zinc-900",
     },
     {
         id: "ship",
@@ -58,10 +58,10 @@ const steps = [
         description:
             "Shipped the new flow builder to 3 enterprise pilots. Real-time collaboration, guided onboarding templates, and a no-code condition builder eliminated the dependency on engineering for configuration.",
         tags: ["Pilot Rollout", "Analytics Review", "Iteration"],
-        color: "text-amber-700",
-        bg: "bg-amber-500/8",
-        border: "border-amber-500/20",
-        activeBg: "bg-amber-600",
+        color: "text-zinc-600",
+        bg: "bg-zinc-900/8",
+        border: "border-zinc-900/20",
+        activeBg: "bg-zinc-900",
     },
 ];
 
@@ -71,14 +71,13 @@ export function DesignProcess() {
     const active = steps.find((s) => s.id === activeStep)!;
 
     return (
-        <section className="py-24 px-6 bg-zinc-50 relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-[500px] h-[400px] bg-purple-500/5 rounded-full blur-[100px] pointer-events-none" />
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 relative overflow-hidden">
 
             <div className="container mx-auto max-w-6xl relative z-10">
                 {/* Section header */}
                 <div className="flex items-center gap-3 mb-12">
-                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/60 border border-white/80 text-sm font-semibold text-zinc-600 backdrop-blur-md shadow-sm">
-                        <PenLine className="w-3.5 h-3.5 text-purple-600" />
+                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-white/80 text-sm font-semibold text-zinc-600 shadow-sm">
+                        <PenLine strokeWidth={1.5} className="w-4 h-4 text-zinc-600" />
                         Design Process
                     </div>
                 </div>
@@ -107,7 +106,7 @@ export function DesignProcess() {
                                 "group relative rounded-2xl border p-5 text-left transition-all duration-300",
                                 activeStep === step.id
                                     ? `bg-white border-zinc-200 shadow-[0_4px_20px_rgb(0,0,0,0.08)]`
-                                    : "bg-white/40 backdrop-blur-sm border-white/60 hover:border-zinc-200 hover:bg-white/70"
+                                    : "bg-white border-zinc-200 hover:border-zinc-200 hover:bg-white"
                             )}
                         >
                             <div
@@ -141,7 +140,7 @@ export function DesignProcess() {
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: -8 }}
                         transition={{ duration: 0.3 }}
-                        className="rounded-[2rem] border border-white/60 bg-white/50 backdrop-blur-xl p-8 md:p-10 shadow-[0_4px_20px_rgb(0,0,0,0.05)]"
+                        className="rounded-[2rem] border border-zinc-200 bg-white p-8 md:p-8 shadow-[0_4px_20px_rgb(0,0,0,0.05)]"
                     >
                         <div className="grid md:grid-cols-2 gap-8 items-start">
                             <div>

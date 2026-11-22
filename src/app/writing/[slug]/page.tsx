@@ -828,7 +828,7 @@ function renderSection(section: Section, idx: number) {
     switch (section.type) {
         case "h2":
             return (
-                <h2 key={idx} className="text-xl font-bold text-zinc-900 mt-10 mb-4 leading-snug">
+                <h2 key={idx} className="text-xl font-bold text-zinc-900 mt-10 mb-6 leading-snug">
                     {section.content}
                 </h2>
             );
@@ -865,7 +865,7 @@ function renderSection(section: Section, idx: number) {
         case "callout":
             return (
                 <div key={idx} className="bg-zinc-50 border border-zinc-200 rounded-2xl p-6 my-8">
-                    <p className="text-xs font-bold uppercase tracking-[0.15em] text-zinc-400 mb-2">
+                    <p className="text-xs font-bold uppercase tracking-[0.15em] text-zinc-500 mb-2">
                         {section.label}
                     </p>
                     <p className="text-sm text-zinc-600 leading-relaxed">{section.content}</p>
@@ -889,16 +889,16 @@ export default async function WritingPostPage({ params }: { params: Promise<{ sl
                     href="/writing"
                     className="inline-flex items-center gap-2 text-sm text-zinc-500 hover:text-zinc-900 transition-colors mb-10 group"
                 >
-                    <ArrowLeft className="w-4 h-4 group-hover:-translate-x-0.5 transition-transform" />
+                    <ArrowLeft strokeWidth={1.5} className="w-4 h-4 group-hover:-translate-x-0.5 transition-transform" />
                     All writing
                 </Link>
 
                 {/* Header */}
                 <header className="mb-10">
                     <div className="flex flex-wrap items-center gap-2 mb-5">
-                        <span className="text-xs text-zinc-400">{post.date}</span>
+                        <span className="text-xs text-zinc-500">{post.date}</span>
                         <span className="text-zinc-300 text-xs">·</span>
-                        <span className="text-xs text-zinc-400">{post.readTime} read</span>
+                        <span className="text-xs text-zinc-500">{post.readTime} read</span>
                     </div>
                     <h1 className="text-3xl sm:text-4xl font-black text-zinc-900 tracking-tight leading-[1.1] mb-5">
                         {post.title}
@@ -937,7 +937,7 @@ export default async function WritingPostPage({ params }: { params: Promise<{ sl
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-600 hover:text-zinc-900 transition-colors"
                         >
-                            LinkedIn <ArrowUpRight className="w-3 h-3" />
+                            LinkedIn <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                         </Link>
                         <Link
                             href="https://medium.com/@adichinchakar"
@@ -945,7 +945,7 @@ export default async function WritingPostPage({ params }: { params: Promise<{ sl
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-600 hover:text-zinc-900 transition-colors"
                         >
-                            Medium <ArrowUpRight className="w-3 h-3" />
+                            Medium <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                         </Link>
                     </div>
                 </footer>
@@ -953,7 +953,7 @@ export default async function WritingPostPage({ params }: { params: Promise<{ sl
                 {/* More writing CTA */}
                 <div className="mt-12 bg-zinc-900 rounded-2xl p-8 text-center">
                     <p className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500 mb-2">More writing</p>
-                    <h2 className="text-xl font-black text-white mb-4 tracking-tight">Read more essays</h2>
+                    <h2 className="text-xl font-black text-white mb-6 tracking-tight">Read more essays</h2>
                     <Link
                         href="/writing"
                         className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-zinc-900 text-sm font-bold hover:bg-zinc-100 transition-colors"

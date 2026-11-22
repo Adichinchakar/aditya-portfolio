@@ -6,10 +6,11 @@ import {
     Eye, Volume2, CircleCheck, History, SlidersHorizontal,
     X, Check, ScanLine, Minus, Plus, RefreshCw, Copy, Frame,
 } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
 type TabKey = "audit" | "reader" | "vision" | "history" | "settings";
 
-const TABS: { key: TabKey; label: string; icon: React.ElementType }[] = [
+const TABS: { key: TabKey; label: string; icon: LucideIcon }[] = [
     { key: "vision", label: "Vision", icon: Eye },
     { key: "reader", label: "Reader", icon: Volume2 },
     { key: "audit", label: "Audit", icon: CircleCheck },
@@ -32,7 +33,7 @@ function PluginFrame({ active, setActive, children }: {
     children: React.ReactNode;
 }) {
     return (
-        <div className="w-[340px] sm:w-[380px] rounded-[1.5rem] overflow-hidden border border-zinc-200 bg-white shadow-2xl flex flex-col" style={{ height: 620 }}>
+        <div className="product w-[340px] sm:w-[380px] rounded-[1.5rem] overflow-hidden border border-zinc-200 bg-white shadow-2xl flex flex-col" style={{ height: 620 }}>
             {/* Title bar */}
             <div className="flex items-center justify-between px-4 h-12 bg-zinc-900 shrink-0">
                 <div className="flex items-center gap-2">
@@ -325,8 +326,7 @@ export function AulysUI() {
     const activeTab = TABS.find((t) => t.key === active)!;
 
     return (
-        <section className="py-24 px-6 bg-zinc-950 relative overflow-hidden">
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-emerald-500/5 rounded-full blur-[120px] pointer-events-none" aria-hidden="true" />
+        <section className="py-24 md:py-32 px-6 bg-zinc-950 relative overflow-hidden">
 
             <div className="container mx-auto max-w-6xl relative z-10">
                 <motion.div
@@ -338,7 +338,7 @@ export function AulysUI() {
                     <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-[11px] font-black uppercase tracking-[0.2em] mb-6">
                         04a — Production UI
                     </div>
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white mb-4">
+                    <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white mb-6">
                         The Live Plugin
                     </h2>
                     <p className="text-lg text-zinc-300 font-medium leading-relaxed">

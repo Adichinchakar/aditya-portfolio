@@ -42,10 +42,10 @@ export function HookModel({
     action,
     reward,
     investment,
-    accentColor = "text-blue-400",
+    accentColor = "text-zinc-500",
 }: HookModelProps) {
     return (
-        <section className="py-20 px-6 bg-zinc-900 relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-zinc-900 relative overflow-hidden">
             {/* Subtle radial glow */}
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(99,102,241,0.06),transparent_70%)] pointer-events-none" />
 
@@ -58,7 +58,7 @@ export function HookModel({
                     <h2 className="text-3xl md:text-4xl font-black tracking-tighter text-white mb-3">
                         Why They Came Back
                     </h2>
-                    <p className="text-zinc-400 text-base max-w-2xl leading-relaxed">
+                    <p className="text-zinc-500 text-base max-w-2xl leading-relaxed">
                         Great product design doesn&apos;t just solve a problem once — it builds a loop that keeps users returning. Here&apos;s the behavioral architecture behind this product.
                     </p>
                 </div>

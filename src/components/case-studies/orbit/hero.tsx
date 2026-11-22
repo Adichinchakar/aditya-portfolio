@@ -79,7 +79,7 @@ export function Hero() {
                                 <span className="text-xs text-white/80 tracking-wide font-semibold">Lead Designer · Speculative Concept</span>
                             </div>
                             <div className="bg-[#1c1b1b] border border-white/10 rounded-full px-6 py-2.5">
-                                <span className="text-xs text-[#d0bcff] font-bold tracking-widest">2025</span>
+                                <span className="text-xs text-[#d0bcff] font-bold tracking-widest">2024</span>
                             </div>
                         </div>
                     </motion.div>

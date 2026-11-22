@@ -36,7 +36,7 @@ export function SelectedWork({ title = "Selected Work", excludeHref }: { title?:
                 <div className="pt-8 flex justify-center">
                     <Link href="/work" className="group inline-flex items-center justify-center gap-2.5 bg-zinc-900 text-white px-6 py-3 rounded-lg text-sm font-medium hover:bg-zinc-800 transition-colors shadow-sm">
                         <span>View all work</span>
-                        <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+                        <ArrowRight strokeWidth={1.5} className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                     </Link>
                 </div>
             </div>

@@ -28,7 +28,7 @@ export function Contact() {
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, ease: "easeOut" }}
                     viewport={{ once: true }}
-                    className="rounded-3xl bg-white border border-zinc-200 p-6 sm:p-10 md:p-14 flex flex-col items-center text-center gap-7"
+                    className="rounded-3xl bg-white border border-zinc-200 p-6 sm:p-8 md:p-14 flex flex-col items-center text-center gap-7"
                 >
                     {/* Heading */}
                     <TextReveal tag="h2" className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-[-0.03em] text-zinc-900 leading-[1.05]">
@@ -81,7 +81,7 @@ export function Contact() {
                         >
                             <span>{EMAIL}</span>
                             <span className="w-5 h-5 flex items-center justify-center text-zinc-500 group-hover:text-zinc-800 transition-colors" aria-hidden="true">
-                                {copied ? <Check className="w-4 h-4 text-green-600" /> : <Copy className="w-4 h-4" />}
+                                {copied ? <Check strokeWidth={1.5} className="w-4 h-4 text-green-600" /> : <Copy strokeWidth={1.5} className="w-4 h-4" />}
                             </span>
                         </button>
 
@@ -94,7 +94,7 @@ export function Contact() {
                                 className="w-10 h-10 rounded-full bg-white border border-zinc-200 flex items-center justify-center text-zinc-500 hover:text-zinc-900 hover:border-zinc-300 transition-colors duration-300"
                                 aria-label="GitHub"
                             >
-                                <Github className="w-4 h-4" />
+                                <Github strokeWidth={1.5} className="w-4 h-4" />
                             </a>
                             <a
                                 href="https://linkedin.com/in/adityachinchakar"
@@ -103,7 +103,7 @@ export function Contact() {
                                 className="w-10 h-10 rounded-full bg-white border border-zinc-200 flex items-center justify-center text-zinc-500 hover:text-zinc-900 hover:border-zinc-300 transition-colors duration-300"
                                 aria-label="LinkedIn"
                             >
-                                <Linkedin className="w-4 h-4" />
+                                <Linkedin strokeWidth={1.5} className="w-4 h-4" />
                             </a>
                         </div>
                     </motion.div>

@@ -77,7 +77,7 @@ const criteria: { name: string; cells: { tier: Tier; text: string }[] }[] = [
 /* ─── App shell — neutral product chrome, no client domain ─── */
 function RubricStudio() {
     return (
-        <div className="rounded-xl overflow-hidden border border-slate-300 shadow-2xl bg-white flex flex-col font-sans text-sm w-full">
+        <div className="product rounded-xl overflow-hidden border border-slate-300 shadow-2xl bg-white flex flex-col font-sans text-sm w-full">
             {/* Title bar */}
             <div className="h-11 bg-[#f1f5f9] border-b border-slate-300 flex items-center px-4 gap-3 shrink-0">
                 <div className="flex gap-1.5" aria-hidden="true">
@@ -169,7 +169,7 @@ function RubricStudio() {
 /* ─── Section ───────────────────────────────────────────────── */
 export function InfosysUI() {
     return (
-        <section className="py-24 px-6 bg-slate-50 relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-slate-50 relative overflow-hidden">
             <div className="absolute inset-0 z-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: "radial-gradient(#000 1px, transparent 1px)", backgroundSize: "24px 24px" }} aria-hidden="true" />
 
             <div className="container mx-auto max-w-[1100px] relative z-10">
@@ -182,7 +182,7 @@ export function InfosysUI() {
                     <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-100 border border-indigo-200 text-indigo-700 text-[11px] font-black uppercase tracking-[0.2em] mb-6">
                         04f — The Designed Artifact
                     </div>
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tight text-slate-900 mb-4">
+                    <h2 className="text-4xl md:text-5xl font-black tracking-tight text-slate-900 mb-6">
                         The confidence signal, in context
                     </h2>
                     <p className="text-lg text-slate-700 font-medium leading-relaxed">

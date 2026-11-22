@@ -54,7 +54,7 @@ const DECISIONS = [
 
 export function DesignDecisions() {
     return (
-        <section className="py-24 px-6 bg-[#0e0e0e] relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-[#0e0e0e] relative overflow-hidden">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-16 bg-gradient-to-b from-transparent to-[#d0bcff]/15" aria-hidden="true" />
             <div
                 className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full pointer-events-none"
@@ -73,7 +73,7 @@ export function DesignDecisions() {
                         03 — Design Decisions
                     </p>
                     <h2
-                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-4 uppercase"
+                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-6 uppercase"
                         style={{ fontFamily: "var(--font-epilogue, var(--font-inter))" }}
                     >
                         Five decisions that<br />defined the spatial UX.
@@ -115,8 +115,8 @@ export function DesignDecisions() {
                                             <p className="text-sm font-semibold text-white">{d.chosen}</p>
                                         </div>
                                         <div className="px-4 py-3 rounded-xl bg-white/[0.03] border border-white/[0.06]">
-                                            <p className="text-[9px] font-mono font-bold uppercase tracking-widest text-white/25 mb-1">Over</p>
-                                            <p className="text-sm font-semibold text-white/30 line-through">{d.rejected}</p>
+                                            <p className="text-[9px] font-mono font-bold uppercase tracking-widest text-white/60 mb-1">Over</p>
+                                            <p className="text-sm font-semibold text-white/60 line-through">{d.rejected}</p>
                                         </div>
                                     </div>
 

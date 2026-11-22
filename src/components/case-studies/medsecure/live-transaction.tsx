@@ -53,7 +53,7 @@ export function LiveTransaction() {
     };
 
     return (
-        <section className="py-24 px-6 bg-zinc-950 text-white border-t border-zinc-900 overflow-hidden relative">
+        <section className="py-24 md:py-32 px-6 bg-zinc-950 text-white border-t border-zinc-900 overflow-hidden relative">
             {/* Background wireframe pattern */}
             <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
                 style={{ backgroundImage: 'radial-gradient(#fff 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
@@ -69,7 +69,7 @@ export function LiveTransaction() {
                         <h2 className="text-4xl md:text-5xl font-black tracking-tight mb-6">
                             Zero-Trust by Design.
                         </h2>
-                        <p className="text-zinc-400 text-lg leading-relaxed mb-10 font-medium">
+                        <p className="text-zinc-500 text-lg leading-relaxed mb-10 font-medium">
                             MedSecure doesn't store health records in a centralized database. We store encrypted pointers on a Hyperledger Fabric blockchain, while the actual encrypted data lives on IPFS.
                             <br /><br />
                             Every time a doctor requests access, a zero-trust cryptographic handshake occurs. Experience the backend flow in real-time.
@@ -97,7 +97,6 @@ export function LiveTransaction() {
                     {/* Right: The Terminal */}
                     <div className="relative">
                         {/* Terminal Glow */}
-                        <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 to-emerald-600 rounded-2xl blur opacity-20" />
 
                         <div className="relative bg-[#0A0A0A] border border-zinc-800 rounded-2xl shadow-2xl overflow-hidden font-mono text-sm h-[400px] flex flex-col">
                             {/* Window Header */}
@@ -162,7 +161,7 @@ export function LiveTransaction() {
                                     initial={{ opacity: 0, y: 20, scale: 0.9 }}
                                     animate={{ opacity: 1, y: 0, scale: 1 }}
                                     exit={{ opacity: 0, scale: 0.9 }}
-                                    className="absolute -right-6 top-1/4 bg-blue-900 border border-blue-700 p-4 rounded-xl shadow-2xl flex items-center gap-3 z-20 backdrop-blur-md"
+                                    className="absolute -right-6 top-1/4 bg-blue-900 border border-blue-700 p-4 rounded-xl shadow-2xl flex items-center gap-3 z-20"
                                 >
                                     <Database className="w-5 h-5 text-blue-300" />
                                     <div className="text-blue-100 font-bold text-sm">Validating Ledger</div>
@@ -174,7 +173,7 @@ export function LiveTransaction() {
                                     initial={{ opacity: 0, y: 20, scale: 0.9 }}
                                     animate={{ opacity: 1, y: 0, scale: 1 }}
                                     exit={{ opacity: 0, scale: 0.9 }}
-                                    className="absolute -left-6 bottom-1/4 bg-purple-900 border border-purple-700 p-4 rounded-xl shadow-2xl flex items-center gap-3 z-20 backdrop-blur-md"
+                                    className="absolute -left-6 bottom-1/4 bg-purple-900 border border-purple-700 p-4 rounded-xl shadow-2xl flex items-center gap-3 z-20"
                                 >
                                     <Shield className="w-5 h-5 text-purple-300" />
                                     <div className="text-purple-100 font-bold text-sm">IPFS Decryption</div>
@@ -185,7 +184,7 @@ export function LiveTransaction() {
                                 <motion.div
                                     initial={{ opacity: 0, y: 20, scale: 0.9 }}
                                     animate={{ opacity: 1, y: 0, scale: 1 }}
-                                    className="absolute -right-4 bottom-12 bg-emerald-900 border border-emerald-700 p-4 rounded-xl shadow-2xl flex items-center gap-3 z-20 backdrop-blur-md"
+                                    className="absolute -right-4 bottom-12 bg-emerald-900 border border-emerald-700 p-4 rounded-xl shadow-2xl flex items-center gap-3 z-20"
                                 >
                                     <FileCheck2 className="w-5 h-5 text-emerald-300" />
                                     <div className="text-emerald-100 font-bold text-sm">Payload Ready</div>

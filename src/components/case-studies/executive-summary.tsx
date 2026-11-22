@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 
 export interface SummaryItem {
     id: string;
-    icon: React.ElementType;
+    icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
     iconBg: string;
     iconColor: string;
     spotlight: string;
@@ -49,11 +49,11 @@ function GlanceCard({ card }: { card: SummaryItem }) {
                     background: useMotionTemplate`radial-gradient(500px circle at ${mouseX}px ${mouseY}px, ${card.spotlight}, transparent 80%)`,
                 }}
             />
-            <div className={cn("w-12 h-12 rounded-2xl flex items-center justify-center ring-1 ring-white/50 shadow-sm backdrop-blur-sm group-hover:scale-110 transition-transform duration-300", card.iconBg)}>
+            <div className={cn("w-12 h-12 rounded-2xl flex items-center justify-center ring-1 ring-white/50 shadow-sm group-hover:scale-110 transition-transform duration-300", card.iconBg)}>
                 <card.icon className={cn("w-6 h-6", card.iconColor)} />
             </div>
             <div className="relative z-10">
-                <h4 className="text-xs font-bold text-zinc-400 uppercase tracking-widest mb-3">{card.label}</h4>
+                <h4 className="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-3">{card.label}</h4>
                 {card.content}
             </div>
         </motion.div>
@@ -70,9 +70,9 @@ export function ExecutiveSummary({ items }: ExecutiveSummaryProps) {
                         whileInView={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.5 }}
                         viewport={{ once: true }}
-                        className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/60 border border-zinc-200 text-sm font-semibold text-zinc-600 backdrop-blur-md shadow-sm"
+                        className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-zinc-200 text-sm font-semibold text-zinc-600 shadow-sm"
                     >
-                        <BookOpen className="w-3.5 h-3.5 text-blue-500" />
+                        <BookOpen strokeWidth={1.5} className="w-4 h-4 text-zinc-600" />
                         Executive Summary
                     </motion.div>
                 </div>

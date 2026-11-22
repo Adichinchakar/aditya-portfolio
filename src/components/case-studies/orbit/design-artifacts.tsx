@@ -49,7 +49,7 @@ const ARTIFACTS = [
 
 export function DesignArtifacts() {
     return (
-        <section className="py-24 px-6 bg-[#0e0e0e] relative">
+        <section className="py-24 md:py-32 px-6 bg-[#0e0e0e] relative">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-16 bg-gradient-to-b from-transparent to-[#d0bcff]/15" aria-hidden="true" />
 
             <div className="container mx-auto max-w-5xl">
@@ -63,7 +63,7 @@ export function DesignArtifacts() {
                         04 — Artefacts
                     </p>
                     <h2
-                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-4 uppercase"
+                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-6 uppercase"
                         style={{ fontFamily: "var(--font-epilogue, var(--font-inter))" }}
                     >
                         What got made.
@@ -95,7 +95,7 @@ export function DesignArtifacts() {
                                     <h3 className="text-base font-bold text-white mb-3">{artifact.title}</h3>
                                     <p className="text-sm text-[#adaaaa] leading-relaxed mb-4">{artifact.description}</p>
                                     <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.06]">
-                                        <span className="text-[10px] font-semibold text-white/40">{artifact.decision}</span>
+                                        <span className="text-[10px] font-semibold text-white/65">{artifact.decision}</span>
                                     </div>
                                 </div>
                             </div>

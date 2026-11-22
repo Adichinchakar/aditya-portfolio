@@ -4,7 +4,7 @@ import { AlertCircle, LayoutTemplate, SplitSquareHorizontal } from "lucide-react
 
 export function TheProblem() {
     return (
-        <section className="py-24 bg-zinc-50 relative overflow-hidden">
+        <section className="py-24 md:py-32 bg-zinc-50 relative overflow-hidden">
             {/* Background pattern */}
             <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none" aria-hidden="true"></div>
 

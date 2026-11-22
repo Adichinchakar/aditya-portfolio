@@ -7,36 +7,36 @@ import { cn } from "@/lib/utils";
 const metrics = [
     {
         icon: TrendingUp,
-        color: "text-emerald-600",
-        bg: "bg-emerald-50",
-        border: "border-emerald-200",
+        color: "text-zinc-600",
+        bg: "bg-zinc-100",
+        border: "border-zinc-200",
         value: "+20%",
         label: "Client satisfaction",
         sub: "CSAT over the rollout period across 50+ product screens. One input among several, not the sole cause.",
     },
     {
         icon: Clock,
-        color: "text-blue-600",
-        bg: "bg-blue-50",
-        border: "border-blue-200",
+        color: "text-zinc-600",
+        bg: "bg-zinc-100",
+        border: "border-zinc-200",
         value: "0",
         label: "Hard forks across 5 teams",
         sub: "No team kept a local copy of a component. One library, one source of truth.",
     },
     {
         icon: LayoutGrid,
-        color: "text-indigo-600",
-        bg: "bg-indigo-50",
-        border: "border-indigo-200",
+        color: "text-zinc-600",
+        bg: "bg-zinc-100",
+        border: "border-zinc-200",
         value: "0 → 28",
         label: "Reusable components",
         sub: "Built from scratch to cover every AI-native surface.",
     },
     {
         icon: Users,
-        color: "text-purple-600",
-        bg: "bg-purple-50",
-        border: "border-purple-200",
+        color: "text-zinc-600",
+        bg: "bg-zinc-100",
+        border: "border-zinc-200",
         value: "5 teams",
         label: "Aligned on one library",
         sub: "Cross-functional alignment from product to engineering.",
@@ -74,7 +74,7 @@ function MetricCard({ icon: Icon, color, bg, border, value, label, sub, delay }:
 
 export function SystemGovernance() {
     return (
-        <section className="py-24 px-6 bg-zinc-50 border-t border-zinc-100">
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 border-t border-zinc-100">
             <div className="container mx-auto max-w-6xl space-y-20">
 
                 {/* Header */}
@@ -83,9 +83,9 @@ export function SystemGovernance() {
                         initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold uppercase tracking-widest mb-6"
+                        className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-600 text-xs font-bold uppercase tracking-widest mb-6"
                     >
-                        <Award className="w-3.5 h-3.5" />
+                        <Award strokeWidth={1.5} className="w-4 h-4" />
                         Governance & Impact
                     </motion.div>
                     <motion.h2
@@ -96,7 +96,7 @@ export function SystemGovernance() {
                         className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-5"
                     >
                         A system is only as good<br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-blue-600">
+                        <span className="">
                             as its adoption.
                         </span>
                     </motion.h2>
@@ -123,11 +123,11 @@ export function SystemGovernance() {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="bg-white border border-zinc-200 rounded-3xl p-10"
+                    className="bg-white border border-zinc-200 rounded-3xl p-8"
                 >
                     <div className="flex items-center gap-3 mb-8">
-                        <div className="p-2.5 bg-orange-50 rounded-xl border border-orange-200">
-                            <GitMerge className="w-5 h-5 text-orange-600" />
+                        <div className="p-2.5 bg-zinc-100 rounded-xl border border-zinc-200">
+                            <GitMerge strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                         </div>
                         <div>
                             <h3 className="text-xl font-black text-zinc-900">The "Sync" Workflow</h3>
@@ -147,8 +147,8 @@ export function SystemGovernance() {
                                     transition={{ delay: i * 0.08 }}
                                     className="flex items-start gap-3"
                                 >
-                                    <div className="w-6 h-6 rounded-full bg-orange-500 flex items-center justify-center flex-shrink-0 mt-0.5">
-                                        <Check className="w-3.5 h-3.5 text-white" />
+                                    <div className="w-6 h-6 rounded-full bg-zinc-900 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                        <Check strokeWidth={1.5} className="w-4 h-4 text-white" />
                                     </div>
                                     <div>
                                         <div className="text-sm font-bold text-zinc-800">{step.label}</div>
@@ -161,7 +161,7 @@ export function SystemGovernance() {
                         {/* Divider */}
                         <div className="hidden md:flex flex-col items-center gap-1 self-stretch justify-center">
                             <div className="w-px flex-1 bg-zinc-100" />
-                            <Zap className="w-4 h-4 text-orange-400 my-2" />
+                            <Zap strokeWidth={1.5} className="w-4 h-4 text-zinc-500 my-2" />
                             <div className="w-px flex-1 bg-zinc-100" />
                         </div>
 
@@ -186,7 +186,7 @@ export function SystemGovernance() {
                                 <motion.div
                                     animate={{ x: ["-100%", "200%"] }}
                                     transition={{ duration: 1.8, repeat: Infinity, ease: "linear" }}
-                                    className="absolute inset-y-0 w-1/2 bg-gradient-to-r from-transparent via-orange-400 to-transparent rounded-full"
+                                    className="absolute inset-y-0 w-1/2 rounded-full bg-zinc-100"
                                 />
                             </div>
 

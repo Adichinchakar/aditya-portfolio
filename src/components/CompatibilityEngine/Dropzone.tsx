@@ -41,15 +41,14 @@ export function Dropzone({ onSubmit, isLoading }: DropzoneProps) {
   };
 
   return (
-    <div className="w-full bg-white/70 backdrop-blur-xl rounded-[2rem] border border-zinc-200/60 shadow-[0_8px_40px_-12px_rgb(0,0,0,0.07)] overflow-hidden">
+    <div className="w-full bg-white rounded-[2rem] border border-zinc-200/60 shadow-[0_8px_40px_-12px_rgb(0,0,0,0.07)] overflow-hidden">
       <div className="w-full p-8 sm:p-10 relative">
 
-        <div aria-hidden="true" className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-24 bg-indigo-100/40 blur-[60px] pointer-events-none" />
 
         <form onSubmit={handleSubmit} className="relative z-10 space-y-5">
           <div className="flex items-center justify-between">
             <h3 className="text-xl font-bold text-zinc-900 flex items-center gap-2">
-              <CornerDownRight aria-hidden="true" className="w-5 h-5 text-indigo-500" />
+              <CornerDownRight strokeWidth={1.5} aria-hidden="true" className="w-4.5 h-4.5 text-indigo-500" />
               Input Job Description
             </h3>
             <span className="text-xs font-mono font-bold text-zinc-500 bg-zinc-100 px-3 py-1 rounded-full uppercase tracking-wider">
@@ -82,9 +81,9 @@ export function Dropzone({ onSubmit, isLoading }: DropzoneProps) {
                   initial={{ opacity: 0, scale: 0.97 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.97 }}
-                  className="absolute inset-0 backdrop-blur-sm bg-white/90 flex flex-col items-center justify-center text-indigo-600 border-2 border-dashed border-indigo-300 rounded-2xl"
+                  className="absolute inset-0 bg-white flex flex-col items-center justify-center text-indigo-600 border-2 border-dashed border-indigo-300 rounded-2xl"
                 >
-                  <UploadCloud aria-hidden="true" className="w-10 h-10 mb-3 animate-bounce" />
+                  <UploadCloud strokeWidth={1.5} aria-hidden="true" className="w-10 h-10 mb-3 animate-bounce" />
                   <p className="font-bold text-base">Drop JD file here</p>
                   <p className="text-sm text-indigo-400 mt-1">Plain text files only</p>
                 </m.div>
@@ -94,7 +93,7 @@ export function Dropzone({ onSubmit, isLoading }: DropzoneProps) {
 
           <div className="flex justify-between items-center">
             <div className="flex items-center gap-3 text-zinc-500 text-sm">
-              <FileText aria-hidden="true" className="w-4 h-4 flex-shrink-0" />
+              <FileText strokeWidth={1.5} aria-hidden="true" className="w-4 h-4 flex-shrink-0" />
               <span>Analysed server-side, streamed back as it runs</span>
               {text.length > 0 && (
                 <span className="text-xs font-mono text-zinc-500 border border-zinc-200 bg-zinc-50 px-2 py-0.5 rounded-md">
@@ -121,7 +120,7 @@ export function Dropzone({ onSubmit, isLoading }: DropzoneProps) {
                 </>
               ) : (
                 <>
-                  <Sparkles aria-hidden="true" className="w-4 h-4" />
+                  <Sparkles strokeWidth={1.5} aria-hidden="true" className="w-4 h-4" />
                   Run Compatibility Check
                 </>
               )}

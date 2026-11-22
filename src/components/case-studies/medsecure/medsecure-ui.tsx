@@ -6,7 +6,7 @@ import { motion } from "@/lib/motion";
 /* ─── Screen 1: Dashboard ──────────────────────────────── */
 export function PatientHome() {
     return (
-        <div className="rounded-xl overflow-hidden border border-slate-200 shadow-xl bg-white font-sans text-sm flex flex-col h-[640px]">
+        <div className="product rounded-xl overflow-hidden border border-slate-200 shadow-xl bg-white font-sans text-sm flex flex-col h-[640px]">
             {/* Browser Chrome */}
             <div className="h-10 bg-slate-100 border-b border-slate-200 flex items-center px-4 gap-4 shrink-0">
                 <div className="flex gap-1.5">
@@ -97,7 +97,7 @@ export function PatientHome() {
                     <div className="flex-1 overflow-y-auto bg-slate-50/50 p-8">
                         {/* Vital Signs Grid */}
                         <div className="mb-8">
-                            <h2 className="text-[13px] font-bold text-slate-800 uppercase tracking-widest mb-4">Latest Vitals</h2>
+                            <h2 className="text-[13px] font-bold text-slate-800 uppercase tracking-widest mb-6">Latest Vitals</h2>
                             <div className="grid grid-cols-4 gap-4">
                                 {[
                                     { label: "Blood Pressure", val: "120/80", unit: "mmHg", status: "Normal", color: "bg-emerald-50 text-emerald-700" },
@@ -181,7 +181,7 @@ export function PatientHome() {
 
 export function MedSecureUI() {
     return (
-        <section className="py-24 px-6 bg-[#f8fafc] relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-[#f8fafc] relative overflow-hidden">
             {/* Background Details */}
             <div className="absolute inset-0 z-0 opacity-40 pointer-events-none" style={{ backgroundImage: 'radial-gradient(#94a3b8 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
 
@@ -196,7 +196,7 @@ export function MedSecureUI() {
                         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-100 border border-blue-200 text-blue-700 text-[11px] font-black uppercase tracking-[0.2em] mb-6">
                             04d — Healthcare Platform
                         </div>
-                        <h2 className="text-4xl md:text-5xl font-black tracking-tight text-slate-900 mb-4">
+                        <h2 className="text-4xl md:text-5xl font-black tracking-tight text-slate-900 mb-6">
                             Production-Grade Reality
                         </h2>
                         <p className="text-lg text-slate-600 font-medium leading-relaxed">

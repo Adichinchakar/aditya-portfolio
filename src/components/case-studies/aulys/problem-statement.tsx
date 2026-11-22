@@ -4,7 +4,7 @@ import { AlertTriangle, AlertCircle, EyeOff } from "lucide-react";
 
 export function ProblemStatement() {
     return (
-        <section className="py-24 px-6 bg-white relative">
+        <section className="py-24 md:py-32 px-6 bg-white relative">
             <div className="container mx-auto max-w-5xl">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -13,7 +13,7 @@ export function ProblemStatement() {
                     className="mb-16"
                 >
                     {/* Chapter label */}
-                    <p className="text-xs font-mono font-bold text-blue-600 uppercase tracking-[0.2em] mb-4">
+                    <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">
                         01 — Problem
                     </p>
                     <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-6">
@@ -31,17 +31,17 @@ export function ProblemStatement() {
                     </p>
                     {/* Business stakes */}
                     <div className="flex flex-wrap gap-3">
-                        <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-rose-50 border border-rose-200">
-                            <span className="text-lg font-black text-rose-700">$250K+</span>
-                            <span className="text-xs text-rose-700 font-semibold leading-snug">avg. ADA lawsuit settlement<br />per incident</span>
+                        <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-zinc-100 border border-zinc-200">
+                            <span className="text-lg font-black text-zinc-600">$250K+</span>
+                            <span className="text-xs text-zinc-600 font-semibold leading-snug">avg. ADA lawsuit settlement<br />per incident</span>
                         </div>
-                        <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-amber-50 border border-amber-200">
-                            <span className="text-lg font-black text-amber-700">6×</span>
-                            <span className="text-xs text-amber-700 font-semibold leading-snug">costlier to fix post-launch<br />vs. at design stage</span>
+                        <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-zinc-100 border border-zinc-200">
+                            <span className="text-lg font-black text-zinc-600">6×</span>
+                            <span className="text-xs text-zinc-600 font-semibold leading-snug">costlier to fix post-launch<br />vs. at design stage</span>
                         </div>
-                        <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-blue-50 border border-blue-200">
-                            <span className="text-lg font-black text-blue-700">4,600+</span>
-                            <span className="text-xs text-blue-600 font-semibold leading-snug">ADA digital accessibility<br />lawsuits filed in 2023</span>
+                        <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-zinc-100 border border-zinc-200">
+                            <span className="text-lg font-black text-zinc-600">4,600+</span>
+                            <span className="text-xs text-zinc-600 font-semibold leading-snug">ADA digital accessibility<br />lawsuits filed in 2023</span>
                         </div>
                     </div>
                     <p className="text-base text-zinc-600 leading-relaxed mt-6 max-w-2xl">
@@ -55,22 +55,22 @@ export function ProblemStatement() {
                             icon: AlertTriangle,
                             title: "Human Error at Scale",
                             desc: "Checking contrast ratios, touch targets, and focus indicators manually across hundreds of screens leads to inevitable, costly oversights.",
-                            color: "text-amber-500",
-                            bg: "bg-amber-500/10"
+                            color: "text-zinc-600",
+                            bg: "bg-zinc-900/10"
                         },
                         {
                             icon: AlertCircle,
                             title: "No Real-Time Feedback",
                             desc: "Designers have zero visibility into compliance issues while designing. Non-compliant handoffs reach engineering teams with no warning.",
-                            color: "text-rose-400",
-                            bg: "bg-rose-500/8"
+                            color: "text-zinc-500",
+                            bg: "bg-zinc-900/8"
                         },
                         {
                             icon: EyeOff,
                             title: "Reactive, Not Preventive",
                             desc: "Accessibility is tested post-deployment. Finding issues after launch is 6× more expensive than catching them at the design stage.",
-                            color: "text-purple-500",
-                            bg: "bg-purple-500/10"
+                            color: "text-zinc-600",
+                            bg: "bg-zinc-900/10"
                         }
                     ].map((item, i) => (
                         <motion.div

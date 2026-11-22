@@ -13,7 +13,7 @@ function MetricCard({
     spotlight,
     hoverBorder,
 }: {
-    icon: React.ElementType;
+    icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
     label: string;
     value: string;
     sub: string;
@@ -32,7 +32,7 @@ function MetricCard({
     return (
         <div
             onMouseMove={handleMouseMove}
-            className={`group relative overflow-hidden rounded-[1.5rem] bg-white/40 backdrop-blur-xl border border-white/40 p-6 shadow-[0_4px_20px_rgb(0,0,0,0.05)] transition-all duration-500 hover:shadow-[0_8px_30px_rgb(0,0,0,0.1)] ${hoverBorder}`}
+            className={`group relative overflow-hidden rounded-[1.5rem] bg-white border border-zinc-200 p-6 shadow-[0_4px_20px_rgb(0,0,0,0.05)] transition-all duration-500 hover:shadow-[0_8px_30px_rgb(0,0,0,0.1)] ${hoverBorder}`}
         >
             <motion.div
                 className="pointer-events-none absolute -inset-px rounded-[1.5rem] opacity-0 transition duration-500 group-hover:opacity-100"
@@ -58,12 +58,10 @@ export function Hero() {
     return (
         <section className="relative pt-32 pb-24 px-6 overflow-hidden bg-zinc-50">
             {/* Ambient Background */}
-            <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-purple-500/8 rounded-full blur-[140px] pointer-events-none -z-10" />
-            <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-blue-500/6 rounded-full blur-[120px] pointer-events-none -z-10" />
 
             <div className="container mx-auto max-w-6xl relative z-10">
                 <Link href="/work" className="inline-flex items-center gap-2 text-zinc-600 hover:text-zinc-900 mb-12 transition-colors group">
-                    <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+                    <ArrowLeft strokeWidth={1.5} className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
                     <span className="text-sm font-semibold tracking-wide">Back to Case Studies</span>
                 </Link>
 
@@ -74,10 +72,10 @@ export function Hero() {
                         transition={{ type: "spring" as const, stiffness: 260, damping: 22 }}
                     >
                         {/* Pill badge */}
-                        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-700 text-sm font-semibold mb-8 backdrop-blur-md">
+                        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/10 border border-zinc-900/20 text-zinc-600 text-sm font-semibold mb-8">
                             <span className="relative flex h-2 w-2">
-                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-purple-400 opacity-75" />
-                                <span className="relative inline-flex rounded-full h-2 w-2 bg-purple-500" />
+                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-zinc-300 opacity-75" />
+                                <span className="relative inline-flex rounded-full h-2 w-2 bg-zinc-900" />
                             </span>
                             B2B SaaS · Enterprise AI · 2 Years · 8 min read
                         </div>
@@ -105,10 +103,12 @@ export function Hero() {
                         transition={{ type: "spring" as const, stiffness: 240, damping: 22, delay: 0.15 }}
                         className="relative"
                     >
-                        <div className="relative rounded-[2rem] border border-white/50 bg-white/30 backdrop-blur-xl overflow-hidden p-2 shadow-[0_20px_60px_rgb(0,0,0,0.1)]">
-                            <div className="bg-zinc-50/60 rounded-[1.5rem] p-6 border border-white/60 backdrop-blur-sm">
+                        <div className="relative rounded-[2rem] border border-zinc-200 bg-white overflow-hidden p-2 shadow-[0_20px_60px_rgb(0,0,0,0.1)]">
+                            <div className="bg-zinc-50 rounded-[1.5rem] p-6 border border-zinc-200">
                                 <div className="pointer-events-none origin-top h-[380px] overflow-hidden rounded-xl border border-white/10 shadow-2xl">
-                                    <div className="w-[850px] scale-[0.6] origin-top-left sm:scale-[0.65]">
+                                    {/* Decorative replica of the product — a picture of a UI, not a UI.
+                                        `inert` keeps its fake controls out of the a11y tree and tab order. */}
+                                    <div inert aria-hidden="true" className="w-[850px] scale-[0.6] origin-top-left sm:scale-[0.65]">
                                         <BrowserFrame url="app.simplifai.ai/flows/lead-qualification">
                                             <FlowBuilder />
                                         </BrowserFrame>
@@ -118,7 +118,6 @@ export function Hero() {
                         </div>
 
                         {/* Decorative glow behind dashboard */}
-                        <div className="absolute -top-10 -right-10 w-48 h-48 bg-purple-500/20 rounded-full blur-[60px] pointer-events-none -z-10" />
                     </motion.div>
                 </div>
             </div>

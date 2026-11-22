@@ -19,24 +19,24 @@ export function Footer() {
                         target="_blank"
                         aria-label="GitHub Profile"
                         onClick={() => trackEvent("click_social", { platform: "github" })}
-                        className="text-zinc-500 hover:text-zinc-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded-sm"
+                        className="text-zinc-500 hover:text-zinc-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 rounded-sm"
                     >
-                        <Github size={20} />
+                        <Github strokeWidth={1.5} size={20} />
                     </Link>
                     <Link
                         href="https://linkedin.com/in/adityachinchakar"
                         target="_blank"
                         aria-label="LinkedIn Profile"
                         onClick={() => trackEvent("click_social", { platform: "linkedin" })}
-                        className="text-zinc-500 hover:text-zinc-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded-sm"
+                        className="text-zinc-500 hover:text-zinc-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 rounded-sm"
                     >
-                        <Linkedin size={20} />
+                        <Linkedin strokeWidth={1.5} size={20} />
                     </Link>
                     <a
                         href="mailto:adichinchakar@gmail.com"
                         aria-label="Send email to adichinchakar@gmail.com"
                         onClick={() => trackEvent("click_email", { source: "footer" })}
-                        className="text-zinc-500 hover:text-zinc-900 transition-colors text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded-sm px-1 py-0.5"
+                        className="text-zinc-500 hover:text-zinc-900 transition-colors text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 rounded-sm px-1 py-0.5"
                     >
                         adichinchakar@gmail.com
                     </a>

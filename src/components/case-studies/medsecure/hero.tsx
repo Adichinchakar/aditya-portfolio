@@ -12,27 +12,27 @@ const CRISIS_STATS = [
         label: "Deaths/year",
         sub: "Due to medical errors",
         icon: AlertTriangle,
-        color: "text-rose-400",
-        bg: "bg-rose-500/8",
-        border: "border-rose-500/15",
+        color: "text-zinc-500",
+        bg: "bg-zinc-900/8",
+        border: "border-zinc-900/15",
     },
     {
         value: "6,900+",
         label: "Cyberattacks/week",
         sub: "On Indian healthcare",
         icon: Shield,
-        color: "text-amber-400",
-        bg: "bg-amber-500/10",
-        border: "border-amber-500/20",
+        color: "text-zinc-500",
+        bg: "bg-zinc-900/10",
+        border: "border-zinc-900/20",
     },
     {
         value: "55M",
         label: "People/year",
         sub: "Fall into poverty for healthcare",
         icon: Wifi,
-        color: "text-blue-400",
-        bg: "bg-blue-500/10",
-        border: "border-blue-500/20",
+        color: "text-zinc-500",
+        bg: "bg-zinc-900/10",
+        border: "border-zinc-900/20",
     },
 ];
 
@@ -40,15 +40,13 @@ export function Hero() {
     return (
         <section className="relative pt-32 pb-20 px-6 overflow-hidden bg-zinc-50">
             {/* Ambient glows */}
-            <div className="absolute top-0 right-0 w-[900px] h-[900px] bg-[#005EB8]/6 rounded-full blur-[160px] pointer-events-none -z-10" aria-hidden="true" />
-            <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-emerald-500/5 rounded-full blur-[120px] pointer-events-none -z-10" aria-hidden="true" />
 
             <div className="container mx-auto max-w-6xl relative z-10">
                 <Link
                     href="/work"
-                    className="inline-flex items-center gap-2 text-zinc-600 hover:text-zinc-900 mb-12 transition-colors group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#005EB8] focus-visible:ring-offset-2 rounded-md px-2 py-1 -ml-2"
+                    className="inline-flex items-center gap-2 text-zinc-600 hover:text-zinc-900 mb-12 transition-colors group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2 rounded-md px-2 py-1 -ml-2"
                 >
-                    <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" aria-hidden="true" />
+                    <ArrowLeft strokeWidth={1.5} className="w-4 h-4 group-hover:-translate-x-1 transition-transform" aria-hidden="true" />
                     <span className="text-sm font-semibold tracking-wide">Back to Case Studies</span>
                 </Link>
 
@@ -61,18 +59,18 @@ export function Hero() {
                     >
                         {/* Badge */}
                         <div
-                            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#005EB8]/10 border border-[#005EB8]/25 text-[#005EB8] text-sm font-semibold mb-4 backdrop-blur-md"
+                            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/10 border border-zinc-900/25 text-zinc-900 text-sm font-semibold mb-4"
                             aria-label="Case study type: Product Concept, 0 to 1 Design"
                         >
                             <span className="relative flex h-2 w-2" aria-hidden="true">
-                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#005EB8] opacity-75 motion-reduce:animate-none" />
-                                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#005EB8]" />
+                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-zinc-900 opacity-75 motion-reduce:animate-none" />
+                                <span className="relative inline-flex rounded-full h-2 w-2 bg-zinc-900" />
                             </span>
-                            Product Concept · 0→1 Design · 5 min read
+                            Product Concept · 0→1 Design · 6 min read
                         </div>
 
-                        <div className="p-4 rounded-xl bg-[#005EB8]/8 border border-[#005EB8]/20 text-sm text-[#005EB8] font-medium mb-6">
-                            🏥 Speculative product design: This is a 0→1 design concept for India&apos;s ABDM ecosystem. Figures shown are projections from a proof-of-concept and prototype testing, not a deployed clinical pilot. No production deployment at scale.
+                        <div className="p-4 rounded-xl bg-zinc-900/8 border border-zinc-900/20 text-sm text-zinc-900 font-medium mb-6">
+                            Speculative product design: This is a 0→1 design concept for India&apos;s ABDM ecosystem. Figures shown are projections from a proof-of-concept and prototype testing, not a deployed clinical pilot. No production deployment at scale.
                         </div>
 
                         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tighter text-zinc-900 mb-4 leading-[1.05]">
@@ -97,7 +95,7 @@ export function Hero() {
                             <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-100 text-zinc-700 text-xs font-semibold">
                                 6 Months
                             </span>
-                            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#005EB8]/10 text-[#005EB8] text-xs font-semibold border border-[#005EB8]/20">
+                            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-900/10 text-zinc-900 text-xs font-semibold border border-zinc-900/20">
                                 ABDM Compliant
                             </span>
                         </div>
@@ -118,12 +116,15 @@ export function Hero() {
                         animate={{ opacity: 1, scale: 1 }}
                         transition={{ type: "spring", stiffness: 240, damping: 22, delay: 0.15 }}
                         className="relative"
+                        role="img"
                         aria-label="India healthcare crisis statistics"
                     >
-                        <div className="relative rounded-[2rem] border border-white/50 bg-white/30 backdrop-blur-xl overflow-hidden p-2 shadow-[0_20px_60px_rgb(0,0,0,0.1)]">
-                            <div className="bg-zinc-50/60 rounded-[1.5rem] p-6 border border-white/60 backdrop-blur-sm flex justify-center items-center">
+                        <div className="relative rounded-[2rem] border border-white/50 bg-white overflow-hidden p-2 shadow-[0_20px_60px_rgb(0,0,0,0.1)]">
+                            <div className="bg-zinc-50 rounded-[1.5rem] p-6 border border-white/60 flex justify-center items-center">
                                 <div className="pointer-events-none origin-top overflow-hidden rounded-xl border border-slate-200/50 shadow-2xl bg-white w-full h-[300px] sm:h-[380px] md:h-[450px] lg:h-[400px] xl:h-[450px] relative">
-                                    <div className="absolute top-0 left-0 w-[900px] origin-top-left scale-[0.4] sm:scale-[0.55] md:scale-[0.7] lg:scale-[0.55] xl:scale-[0.65]">
+                                    {/* Decorative replica — `inert` keeps its fake controls out of
+                                        the a11y tree and tab order. */}
+                                    <div inert aria-hidden="true" className="absolute top-0 left-0 w-[900px] origin-top-left scale-[0.4] sm:scale-[0.55] md:scale-[0.7] lg:scale-[0.55] xl:scale-[0.65]">
                                         <PatientHome />
                                     </div>
                                 </div>
@@ -131,7 +132,6 @@ export function Hero() {
                         </div>
 
                         {/* Glow */}
-                        <div className="absolute -top-10 -right-10 w-48 h-48 bg-[#005EB8]/15 rounded-full blur-[60px] pointer-events-none -z-10" aria-hidden="true" />
                     </motion.div>
                 </div>
             </div>

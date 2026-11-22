@@ -27,8 +27,7 @@ const painByNumbers = [
 
 export function ProblemContext() {
     return (
-        <section className="py-24 px-6 bg-white relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-500/5 rounded-full blur-[120px] pointer-events-none" aria-hidden="true" />
+        <section className="py-24 md:py-32 px-6 bg-white relative overflow-hidden">
 
             <div className="container mx-auto max-w-5xl relative z-10">
                 <motion.div
@@ -37,7 +36,7 @@ export function ProblemContext() {
                     viewport={{ once: true }}
                     className="mb-12"
                 >
-                    <p className="text-xs font-mono font-bold text-blue-700 uppercase tracking-[0.2em] mb-4">
+                    <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">
                         01 — Before State
                     </p>
                     <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-6">
@@ -76,16 +75,16 @@ export function ProblemContext() {
                         initial={{ opacity: 0, x: -20 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
-                        className="p-8 rounded-[2rem] bg-red-50/60 border border-red-100"
+                        className="p-8 rounded-[2rem] bg-zinc-100/60 border border-zinc-200"
                     >
                         <div className="flex items-center gap-3 mb-6">
-                            <AlertTriangle className="w-5 h-5 text-red-500" />
-                            <span className="text-sm font-bold text-red-600 uppercase tracking-widest">Before</span>
+                            <AlertTriangle strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
+                            <span className="text-sm font-bold text-zinc-600 uppercase tracking-widest">Before</span>
                         </div>
                         <ul className="space-y-3">
                             {beforePains.map((pain, i) => (
                                 <li key={i} className="flex items-start gap-3 text-sm text-zinc-700">
-                                    <span className="text-red-400 mt-0.5 shrink-0">✕</span>
+                                    <span className="text-zinc-500 mt-0.5 shrink-0">✕</span>
                                     {pain}
                                 </li>
                             ))}
@@ -96,16 +95,16 @@ export function ProblemContext() {
                         initial={{ opacity: 0, x: 20 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
-                        className="p-8 rounded-[2rem] bg-emerald-50/60 border border-emerald-100"
+                        className="p-8 rounded-[2rem] bg-zinc-100/60 border border-zinc-200"
                     >
                         <div className="flex items-center gap-3 mb-6">
-                            <CheckCircle className="w-5 h-5 text-emerald-500" />
-                            <span className="text-sm font-bold text-emerald-600 uppercase tracking-widest">After</span>
+                            <CheckCircle strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
+                            <span className="text-sm font-bold text-zinc-600 uppercase tracking-widest">After</span>
                         </div>
                         <ul className="space-y-3">
                             {afterGains.map((gain, i) => (
                                 <li key={i} className="flex items-start gap-3 text-sm text-zinc-700">
-                                    <span className="text-emerald-500 mt-0.5 shrink-0">✓</span>
+                                    <span className="text-zinc-600 mt-0.5 shrink-0">✓</span>
                                     {gain}
                                 </li>
                             ))}

@@ -11,7 +11,6 @@ function ProjectIllustration({ slug }: { slug: string }) {
                     {/* Grid */}
                     <div className="absolute inset-0 opacity-[0.25]" style={{ backgroundImage: 'linear-gradient(rgba(99,102,241,0.25) 1px, transparent 1px), linear-gradient(90deg, rgba(99,102,241,0.25) 1px, transparent 1px)', backgroundSize: '28px 28px' }} />
                     {/* Ambient glow */}
-                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-indigo-500/10 rounded-full blur-[80px] group-hover:bg-indigo-500/20 transition-colors duration-1000" />
 
                     {/* Main terminal card */}
                     <div className="relative w-[272px] h-[176px] bg-zinc-800/90 rounded-2xl border border-zinc-700/60 shadow-[0_20px_60px_rgba(0,0,0,0.6)] flex flex-col overflow-hidden group-hover:border-indigo-500/40 group-hover:shadow-[0_20px_60px_rgba(99,102,241,0.15)] transition-all duration-700 z-10">
@@ -318,7 +317,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                     <div className="absolute inset-0 pattern-grid opacity-30 text-indigo-900/10 group-hover:opacity-50 transition-opacity duration-1000" />
 
                     {/* Dynamic Auto-Layout Grid (2D Resizing Canvas) */}
-                    <div className="relative w-72 h-64 bg-white/80 backdrop-blur-md rounded-2xl border border-indigo-100 shadow-xl p-4 flex flex-col gap-3 transition-all duration-700 overflow-hidden group-hover:scale-105">
+                    <div className="relative w-72 h-64 bg-white rounded-2xl border border-indigo-100 shadow-xl p-4 flex flex-col gap-3 transition-all duration-700 overflow-hidden group-hover:scale-105">
                         {/* Header Bar */}
                         <div className="w-full h-8 flex gap-3">
                             <div className="h-full bg-indigo-100 rounded-lg transition-all duration-[1200ms] w-1/4 group-hover:w-[15%]" />
@@ -373,12 +372,12 @@ function ProjectIllustration({ slug }: { slug: string }) {
                         <div className="absolute inset-0 flex items-center justify-center transform preserve-3d rotate-y-[-20deg] group-hover:rotate-y-[0deg] transition-all duration-[1500ms]">
 
                             {/* Layer 1: Background Glass Panel */}
-                            <div className="absolute w-48 h-32 rounded-2xl bg-white/40 backdrop-blur-md border border-white/60 shadow-[0_10px_30px_rgba(139,92,246,0.1)] transform translate-z-[-40px] group-hover:translate-z-[-60px] opacity-60 group-hover:opacity-40 transition-all duration-1000 flex items-center justify-center">
+                            <div className="absolute w-48 h-32 rounded-2xl bg-white border border-white/60 shadow-[0_10px_30px_rgba(139,92,246,0.1)] transform translate-z-[-40px] group-hover:translate-z-[-60px] opacity-60 group-hover:opacity-40 transition-all duration-1000 flex items-center justify-center">
                                 <div className="w-12 h-12 rounded-full border border-violet-300/50" />
                             </div>
 
                             {/* Layer 2: Main Active Panel */}
-                            <div className="absolute w-56 h-40 rounded-2xl bg-white/70 backdrop-blur-xl border border-white shadow-[0_20px_40px_rgba(139,92,246,0.15)] transform translate-z-[0px] group-hover:translate-z-[40px] group-hover:scale-105 transition-all duration-1000 flex flex-col p-4 gap-3">
+                            <div className="absolute w-56 h-40 rounded-2xl bg-white border border-white shadow-[0_20px_40px_rgba(139,92,246,0.15)] transform translate-z-[0px] group-hover:translate-z-[40px] group-hover:scale-105 transition-all duration-1000 flex flex-col p-4 gap-3">
                                 <div className="flex justify-between items-center w-full">
                                     <div className="h-2 w-16 bg-violet-200 rounded-full" />
                                     <div className="w-6 h-6 rounded-full bg-violet-50 flex items-center justify-center border border-violet-100">
@@ -393,7 +392,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                             </div>
 
                             {/* Layer 3: Floating UI Elements */}
-                            <div className="absolute w-24 h-12 rounded-xl bg-white/80 backdrop-blur-md border border-white shadow-lg transform translate-z-[30px] translate-x-24 translate-y-16 group-hover:translate-z-[80px] group-hover:translate-x-32 group-hover:translate-y-20 transition-all duration-1000 flex items-center px-3 gap-2">
+                            <div className="absolute w-24 h-12 rounded-xl bg-white border border-white shadow-lg transform translate-z-[30px] translate-x-24 translate-y-16 group-hover:translate-z-[80px] group-hover:translate-x-32 group-hover:translate-y-20 transition-all duration-1000 flex items-center px-3 gap-2">
                                 <div className="w-3 h-3 rounded-full bg-violet-400" />
                                 <div className="h-1.5 w-10 bg-violet-200 rounded-full" />
                             </div>
@@ -422,7 +421,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                             </div>
 
                             {/* Core Medical Node */}
-                            <div className="relative z-10 w-24 h-24 rounded-2xl bg-white/80 backdrop-blur-md border border-emerald-100 shadow-[0_20px_40px_rgba(16,185,129,0.15)] flex items-center justify-center transform group-hover:scale-110 group-hover:rotate-y-[180deg] transition-all duration-[1500ms] preserve-3d">
+                            <div className="relative z-10 w-24 h-24 rounded-2xl bg-white border border-emerald-100 shadow-[0_20px_40px_rgba(16,185,129,0.15)] flex items-center justify-center transform group-hover:scale-110 group-hover:rotate-y-[180deg] transition-all duration-[1500ms] preserve-3d">
                                 {/* Front Face */}
                                 <div className="absolute inset-0 flex items-center justify-center backface-hidden">
                                     <div className="w-12 h-12 relative">
@@ -440,12 +439,12 @@ function ProjectIllustration({ slug }: { slug: string }) {
                             </div>
 
                             {/* Floating UI Data Snippets */}
-                            <div className="absolute top-[20%] left-[10%] w-20 h-10 rounded-lg bg-white/60 backdrop-blur-md border border-white flex flex-col justify-center px-3 shadow-lg transform -translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-700 delay-300">
+                            <div className="absolute top-[20%] left-[10%] w-20 h-10 rounded-lg bg-white border border-white flex flex-col justify-center px-3 shadow-lg transform -translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-700 delay-300">
                                 <div className="text-[10px] font-bold text-zinc-500 uppercase">BPM</div>
                                 <div className="text-sm font-black text-emerald-600">72</div>
                             </div>
 
-                            <div className="absolute bottom-[20%] right-[10%] w-24 h-10 rounded-lg bg-white/60 backdrop-blur-md border border-white flex items-center px-3 gap-2 shadow-lg transform translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-700 delay-500">
+                            <div className="absolute bottom-[20%] right-[10%] w-24 h-10 rounded-lg bg-white border border-white flex items-center px-3 gap-2 shadow-lg transform translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-700 delay-500">
                                 <div className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
                                 <div className="text-[10px] font-bold text-zinc-600">SECURE</div>
                             </div>
@@ -458,7 +457,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                     <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.1),transparent_60%)]" />
 
                     {/* Generative AI Interface Concept */}
-                    <div className="relative w-72 h-56 bg-white/80 backdrop-blur-md rounded-2xl border border-blue-100 shadow-xl flex flex-col overflow-hidden group-hover:shadow-2xl transition-all duration-700 group-hover:scale-105">
+                    <div className="relative w-72 h-56 bg-white rounded-2xl border border-blue-100 shadow-xl flex flex-col overflow-hidden group-hover:shadow-2xl transition-all duration-700 group-hover:scale-105">
                         {/* Header */}
                         <div className="h-10 border-b border-blue-50 bg-white/50 flex items-center px-4 gap-2">
                             <div className="w-2.5 h-2.5 rounded-full bg-zinc-200" />
@@ -515,7 +514,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                         </div>
 
                         {/* Floating Card */}
-                        <div className="relative w-64 h-40 rounded-2xl bg-white/20 backdrop-blur-xl border border-white/40 shadow-[0_20px_50px_rgba(29,78,216,0.15)] transform rotate-x-[20deg] rotate-y-[-20deg] group-hover:rotate-x-[0deg] group-hover:rotate-y-[0deg] group-hover:scale-110 transition-all duration-[1500ms] preserve-3d overflow-hidden z-20">
+                        <div className="relative w-64 h-40 rounded-2xl bg-white border border-white/40 shadow-[0_20px_50px_rgba(29,78,216,0.15)] transform rotate-x-[20deg] rotate-y-[-20deg] group-hover:rotate-x-[0deg] group-hover:rotate-y-[0deg] group-hover:scale-110 transition-all duration-[1500ms] preserve-3d overflow-hidden z-20">
 
                             {/* Glass Reflection */}
                             <div className="absolute inset-0 bg-gradient-to-tr from-white/10 via-white/40 to-transparent transform -translate-x-full group-hover:translate-x-full transition-transform duration-[2000ms] ease-in-out" />
@@ -613,7 +612,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                             </div>
 
                             {/* Diagnostic + Quick Fix chip — slides up on hover */}
-                            <div className="absolute left-4 right-4 bottom-3 rounded-lg border border-rose-500/30 bg-rose-500/10 backdrop-blur-sm p-2.5 translate-y-3 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-700 delay-300">
+                            <div className="absolute left-4 right-4 bottom-3 rounded-lg border border-rose-500/30 bg-rose-500/10 p-2.5 translate-y-3 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-700 delay-300">
                                 <div className="text-[9px] font-bold uppercase tracking-widest text-rose-300 mb-1.5">
                                     WCAG 1.1.1 · Missing alt text
                                 </div>

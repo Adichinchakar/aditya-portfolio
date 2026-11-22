@@ -11,10 +11,10 @@ interface ButtonProps extends HTMLMotionProps<"button"> {
 }
 
 const variants = {
-    primary: "bg-surface text-foreground border border-white/10 hover:bg-surface-hover hover:border-accent/50",
-    secondary: "bg-white text-black hover:bg-white/90",
-    outline: "bg-transparent border border-white/20 text-foreground hover:border-white/50",
-    ghost: "bg-transparent text-foreground hover:bg-white/5",
+    primary: "bg-zinc-900 text-white shadow-[0_4px_14px_0_rgb(0,0,0,0.1)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.15)] shadow-[inset_0_1px_1px_rgba(255,255,255,0.15)]",
+    secondary: "bg-white text-zinc-900 border border-zinc-200 shadow-sm hover:bg-zinc-50 hover:border-zinc-300",
+    outline: "bg-transparent border border-zinc-200 text-zinc-900 hover:bg-zinc-50",
+    ghost: "bg-transparent text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900",
 };
 
 const sizes = {

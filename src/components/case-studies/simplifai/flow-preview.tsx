@@ -14,7 +14,7 @@ interface FlowNode {
     id: string;
     type: NodeType;
     label: string;
-    icon: React.ElementType;
+    icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
     description: string;
     col: number; // layout column (0-indexed)
     row: number; // layout row within column (0-indexed)
@@ -105,7 +105,7 @@ function FlowCanvas({ useCase, activeNode, setActiveNode }: { useCase: UseCase; 
     const getNode = (id: string) => data.nodes.find(n => n.id === id)!;
 
     return (
-        <div className="relative w-full overflow-x-auto" tabIndex={0} role="region" aria-label="Interactive flow canvas">
+        <div className="product relative w-full overflow-x-auto" tabIndex={0} role="region" aria-label="Interactive flow canvas">
             <div style={{ width: CANVAS_W, height: CANVAS_H }} className="relative mx-auto">
                 {/* Dot grid */}
                 <div
@@ -195,7 +195,7 @@ export function FlowPreview() {
     const activeNodeData = data.nodes.find(n => n.id === activeNode);
 
     return (
-        <section className="py-24 px-6 bg-zinc-50 border-t border-zinc-100">
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 border-t border-zinc-100">
             <div className="container mx-auto max-w-6xl">
 
                 {/* Chapter label */}
@@ -222,7 +222,6 @@ export function FlowPreview() {
                     viewport={{ once: true }}
                     className="rounded-2xl bg-zinc-900 p-5 mb-8 flex flex-col md:flex-row md:items-center gap-4 relative overflow-hidden"
                 >
-                    <div className="absolute right-0 top-0 bottom-0 w-80 bg-gradient-to-l from-indigo-600/20 to-transparent pointer-events-none" />
                     <div className="flex-1 relative z-10">
                         <p className="text-white font-medium text-sm leading-relaxed">
                             <span className="text-indigo-400 font-bold">Scenario: </span>

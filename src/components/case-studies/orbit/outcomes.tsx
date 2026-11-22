@@ -6,7 +6,7 @@ import { TrendingUp, Ticket, Star, Users } from "lucide-react";
 
 export function Outcomes() {
     return (
-        <section className="py-24 px-6 bg-[#0e0e0e] relative">
+        <section className="py-24 md:py-32 px-6 bg-[#0e0e0e] relative">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-16 bg-gradient-to-b from-transparent to-[#d0bcff]/15" aria-hidden="true" />
 
             <div className="container mx-auto max-w-5xl">
@@ -20,7 +20,7 @@ export function Outcomes() {
                         05 — Projected Outcomes
                     </p>
                     <h2
-                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-4 uppercase"
+                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-6 uppercase"
                         style={{ fontFamily: "var(--font-epilogue, var(--font-inter))" }}
                     >
                         The business case<br />in numbers.
@@ -37,7 +37,7 @@ export function Outcomes() {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="md:col-span-2 p-12 rounded-2xl bg-[#1a1919] flex flex-col justify-between group hover:scale-[1.01] transition-all duration-500 relative overflow-hidden min-h-[260px]"
+                        className="md:col-span-2 p-8 rounded-2xl bg-[#1a1919] flex flex-col justify-between group hover:scale-[1.01] transition-all duration-500 relative overflow-hidden min-h-[260px]"
                     >
                         <div
                             className="absolute top-0 right-0 w-64 h-64 rounded-full pointer-events-none"
@@ -48,7 +48,7 @@ export function Outcomes() {
                             <div className="p-2.5 rounded-xl bg-[#d0bcff]/10">
                                 <TrendingUp className="w-5 h-5 text-[#d0bcff]" aria-hidden="true" />
                             </div>
-                            <span className="text-[9px] font-mono font-bold uppercase tracking-widest text-white/25">Primary metric</span>
+                            <span className="text-[9px] font-mono font-bold uppercase tracking-widest text-white/60">Primary metric</span>
                         </div>
                         <div>
                             <div
@@ -140,14 +140,14 @@ export function Outcomes() {
                         style={{ background: "linear-gradient(135deg, rgba(208,188,255,0.12) 0%, transparent 60%)" }}
                     >
                         <div className="p-8 rounded-2xl bg-[#131313] border border-white/[0.04]">
-                            <p className="text-[9px] font-mono font-bold uppercase tracking-widest text-white/30 mb-3">How the ROI case closes</p>
+                            <p className="text-[9px] font-mono font-bold uppercase tracking-widest text-white/60 mb-3">How the ROI case closes</p>
                             <p className="text-sm text-[#adaaaa] leading-relaxed max-w-3xl">
                                 At a 500-person annual hire rate and a fully-loaded cost of $120k per employee, a 60% reduction in ramp time represents approximately{" "}
                                 <strong className="text-white">$18M in recovered annual productivity</strong>. Device fleet cost for a Vision Pro deployment (~$3.5M hardware + implementation) has a sub-12-month payback period — before accounting for IT ticket reduction, reduced attrition, or HR time savings. The business case closes on productivity alone.
                             </p>
                             <div className="flex gap-3 mt-5">
                                 {["Year 1: +12%", "Year 2: +24%"].map((label) => (
-                                    <div key={label} className="px-4 py-1.5 rounded-full text-[10px] font-bold tracking-widest uppercase border border-white/[0.08] text-white/40">
+                                    <div key={label} className="px-4 py-1.5 rounded-full text-[10px] font-bold tracking-widest uppercase border border-white/[0.08] text-white/65">
                                         {label}
                                     </div>
                                 ))}

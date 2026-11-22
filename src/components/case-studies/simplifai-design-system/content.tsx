@@ -19,10 +19,10 @@ const summaryItems = [
     {
         id: "role",
         icon: Layout,
-        iconBg: "bg-indigo-500/10",
-        iconColor: "text-indigo-500",
+        iconBg: "bg-zinc-900/10",
+        iconColor: "text-zinc-600",
         spotlight: "rgba(99, 102, 241, 0.10)",
-        hoverBorder: "hover:border-indigo-300/50",
+        hoverBorder: "hover:border-zinc-300/50",
         label: "My Role",
         content: (
             <p className="text-lg font-semibold text-zinc-900 leading-snug">
@@ -33,10 +33,10 @@ const summaryItems = [
     {
         id: "timeline",
         icon: Clock,
-        iconBg: "bg-emerald-500/10",
-        iconColor: "text-emerald-500",
+        iconBg: "bg-zinc-900/10",
+        iconColor: "text-zinc-600",
         spotlight: "rgba(16, 185, 129, 0.10)",
-        hoverBorder: "hover:border-emerald-300/50",
+        hoverBorder: "hover:border-zinc-300/50",
         label: "Timeline & Scope",
         content: (
             <>
@@ -48,10 +48,10 @@ const summaryItems = [
     {
         id: "tools",
         icon: Wrench,
-        iconBg: "bg-purple-500/10",
-        iconColor: "text-purple-500",
+        iconBg: "bg-zinc-900/10",
+        iconColor: "text-zinc-600",
         spotlight: "rgba(168, 85, 247, 0.10)",
-        hoverBorder: "hover:border-purple-300/50",
+        hoverBorder: "hover:border-zinc-300/50",
         label: "Tools",
         content: (
             <div className="flex flex-wrap gap-2">
@@ -85,15 +85,15 @@ export default function SimplifaiDesignSystemPage() {
                 role="Design Systems Lead"
                 timeline="2022 · Enterprise SaaS"
                 readTime="6 min read"
-                accentClass="text-indigo-700"
+                accentClass="text-zinc-600"
                 spotlight="rgba(99, 102, 241, 0.10)"
             />
 
             <ExecutiveSummary items={summaryItems} />
             <ProblemContext />
-            <section className="py-20 px-6 bg-zinc-50">
+            <section className="py-24 md:py-32 px-6 bg-zinc-50">
                 <div className="container mx-auto max-w-4xl">
-                    <p className="text-xs font-mono font-bold text-blue-600 uppercase tracking-[0.2em] mb-4">02 — System Anatomy</p>
+                    <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">02 — System Anatomy</p>
                     <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-zinc-900 mb-3">The Design System</h2>
                     <p className="text-lg text-zinc-500 mb-12 max-w-2xl">Color tokens, type scale, and components — from a single Figma library that eliminated 3 separate design files and 5 teams working in silos.</p>
                     <SystemPreview />

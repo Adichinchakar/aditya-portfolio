@@ -7,27 +7,27 @@ const problems = [
     {
         id: "manual",
         icon: Clock,
-        color: "text-red-500",
-        bg: "bg-red-500/8",
-        border: "border-red-500/20",
+        color: "text-zinc-600",
+        bg: "bg-zinc-900/8",
+        border: "border-zinc-900/20",
         label: "Manual & Error-Prone",
         description: "Teams spent hours on repetitive data entry, creating bottlenecks and errors.",
     },
     {
         id: "fragmented",
         icon: Layers,
-        color: "text-amber-500",
-        bg: "bg-amber-500/8",
-        border: "border-amber-500/20",
+        color: "text-zinc-600",
+        bg: "bg-zinc-900/8",
+        border: "border-zinc-900/20",
         label: "Fragmented Tools",
         description: "5+ disconnected systems with no unified workflow — every handoff was a risk.",
     },
     {
         id: "opaque",
         icon: EyeOff,
-        color: "text-orange-500",
-        bg: "bg-orange-500/8",
-        border: "border-orange-500/20",
+        color: "text-zinc-600",
+        bg: "bg-zinc-900/8",
+        border: "border-zinc-900/20",
         label: "No Self-Service",
         description: "Every small change required engineering time, killing team velocity.",
     },
@@ -35,9 +35,8 @@ const problems = [
 
 export function ProblemStatement() {
     return (
-        <section className="py-24 px-6 bg-zinc-50 relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 relative overflow-hidden">
             {/* Ambient background */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[300px] bg-red-500/4 rounded-full blur-[100px] pointer-events-none" />
 
             <div className="container mx-auto max-w-6xl relative z-10">
                 <motion.p
@@ -58,8 +57,8 @@ export function ProblemStatement() {
                     transition={{ duration: 0.5 }}
                     className="flex items-center gap-2.5 mb-8"
                 >
-                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-500/8 border border-red-500/20 text-red-800 text-sm font-semibold backdrop-blur-md">
-                        <AlertTriangle className="w-3.5 h-3.5" />
+                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-zinc-900/8 border border-zinc-900/20 text-zinc-900 text-sm font-semibold">
+                        <AlertTriangle strokeWidth={1.5} className="w-4 h-4" />
                         The Challenge
                     </div>
                 </motion.div>
@@ -73,7 +72,7 @@ export function ProblemStatement() {
                     className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4 max-w-3xl leading-[1.08]"
                 >
                     Enterprise teams lost{" "}
-                    <span className="text-red-500">60% of their time</span>{" "}
+                    <span className="text-zinc-600">60% of their time</span>{" "}
                     to broken, fragmented automation.
                 </motion.h2>
 
@@ -102,12 +101,12 @@ export function ProblemStatement() {
                     </p>
                     <div className="flex flex-wrap gap-4">
                         <div className="text-center">
-                            <p className="text-2xl font-black text-red-400">Recurring</p>
+                            <p className="text-2xl font-black text-zinc-500">Recurring</p>
                             <p className="text-xs text-zinc-600 font-semibold">support tickets<br />for routine config changes</p>
                         </div>
                         <div className="w-px bg-zinc-700" />
                         <div className="text-center">
-                            <p className="text-2xl font-black text-amber-400">Days</p>
+                            <p className="text-2xl font-black text-zinc-500">Days</p>
                             <p className="text-xs text-zinc-600 font-semibold">for an ops team to onboard<br />to a new automation workflow</p>
                         </div>
                         <div className="w-px bg-zinc-700" />
@@ -127,7 +126,7 @@ export function ProblemStatement() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.5, delay: 0.1 + i * 0.08 }}
-                            className={`rounded-[1.75rem] border bg-white/60 backdrop-blur-xl p-7 flex flex-col gap-5 shadow-[0_4px_20px_rgb(0,0,0,0.04)] ${problem.border}`}
+                            className={`rounded-[1.75rem] border bg-white p-7 flex flex-col gap-5 shadow-[0_4px_20px_rgb(0,0,0,0.04)] ${problem.border}`}
                         >
                             <div className={`w-11 h-11 rounded-2xl flex items-center justify-center ${problem.bg} ring-1 ring-white/60`}>
                                 <problem.icon className={`w-5 h-5 ${problem.color}`} />
@@ -141,8 +140,7 @@ export function ProblemStatement() {
                 </div>
 
                 {/* The Insight Pivot */}
-                <div className="mt-16 bg-white p-8 md:p-12 rounded-[2rem] border border-zinc-200 shadow-xl shadow-zinc-200/20 relative overflow-hidden">
-                    <div className="absolute top-0 right-0 w-64 h-64 bg-purple-500/5 rounded-full blur-[80px] pointer-events-none" />
+                <div className="mt-16 bg-white p-8 md:p-8 rounded-[2rem] border border-zinc-200 shadow-xl shadow-zinc-200/20 relative overflow-hidden">
                     
                     <div className="flex flex-col md:flex-row gap-8 items-start relative z-10">
                         <div className="flex-1">
@@ -154,21 +152,21 @@ export function ProblemStatement() {
                         </div>
                         
                         <div className="hidden md:flex items-center justify-center pt-8">
-                            <div className="w-12 h-12 rounded-full bg-purple-200 flex items-center justify-center text-purple-600 border-4 border-white shadow-sm">
-                                <ArrowRight className="w-5 h-5" />
+                            <div className="w-12 h-12 rounded-full bg-zinc-200 flex items-center justify-center text-zinc-600 border-4 border-white shadow-sm">
+                                <ArrowRight strokeWidth={1.5} className="w-4.5 h-4.5" />
                             </div>
                         </div>
 
                         <div className="flex md:hidden items-center justify-center w-full my-[-1rem]">
-                            <div className="w-10 h-10 rounded-full bg-purple-200 flex items-center justify-center text-purple-600 border-4 border-white shadow-sm">
-                                <ArrowRight className="w-4 h-4 rotate-90" />
+                            <div className="w-10 h-10 rounded-full bg-zinc-200 flex items-center justify-center text-zinc-600 border-4 border-white shadow-sm">
+                                <ArrowRight strokeWidth={1.5} className="w-4 h-4 rotate-90" />
                             </div>
                         </div>
 
-                        <div className="flex-1 bg-purple-50/50 p-6 rounded-2xl border border-purple-100">
+                        <div className="flex-1 bg-zinc-100/50 p-6 rounded-2xl border border-zinc-200">
                             <div className="flex items-center gap-3 mb-4">
-                                <Lightbulb className="w-5 h-5 text-purple-600" />
-                                <p className="text-xs font-bold text-purple-600 uppercase tracking-widest">The Deep Insight</p>
+                                <Lightbulb strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
+                                <p className="text-xs font-bold text-zinc-600 uppercase tracking-widest">The Deep Insight</p>
                             </div>
                             <h3 className="text-xl font-bold text-zinc-900 mb-3">The mental model was broken.</h3>
                             <p className="text-zinc-700 leading-relaxed text-sm">

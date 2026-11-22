@@ -19,13 +19,13 @@ export default function NowPage() {
             <section className="container mx-auto max-w-3xl px-6 pt-20 pb-24">
                 <div className="mb-12">
                     <h1 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4">
-                        What I&apos;m doing <span className="text-zinc-400">now.</span>
+                        What I&apos;m doing <span className="text-zinc-500">now.</span>
                     </h1>
                     <p className="text-base text-zinc-500 leading-relaxed">
                         This is a <a href="https://nownownow.com/about" target="_blank" rel="noopener noreferrer" className="text-zinc-900 hover:underline font-medium">now page</a>. 
                         It outlines what my current focuses are at this moment in my life.
                         <br />
-                        <span className="text-xs font-mono text-zinc-400 mt-2 block">Last updated: June 2026</span>
+                        <span className="text-xs font-mono text-zinc-500 mt-2 block">Last updated: June 2026</span>
                     </p>
                 </div>
 
@@ -35,7 +35,7 @@ export default function NowPage() {
                         <div className="md:hidden absolute left-0 top-1.5 w-1.5 h-1.5 rounded-full bg-zinc-300" />
                         <div className="flex items-start gap-4">
                             <div className="hidden md:flex mt-1 p-2 bg-white rounded-lg border border-zinc-200 shadow-sm">
-                                <MapPin className="w-5 h-5 text-zinc-600" />
+                                <MapPin strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                             </div>
                             <div>
                                 <h2 className="text-lg font-bold text-zinc-900 mb-2">Location</h2>
@@ -51,7 +51,7 @@ export default function NowPage() {
                         <div className="md:hidden absolute left-0 top-1.5 w-1.5 h-1.5 rounded-full bg-zinc-300" />
                         <div className="flex items-start gap-4">
                             <div className="hidden md:flex mt-1 p-2 bg-white rounded-lg border border-zinc-200 shadow-sm">
-                                <Briefcase className="w-5 h-5 text-zinc-600" />
+                                <Briefcase strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                             </div>
                             <div>
                                 <h2 className="text-lg font-bold text-zinc-900 mb-2">Career Focus</h2>
@@ -65,16 +65,16 @@ export default function NowPage() {
 
                     {/* Building */}
                     <div className="relative pl-8 md:pl-0">
-                        <div className="md:hidden absolute left-0 top-1.5 w-1.5 h-1.5 rounded-full bg-emerald-300" />
+                        <div className="md:hidden absolute left-0 top-1.5 w-1.5 h-1.5 rounded-full bg-zinc-300" />
                         <div className="flex items-start gap-4">
-                            <div className="hidden md:flex mt-1 p-2 bg-emerald-50 rounded-lg border border-emerald-100 shadow-sm">
-                                <Rocket className="w-5 h-5 text-emerald-600" />
+                            <div className="hidden md:flex mt-1 p-2 bg-zinc-100 rounded-lg border border-zinc-200 shadow-sm">
+                                <Rocket strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                             </div>
                             <div>
                                 <h2 className="text-lg font-bold text-zinc-900 mb-2">What I&apos;m Building</h2>
                                 <p className="text-zinc-600 leading-relaxed">
                                     Outside of job hunting, I am building the <strong className="text-zinc-900">Aulys Accessibility Ecosystem</strong> — an end-to-end accessibility operating system for product teams. 
-                                    I've already shipped the core suite, which includes the <Link href="https://aulys-app.vercel.app" target="_blank" className="font-semibold text-emerald-600 hover:underline">WCAG 2.2 Figma Plugin</Link>, 
+                                    I've already shipped the core suite, which includes the <Link href="https://aulys-app.vercel.app" target="_blank" className="font-semibold text-zinc-600 hover:underline">WCAG 2.2 Figma Plugin</Link>, 
                                     a Web Scanner SaaS, a 27-page Team Dashboard, and a REST API powered by Llama 3.1. Right now, I'm scaling these active products while mapping out the upcoming Developer CLI and Browser Extension.
                                 </p>
                             </div>
@@ -86,7 +86,7 @@ export default function NowPage() {
                         <div className="md:hidden absolute left-0 top-1.5 w-1.5 h-1.5 rounded-full bg-zinc-300" />
                         <div className="flex items-start gap-4">
                             <div className="hidden md:flex mt-1 p-2 bg-white rounded-lg border border-zinc-200 shadow-sm">
-                                <BookOpen className="w-5 h-5 text-zinc-600" />
+                                <BookOpen strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                             </div>
                             <div>
                                 <h2 className="text-lg font-bold text-zinc-900 mb-2">Exploring & Learning</h2>
@@ -110,7 +110,7 @@ export default function NowPage() {
                             href="mailto:adichinchakar@gmail.com" 
                             className="inline-flex items-center gap-2 px-6 py-2.5 bg-zinc-900 text-white text-sm font-semibold rounded-full hover:bg-zinc-800 transition-colors w-full sm:w-auto justify-center"
                         >
-                            Get in touch <ArrowUpRight className="w-4 h-4" />
+                            Get in touch <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                         </a>
                     </div>
                 </div>

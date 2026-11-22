@@ -6,7 +6,7 @@ import { AlertCircle, Keyboard, EyeOff, CheckCircle2, ArrowRight } from "lucide-
 
 type PainPoint = {
     id: string;
-    icon: React.ElementType;
+    icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
     label: string;
     description: string;
     solution: string;
@@ -46,14 +46,14 @@ export function UserPersonaInteractive() {
     const activeData = painPoints.find(p => p.id === activePoint);
 
     return (
-        <section className="py-20 px-6 bg-zinc-50 relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 relative overflow-hidden">
             <div className="container mx-auto max-w-6xl">
                 <div className="grid lg:grid-cols-2 gap-16 items-start">
 
                     {/* Narrative Column */}
                     <div className="space-y-8">
                         <div>
-                            <h2 className="text-3xl font-bold text-zinc-900 mb-4">The User</h2>
+                            <h2 className="text-3xl font-bold text-zinc-900 mb-6">The User</h2>
                             <p className="text-zinc-600 text-lg">
                                 Sarah, an Operations Lead, was drowning in manual tasks. We mapped her frustrations to specific product capabilities.
                             </p>
@@ -120,7 +120,7 @@ export function UserPersonaInteractive() {
 
                                     {/* Connector */}
                                     <div className="flex justify-center mb-8">
-                                        <div className="w-[1px] h-12 bg-gradient-to-b from-red-400/50 to-purple-400/50" />
+                                        <div className="w-[1px] h-12 bg-zinc-300" />
                                     </div>
 
                                     {/* Solution */}

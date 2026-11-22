@@ -13,7 +13,7 @@ function MetricCard({
     spotlight,
     hoverBorder,
 }: {
-    icon: React.ElementType;
+    icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
     label: string;
     value: string;
     sub: string;
@@ -32,7 +32,7 @@ function MetricCard({
     return (
         <div
             onMouseMove={handleMouseMove}
-            className={`group relative overflow-hidden rounded-[1.25rem] bg-white/40 backdrop-blur-xl border border-white/40 p-5 shadow-[0_4px_20px_rgb(0,0,0,0.05)] transition-all duration-500 hover:shadow-[0_8px_30px_rgb(0,0,0,0.1)] ${hoverBorder}`}
+            className={`group relative overflow-hidden rounded-[1.25rem] bg-white border border-zinc-200 p-5 shadow-[0_4px_20px_rgb(0,0,0,0.05)] transition-all duration-500 hover:shadow-[0_8px_30px_rgb(0,0,0,0.1)] ${hoverBorder}`}
         >
             <motion.div
                 className="pointer-events-none absolute -inset-px rounded-[1.25rem] opacity-0 transition duration-500 group-hover:opacity-100"
@@ -60,16 +60,14 @@ export function Hero() {
     return (
         <section className="relative pt-32 pb-20 px-6 overflow-hidden bg-zinc-50">
             {/* Ambient Background — decorative, hidden from AT */}
-            <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-blue-500/8 rounded-full blur-[140px] pointer-events-none -z-10" aria-hidden="true" />
-            <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-emerald-500/6 rounded-full blur-[120px] pointer-events-none -z-10" aria-hidden="true" />
 
             <div className="container mx-auto max-w-6xl relative z-10">
                 {/* Back link with explicit focus ring */}
                 <Link
                     href="/work"
-                    className="inline-flex items-center gap-2 text-zinc-600 hover:text-zinc-900 mb-12 transition-colors group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 rounded-md px-2 py-1 -ml-2"
+                    className="inline-flex items-center gap-2 text-zinc-600 hover:text-zinc-900 mb-12 transition-colors group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2 rounded-md px-2 py-1 -ml-2"
                 >
-                    <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" aria-hidden="true" />
+                    <ArrowLeft strokeWidth={1.5} className="w-4 h-4 group-hover:-translate-x-1 transition-transform" aria-hidden="true" />
                     <span className="text-sm font-semibold tracking-wide">Back to Case Studies</span>
                 </Link>
 
@@ -81,12 +79,12 @@ export function Hero() {
                     >
                         {/* Pill badge — ping dot is purely decorative */}
                         <div
-                            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-700 text-sm font-semibold mb-8 backdrop-blur-md"
+                            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/10 border border-zinc-900/20 text-zinc-600 text-sm font-semibold mb-8"
                             aria-label="Case study type: Figma Plugin, real product, in beta"
                         >
                             <span className="relative flex h-2 w-2" aria-hidden="true">
-                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75 motion-reduce:animate-none" />
-                                <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500" />
+                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-zinc-300 opacity-75 motion-reduce:animate-none" />
+                                <span className="relative inline-flex rounded-full h-2 w-2 bg-zinc-900" />
                             </span>
                             Figma Plugin · Solo Built · Live in Beta
                         </div>
@@ -121,7 +119,7 @@ export function Hero() {
                             href="https://aulys-app.vercel.app/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-blue-600 text-white font-semibold shadow-lg hover:bg-blue-500 hover:-translate-y-0.5 transition-all w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
+                            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-900 hover:-translate-y-0.5 transition-all w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2"
                             aria-label="View Aulys Live Plugin (opens in new tab)"
                         >
                             View Live Plugin
@@ -139,15 +137,15 @@ export function Hero() {
                         className="relative"
                         aria-label="Plugin beta performance metrics"
                     >
-                        <div className="relative rounded-[2rem] border border-white/50 bg-white/30 backdrop-blur-xl overflow-hidden p-2 shadow-[0_20px_60px_rgb(0,0,0,0.1)]">
-                            <div className="bg-zinc-50/60 rounded-[1.5rem] p-6 border border-white/60 backdrop-blur-sm">
+                        <div className="relative rounded-[2rem] border border-zinc-200 bg-white overflow-hidden p-2 shadow-[0_20px_60px_rgb(0,0,0,0.1)]">
+                            <div className="bg-zinc-50 rounded-[1.5rem] p-6 border border-zinc-200">
                                 {/* H2 within this section — maintains hierarchy H1 → H2 */}
                                 <div className="flex items-center justify-between mb-6">
                                     <h2 className="text-zinc-900 font-bold tracking-tight text-sm">Beta Performance</h2>
                                     <div className="flex gap-2" aria-hidden="true">
-                                        <div className="w-2 h-2 rounded-full bg-red-400/40" />
-                                        <div className="w-2 h-2 rounded-full bg-yellow-400/40" />
-                                        <div className="w-2 h-2 rounded-full bg-green-500" />
+                                        <div className="w-2 h-2 rounded-full bg-zinc-300/40" />
+                                        <div className="w-2 h-2 rounded-full bg-zinc-300/40" />
+                                        <div className="w-2 h-2 rounded-full bg-zinc-900" />
                                     </div>
                                 </div>
 
@@ -158,7 +156,7 @@ export function Hero() {
                                         value="30"
                                         sub="Active testers in beta"
                                         spotlight="rgba(59, 130, 246, 0.12)"
-                                        hoverBorder="group-hover:border-blue-500/30"
+                                        hoverBorder="group-hover:border-zinc-900/30"
                                     />
                                     <MetricCard
                                         icon={LayoutGrid}
@@ -166,7 +164,7 @@ export function Hero() {
                                         value="500+"
                                         sub="Frames already scanned"
                                         spotlight="rgba(139, 92, 246, 0.12)"
-                                        hoverBorder="group-hover:border-purple-500/30"
+                                        hoverBorder="group-hover:border-zinc-900/30"
                                     />
                                     <MetricCard
                                         icon={Zap}
@@ -174,7 +172,7 @@ export function Hero() {
                                         value="<10s"
                                         sub="Per 500-layer document"
                                         spotlight="rgba(245, 158, 11, 0.12)"
-                                        hoverBorder="group-hover:border-amber-500/30"
+                                        hoverBorder="group-hover:border-zinc-900/30"
                                     />
                                     <MetricCard
                                         icon={ShieldCheck}
@@ -182,14 +180,13 @@ export function Hero() {
                                         value="WCAG"
                                         sub="2.2 AA full · AAA selective"
                                         spotlight="rgba(16, 185, 129, 0.12)"
-                                        hoverBorder="group-hover:border-emerald-500/30"
+                                        hoverBorder="group-hover:border-zinc-900/30"
                                     />
                                 </div>
                             </div>
                         </div>
 
                         {/* Decorative glow */}
-                        <div className="absolute -top-10 -right-10 w-48 h-48 bg-blue-500/20 rounded-full blur-[60px] pointer-events-none -z-10" aria-hidden="true" />
                     </motion.div>
                 </div>
             </div>

@@ -23,7 +23,7 @@ const fadeUpProps = (delay: number) => ({
 
 const SectionLabel = ({ children }: { children: React.ReactNode }) => (
     <div className="flex items-center gap-3 mb-8">
-        <span className="text-xs font-semibold uppercase tracking-[0.15em] text-zinc-400">{children}</span>
+        <span className="text-xs font-semibold uppercase tracking-[0.15em] text-zinc-500">{children}</span>
         <div className="flex-1 h-px bg-zinc-200" />
     </div>
 );
@@ -38,14 +38,14 @@ export function ResumePage({ data }: ResumePageProps) {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ duration: 0.4 }}
-                    className="sticky top-0 z-40 w-full px-6 py-4 bg-[#f5f3ef]/80 backdrop-blur-md border-b border-zinc-200/60"
+                    className="sticky top-0 z-40 w-full px-6 py-4 bg-[#f5f3ef]/80 border-b border-zinc-200/60"
                 >
                     <div className="max-w-3xl mx-auto flex items-center justify-between">
                         <Link
                             href="/"
-                            className="inline-flex items-center gap-1.5 text-sm font-medium text-zinc-600 hover:text-zinc-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded-md"
+                            className="inline-flex items-center gap-1.5 text-sm font-medium text-zinc-600 hover:text-zinc-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 rounded-md"
                         >
-                            <ArrowLeft className="w-3.5 h-3.5" />
+                            <ArrowLeft strokeWidth={1.5} className="w-4 h-4" />
                             Back
                         </Link>
                         <a
@@ -54,9 +54,9 @@ export function ResumePage({ data }: ResumePageProps) {
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={() => trackEvent("download_resume", { source: "resume_top_nav" })}
-                            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-900 text-white text-xs font-semibold hover:bg-zinc-700 transition-colors shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+                            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-900 text-white text-xs font-semibold hover:bg-zinc-700 transition-colors shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900"
                         >
-                            <Download className="w-3.5 h-3.5" />
+                            <Download strokeWidth={1.5} className="w-4 h-4" />
                             Download PDF
                         </a>
                     </div>
@@ -70,7 +70,7 @@ export function ResumePage({ data }: ResumePageProps) {
                         <div className="px-10 pt-12 pb-10 border-b border-zinc-100">
                             <motion.p
                                 {...fadeUpProps(0)}
-                                className="text-xs font-semibold uppercase tracking-[0.15em] text-blue-700 mb-3"
+                                className="text-xs font-semibold uppercase tracking-[0.15em] text-zinc-600 mb-3"
                             >
                                 {data.title}
                             </motion.p>
@@ -95,9 +95,9 @@ export function ResumePage({ data }: ResumePageProps) {
                                 <a
                                     href={`mailto:${data.contact.email}`}
                                     onClick={() => trackEvent("click_email", { source: "resume_hero" })}
-                                    className="inline-flex items-center gap-1.5 text-sm text-zinc-500 hover:text-blue-600 transition-colors"
+                                    className="inline-flex items-center gap-1.5 text-sm text-zinc-500 hover:text-zinc-600 transition-colors"
                                 >
-                                    <Mail className="w-3.5 h-3.5 shrink-0" />
+                                    <Mail strokeWidth={1.5} className="w-4 h-4 shrink-0" />
                                     {data.contact.email}
                                 </a>
                                 <a
@@ -105,9 +105,9 @@ export function ResumePage({ data }: ResumePageProps) {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     onClick={() => trackEvent("click_social", { platform: "website", source: "resume_hero" })}
-                                    className="inline-flex items-center gap-1.5 text-sm text-zinc-500 hover:text-blue-600 transition-colors"
+                                    className="inline-flex items-center gap-1.5 text-sm text-zinc-500 hover:text-zinc-600 transition-colors"
                                 >
-                                    <Globe className="w-3.5 h-3.5 shrink-0" />
+                                    <Globe strokeWidth={1.5} className="w-4 h-4 shrink-0" />
                                     {data.contact.website}
                                 </a>
                                 <a
@@ -115,13 +115,13 @@ export function ResumePage({ data }: ResumePageProps) {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     onClick={() => trackEvent("click_social", { platform: "linkedin", source: "resume_hero" })}
-                                    className="inline-flex items-center gap-1.5 text-sm text-zinc-500 hover:text-blue-600 transition-colors"
+                                    className="inline-flex items-center gap-1.5 text-sm text-zinc-500 hover:text-zinc-600 transition-colors"
                                 >
-                                    <Linkedin className="w-3.5 h-3.5 shrink-0" />
+                                    <Linkedin strokeWidth={1.5} className="w-4 h-4 shrink-0" />
                                     {data.contact.linkedin}
                                 </a>
-                                <span className="inline-flex items-center gap-1.5 text-sm text-zinc-400">
-                                    <MapPin className="w-3.5 h-3.5 shrink-0" />
+                                <span className="inline-flex items-center gap-1.5 text-sm text-zinc-500">
+                                    <MapPin strokeWidth={1.5} className="w-4 h-4 shrink-0" />
                                     {data.contact.location}
                                 </span>
                             </motion.div>
@@ -185,7 +185,7 @@ export function ResumePage({ data }: ResumePageProps) {
                                                 href={`https://${data.featuredProject.url}`}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="shrink-0 text-xs font-medium text-blue-600 hover:text-blue-800 transition-colors flex items-center gap-1"
+                                                className="shrink-0 text-xs font-medium text-accent hover:text-accent-strong transition-colors flex items-center gap-1"
                                             >
                                                 View case study →
                                             </a>
@@ -220,7 +220,7 @@ export function ResumePage({ data }: ResumePageProps) {
                                             <h3 className="text-base font-semibold text-zinc-900 tracking-tight">{edu.institution}</h3>
                                             <p className="text-sm text-zinc-500">{edu.degree} · {edu.field}</p>
                                         </div>
-                                        <span className="shrink-0 text-xs font-medium text-zinc-400 bg-zinc-100 px-2.5 py-1 rounded-full h-fit mt-0.5">
+                                        <span className="shrink-0 text-xs font-medium text-zinc-500 bg-zinc-100 px-2.5 py-1 rounded-full h-fit mt-0.5">
                                             {edu.period}
                                         </span>
                                     </motion.div>
@@ -244,9 +244,9 @@ export function ResumePage({ data }: ResumePageProps) {
                                                 className="inline-flex flex-col px-4 py-2.5 rounded-xl border border-zinc-200 bg-white text-sm"
                                             >
                                                 <span className="font-medium text-zinc-900">{cert.name}</span>
-                                                <span className="text-xs text-zinc-400 mt-0.5">{cert.issuer}</span>
+                                                <span className="text-xs text-zinc-500 mt-0.5">{cert.issuer}</span>
                                                 {'issued' in cert && cert.issued && (
-                                                    <span className="text-xs text-zinc-400 mt-0.5">
+                                                    <span className="text-xs text-zinc-500 mt-0.5">
                                                         {cert.issued}{('expires' in cert && cert.expires) ? ` · Exp ${cert.expires}` : ""}
                                                     </span>
                                                 )}
@@ -265,7 +265,7 @@ export function ResumePage({ data }: ResumePageProps) {
                                 <a 
                                     href={`mailto:${data.contact.email}`} 
                                     onClick={() => trackEvent("click_email", { source: "resume_bottom" })}
-                                    className="text-zinc-900 font-medium hover:text-blue-600 transition-colors underline underline-offset-2"
+                                    className="text-zinc-900 font-medium hover:text-zinc-600 transition-colors underline underline-offset-2"
                                 >
                                     Let&apos;s connect →
                                 </a>
@@ -276,9 +276,9 @@ export function ResumePage({ data }: ResumePageProps) {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 onClick={() => trackEvent("download_resume", { source: "resume_bottom" })}
-                                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-900 text-white text-sm font-semibold hover:bg-zinc-700 transition-colors shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+                                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-900 text-white text-sm font-semibold hover:bg-zinc-700 transition-colors shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900"
                             >
-                                <Download className="w-3.5 h-3.5" />
+                                <Download strokeWidth={1.5} className="w-4 h-4" />
                                 Download PDF Resume
                             </a>
                         </div>

@@ -6,7 +6,7 @@ import { Layers, Puzzle, Map } from "lucide-react";
 
 export function ProblemStatement() {
     return (
-        <section className="py-24 px-6 bg-[#0e0e0e] relative">
+        <section className="py-24 md:py-32 px-6 bg-[#0e0e0e] relative">
             <div className="container mx-auto max-w-5xl">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -18,7 +18,7 @@ export function ProblemStatement() {
                         01 — Problem
                     </p>
                     <h2
-                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-8 uppercase"
+                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-6 uppercase"
                         style={{ fontFamily: "var(--font-epilogue, var(--font-inter))" }}
                     >
                         The $1.3T problem<br />hiding in onboarding.
@@ -45,7 +45,7 @@ export function ProblemStatement() {
                     transition={{ delay: 0.08 }}
                     className="mb-10 p-6 rounded-2xl bg-[#131313] border border-white/[0.06]"
                 >
-                    <p className="text-[10px] font-bold text-white/30 uppercase tracking-widest mb-2">The business frame</p>
+                    <p className="text-[10px] font-bold text-white/60 uppercase tracking-widest mb-2">The business frame</p>
                     <p className="text-base text-[#adaaaa] leading-relaxed">
                         A new enterprise hire reaching full productivity in week 3 instead of month 4 represents <strong className="text-white">30+ recoverable working days</strong> per person. At a 500-person annual intake, that compounds to a measurable revenue line — not a HR metric.
                     </p>

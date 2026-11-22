@@ -194,12 +194,11 @@ export default function RootLayout({
         className={`${inter.variable} ${geist.variable} ${jetbrainsMono.variable} ${epilogue.variable} antialiased bg-zinc-50 text-zinc-600`}
         suppressHydrationWarning
       >
-        <div className="pointer-events-none fixed inset-0 bg-grain opacity-[0.05] z-50 mix-blend-overlay" aria-hidden="true" />
         <SmoothScroll>
           {/* Skip to main content — WCAG 2.4.1 Bypass Blocks */}
           <a
             href="#main-content"
-            className="absolute left-4 top-4 z-[9999] -translate-y-20 rounded-lg bg-blue-600 px-4 py-2 text-sm font-bold text-white focus:translate-y-0 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2 transition-transform"
+            className="absolute left-4 top-4 z-[9999] -translate-y-20 rounded-lg bg-zinc-900 px-4 py-2 text-sm font-bold text-white focus:translate-y-0 focus:outline-none focus:ring-2 focus:ring-zinc-300 focus:ring-offset-2 transition-transform"
           >
             Skip to main content
           </a>

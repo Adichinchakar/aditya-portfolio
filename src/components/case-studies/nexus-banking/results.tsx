@@ -5,14 +5,14 @@ import { AnimatedNumber } from "@/components/ui/animated-number";
 
 export function Results() {
     return (
-        <section className="py-24 bg-white relative">
+        <section className="py-24 md:py-32 bg-white relative">
             <div className="container mx-auto px-6 max-w-4xl">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.6 }}
-                    className="bg-blue-600 rounded-3xl p-8 md:p-12 text-white shadow-2xl shadow-blue-500/20"
+                    className="bg-blue-600 rounded-3xl p-8 md:p-8 text-white shadow-2xl shadow-blue-500/20"
                 >
                     <div className="flex flex-col md:flex-row gap-12 items-center">
                         <div className="md:w-1/2">

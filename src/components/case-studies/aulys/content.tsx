@@ -15,7 +15,7 @@ import { WcagBadge } from "@/components/case-studies/aulys/wcag-badge";
 
 export default function AulysPage() {
     return (
-        <div className="min-h-screen bg-zinc-50 text-zinc-800 selection:bg-blue-500/30">
+        <div className="min-h-screen bg-zinc-50 text-zinc-800 selection:bg-zinc-900/30">
             {/* Hero */}
             <Hero />
 
@@ -31,7 +31,7 @@ export default function AulysPage() {
                 role="Product Designer · Founder · Solo Builder"
                 timeline="Oct 2024 – Present"
                 readTime="12 min read"
-                accentClass="text-blue-700"
+                accentClass="text-zinc-600"
                 spotlight="rgba(59, 130, 246, 0.10)"
             />
 
@@ -40,7 +40,7 @@ export default function AulysPage() {
 
             {/* Hook Model */}
             <HookModel
-                accentColor="text-blue-400"
+                accentColor="text-zinc-500"
                 external="96.3% of the web fails accessibility. A client's shipped design just failed an audit — post-launch."
                 internal="Designer anxiety: 'I'm about to ship something broken and I won't know until it's live and on someone's screen.'"
                 action="One-click scan inside Figma — during the design phase, before handoff ever happens."

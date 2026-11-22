@@ -4,7 +4,7 @@ import { ArrowRight, Layers, ShieldCheck, Fingerprint } from "lucide-react";
 
 export function IntentArchitecture() {
     return (
-        <section className="py-24 bg-white">
+        <section className="py-24 md:py-32 bg-white">
             <div className="container mx-auto px-6 max-w-5xl">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}

@@ -6,43 +6,73 @@
   --font-mono: var(--font-jetbrains-mono);
   --font-epilogue: var(--font-epilogue);
 
-  /* Premium Light Mode Palette */
-  --color-background: #fafafa;
-  --color-foreground: #18181b;
-  /* Zinc-900 — deep ink text */
+  /* Proof sheet: warm paper/ink ramp. Each step keeps the lightness of the
+     stock zinc step it replaces, so existing contrast pairs do not regress.
+     slate and gray map to the same ramp. Stock values return inside .product. */
+  --color-zinc-50: oklch(97.6% 0.006 75);
+  --color-zinc-100: oklch(95.8% 0.007 75);
+  --color-zinc-200: oklch(91.5% 0.009 75);
+  --color-zinc-300: oklch(86.6% 0.011 75);
+  --color-zinc-400: oklch(70.5% 0.014 75);
+  --color-zinc-500: oklch(51.5% 0.016 75);
+  --color-zinc-600: oklch(42% 0.016 75);
+  --color-zinc-700: oklch(36.5% 0.014 75);
+  --color-zinc-800: oklch(27.4% 0.01 75);
+  --color-zinc-900: oklch(21% 0.008 75);
+  --color-zinc-950: oklch(14.1% 0.006 75);
+  --color-slate-50: oklch(97.6% 0.006 75);
+  --color-slate-100: oklch(95.8% 0.007 75);
+  --color-slate-200: oklch(91.5% 0.009 75);
+  --color-slate-300: oklch(86.6% 0.011 75);
+  --color-slate-400: oklch(70.5% 0.014 75);
+  --color-slate-500: oklch(51.5% 0.016 75);
+  --color-slate-600: oklch(42% 0.016 75);
+  --color-slate-700: oklch(36.5% 0.014 75);
+  --color-slate-800: oklch(27.4% 0.01 75);
+  --color-slate-900: oklch(21% 0.008 75);
+  --color-slate-950: oklch(14.1% 0.006 75);
+  --color-gray-50: oklch(97.6% 0.006 75);
+  --color-gray-100: oklch(95.8% 0.007 75);
+  --color-gray-200: oklch(91.5% 0.009 75);
+  --color-gray-300: oklch(86.6% 0.011 75);
+  --color-gray-400: oklch(70.5% 0.014 75);
+  --color-gray-500: oklch(51.5% 0.016 75);
+  --color-gray-600: oklch(42% 0.016 75);
+  --color-gray-700: oklch(36.5% 0.014 75);
+  --color-gray-800: oklch(27.4% 0.01 75);
+  --color-gray-900: oklch(21% 0.008 75);
+  --color-gray-950: oklch(14.1% 0.006 75);
 
-  --color-heading: #09090b;
-  /* Zinc-950 — richest possible black */
+  --color-background: #f9f7f3; /* zinc-50, paper */
+  --color-foreground: #1a1814; /* zinc-900, ink */
+  --color-heading: #1a1814;
 
-  --color-card: rgba(255, 255, 255, 0.7);
-  --color-card-foreground: #18181b;
+  --color-card: #ffffff;
+  --color-card-foreground: #1a1814;
 
   --color-popover: #ffffff;
-  --color-popover-foreground: #18181b;
+  --color-popover-foreground: #1a1814;
 
-  --color-primary: #18181b;
-  --color-primary-foreground: #fafafa;
+  --color-primary: #1a1814;
+  --color-primary-foreground: #f9f7f3;
 
-  --color-secondary: #f4f4f5;
-  /* Zinc-100 */
-  --color-secondary-foreground: #18181b;
+  --color-secondary: #f4f0ec;
+  --color-secondary-foreground: #1a1814;
 
-  --color-muted: #f4f4f5;
-  /* Zinc-100 */
-  --color-muted-foreground: #71717a;
-  /* Zinc-500 */
+  --color-muted: #f4f0ec;
+  --color-muted-foreground: #6d665e; /* 5.26:1 on paper */
 
-  --color-accent: #3b82f6;
-  /* Blue-500 */
+  /* Proof red — the one accent. 6.10:1 on paper, 6.54:1 on white. */
+  --color-accent: #b3261e;
+  --color-accent-strong: #8f1e18;
   --color-accent-foreground: #ffffff;
 
   --color-destructive: #ef4444;
   --color-destructive-foreground: #fafafa;
 
-  --color-border: #e4e4e7;
-  /* Zinc-200 */
-  --color-input: #e4e4e7;
-  --color-ring: #3b82f6;
+  --color-border: #e6e2dc;
+  --color-input: #e6e2dc;
+  --color-ring: #b3261e;
 
   --radius-lg: 0.75rem;
   --radius-md: 0.5rem;
@@ -75,8 +105,60 @@
 }
 
 :root {
-  --background: #fafafa;
-  --foreground: #18181b;
+  --background: #f9f7f3;
+  --foreground: #1a1814;
+}
+
+/* Inverse surfaces: on ink backgrounds the muted text steps lift so they keep
+   at least 4.5:1 (400 -> 78%, 500 -> 74%, 600 -> 70% lightness; >= 4.99:1 on
+   zinc-800/900 and the near-black code panels). Light surfaces nested inside
+   reset to the ramp. Mocks keep their own values (.product). */
+:where(.bg-zinc-800, .bg-zinc-900, .bg-zinc-950, .bg-black, [class*="bg-[#0"], [class*="bg-[#1"]):not(.product, .product *) {
+  --color-zinc-400: oklch(78% 0.014 75);
+  --color-zinc-500: oklch(74% 0.014 75);
+  --color-zinc-600: oklch(70% 0.014 75);
+}
+:where(.bg-white, .bg-zinc-50, .bg-zinc-100, .bg-zinc-200):not(.product, .product *) {
+  --color-zinc-400: oklch(70.5% 0.014 75);
+  --color-zinc-500: oklch(51.5% 0.016 75);
+  --color-zinc-600: oklch(42% 0.016 75);
+}
+
+/* Product mocks keep the product's own colours: restore stock neutrals. */
+.product {
+  --color-slate-50: oklch(98.4% 0.003 247.858);
+  --color-slate-100: oklch(96.8% 0.007 247.896);
+  --color-slate-200: oklch(92.9% 0.013 255.508);
+  --color-slate-300: oklch(86.9% 0.022 252.894);
+  --color-slate-400: oklch(70.4% 0.04 256.788);
+  --color-slate-500: oklch(55.4% 0.046 257.417);
+  --color-slate-600: oklch(44.6% 0.043 257.281);
+  --color-slate-700: oklch(37.2% 0.044 257.287);
+  --color-slate-800: oklch(27.9% 0.041 260.031);
+  --color-slate-900: oklch(20.8% 0.042 265.755);
+  --color-slate-950: oklch(12.9% 0.042 264.695);
+  --color-gray-50: oklch(98.5% 0.002 247.839);
+  --color-gray-100: oklch(96.7% 0.003 264.542);
+  --color-gray-200: oklch(92.8% 0.006 264.531);
+  --color-gray-300: oklch(87.2% 0.01 258.338);
+  --color-gray-400: oklch(70.7% 0.022 261.325);
+  --color-gray-500: oklch(55.1% 0.027 264.364);
+  --color-gray-600: oklch(44.6% 0.03 256.802);
+  --color-gray-700: oklch(37.3% 0.034 259.733);
+  --color-gray-800: oklch(27.8% 0.033 256.848);
+  --color-gray-900: oklch(21% 0.034 264.665);
+  --color-gray-950: oklch(13% 0.028 261.692);
+  --color-zinc-50: oklch(98.5% 0 0);
+  --color-zinc-100: oklch(96.7% 0.001 286.375);
+  --color-zinc-200: oklch(92% 0.004 286.32);
+  --color-zinc-300: oklch(87.1% 0.006 286.286);
+  --color-zinc-400: oklch(70.5% 0.015 286.067);
+  --color-zinc-500: oklch(55.2% 0.016 285.938);
+  --color-zinc-600: oklch(44.2% 0.017 285.786);
+  --color-zinc-700: oklch(37% 0.013 285.805);
+  --color-zinc-800: oklch(27.4% 0.006 286.033);
+  --color-zinc-900: oklch(21% 0.006 285.885);
+  --color-zinc-950: oklch(14.1% 0.005 285.823);
 }
 
 body {
@@ -102,16 +184,16 @@ h6 {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f4f4f5;
+  background: var(--color-zinc-100);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #d4d4d8;
+  background: var(--color-zinc-300);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #a1a1aa;
+  background: var(--color-zinc-400);
 }
 
 /* Dark scrollbar for AgentConsole terminal */
@@ -155,10 +237,6 @@ html.lenis body {
 
 .lenis.lenis-scrolling iframe {
   pointer-events: none;
-}
-
-.bg-grain {
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
 }
 
 @keyframes marquee {

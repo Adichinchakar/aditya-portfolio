@@ -19,7 +19,6 @@ const WCAG_CRITERIA = [
 export function WcagBadge() {
     return (
         <section className="py-16 px-6 bg-zinc-900 relative overflow-hidden">
-            <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-emerald-500/8 rounded-full blur-[100px] pointer-events-none" aria-hidden="true" />
 
             <div className="container mx-auto max-w-5xl relative z-10">
                 <div className="grid md:grid-cols-2 gap-10 items-center">
@@ -39,7 +38,7 @@ export function WcagBadge() {
                             </div>
                         </div>
 
-                        <h2 className="text-2xl md:text-3xl font-bold text-white mb-4 tracking-tight">
+                        <h2 className="text-2xl md:text-3xl font-bold text-white mb-6 tracking-tight">
                             We build accessible tools.{" "}
                             <span className="text-emerald-400">This portfolio proves it.</span>
                         </h2>
@@ -70,7 +69,7 @@ export function WcagBadge() {
                         role="list"
                         aria-label="WCAG 2.1 AA criteria verified on this page"
                     >
-                        <p className="text-xs font-mono text-zinc-400 uppercase tracking-[0.15em] mb-4">Verified Criteria</p>
+                        <p className="text-xs font-mono text-zinc-500 uppercase tracking-[0.15em] mb-4">Verified Criteria</p>
                         <div className="space-y-2">
                             {WCAG_CRITERIA.map((criterion, i) => (
                                 <motion.div
@@ -86,7 +85,7 @@ export function WcagBadge() {
                                         <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0" aria-hidden="true" />
                                         <div>
                                             <span className="text-sm text-white font-medium">{criterion.label}</span>
-                                            <span className="text-zinc-400 text-xs ml-1.5">{criterion.id}</span>
+                                            <span className="text-zinc-500 text-xs ml-1.5">{criterion.id}</span>
                                         </div>
                                     </div>
                                     <span className={`text-xs font-bold px-2 py-0.5 rounded-md ${criterion.level === "AA"
@@ -100,7 +99,7 @@ export function WcagBadge() {
                         </div>
 
                         <div className="mt-4 pt-4 border-t border-zinc-700 flex items-center justify-between">
-                            <span className="text-xs text-zinc-400 font-medium">
+                            <span className="text-xs text-zinc-500 font-medium">
                                 Tested with axe-core + Playwright
                             </span>
                             <span className="text-xs font-bold text-emerald-300 bg-emerald-400/10 border border-emerald-400/20 px-2 py-1 rounded-full">

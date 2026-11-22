@@ -6,7 +6,7 @@ import { UserX, Scale, Server } from "lucide-react";
 
 export function TheInsight() {
     return (
-        <section className="py-24 px-6 bg-[#0e0e0e] relative">
+        <section className="py-24 md:py-32 px-6 bg-[#0e0e0e] relative">
             {/* Subtle section separator */}
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-16 bg-gradient-to-b from-transparent to-[#d0bcff]/20" aria-hidden="true" />
 
@@ -21,7 +21,7 @@ export function TheInsight() {
                         02 — Research & Insight
                     </p>
                     <h2
-                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-4 uppercase"
+                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-6 uppercase"
                         style={{ fontFamily: "var(--font-epilogue, var(--font-inter))" }}
                     >
                         Three perspectives.<br />One broken system.
@@ -80,13 +80,13 @@ export function TheInsight() {
                                 <div>
                                     <p className="text-[10px] font-bold uppercase tracking-widest mb-0.5" style={{ color: persona.accent }}>{persona.role}</p>
                                     <p className="text-sm font-bold text-white">{persona.name}</p>
-                                    <p className="text-[11px] text-white/30 font-medium">Core pain: {persona.pain}</p>
+                                    <p className="text-[11px] text-white/60 font-medium">Core pain: {persona.pain}</p>
                                 </div>
                             </div>
                             <blockquote className="text-sm text-[#adaaaa] italic leading-relaxed border-l border-[#d0bcff]/20 pl-4">
                                 &ldquo;{persona.quote}&rdquo;
                             </blockquote>
-                            <p className="text-xs text-white/40 leading-relaxed">
+                            <p className="text-xs text-white/65 leading-relaxed">
                                 <span className="font-bold text-white/60">Insight: </span>{persona.insight}
                             </p>
                         </motion.div>
@@ -98,7 +98,7 @@ export function TheInsight() {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="mb-10 p-10 rounded-2xl relative overflow-hidden"
+                    className="mb-10 p-8 rounded-2xl relative overflow-hidden"
                     style={{ background: "linear-gradient(135deg, #1a1919 0%, #131313 100%)", border: "1px solid rgba(208,188,255,0.12)" }}
                 >
                     <div

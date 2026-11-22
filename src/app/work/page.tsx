@@ -12,9 +12,6 @@ export default function WorkIndex() {
     return (
         <div className="min-h-screen bg-zinc-50 pt-32 pb-24 relative overflow-hidden">
             {/* Ambient glow orbs */}
-            <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-indigo-500/5 rounded-full blur-[120px] pointer-events-none" />
-            <div className="absolute bottom-1/3 right-1/4 w-[500px] h-[500px] bg-emerald-500/5 rounded-full blur-[100px] pointer-events-none" />
-            <div className="absolute top-1/2 left-0 w-[400px] h-[400px] bg-blue-500/4 rounded-full blur-[100px] pointer-events-none" />
 
             <div className="container mx-auto px-6 max-w-6xl relative z-10">
                 {/* Header */}

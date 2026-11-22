@@ -4,8 +4,7 @@ import { MedSecureUI } from "./medsecure-ui";
 
 export function DesignArtifacts() {
     return (
-        <section className="py-24 px-6 bg-white relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-[#005EB8]/5 rounded-full blur-[100px] pointer-events-none" aria-hidden="true" />
+        <section className="py-24 md:py-32 px-6 bg-white relative overflow-hidden">
 
             <div className="container mx-auto max-w-5xl relative z-10">
                 <motion.div

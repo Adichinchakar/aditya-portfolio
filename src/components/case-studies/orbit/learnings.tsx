@@ -6,7 +6,7 @@ import { FlaskConical, Scissors, Compass } from "lucide-react";
 
 export function Learnings() {
     return (
-        <section className="py-24 px-6 bg-[#0e0e0e] relative">
+        <section className="py-24 md:py-32 px-6 bg-[#0e0e0e] relative">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-16 bg-gradient-to-b from-transparent to-[#d0bcff]/15" aria-hidden="true" />
 
             <div className="container mx-auto max-w-5xl">
@@ -20,7 +20,7 @@ export function Learnings() {
                         06 — Reflection
                     </p>
                     <h2
-                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-4 uppercase"
+                        className="text-4xl md:text-6xl font-black tracking-[-0.04em] leading-[0.95] text-white mb-6 uppercase"
                         style={{ fontFamily: "var(--font-epilogue, var(--font-inter))" }}
                     >
                         What I&apos;d do differently.
@@ -82,7 +82,7 @@ export function Learnings() {
                     initial={{ opacity: 0, y: 16 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="p-10 rounded-2xl text-center relative overflow-hidden"
+                    className="p-8 rounded-2xl text-center relative overflow-hidden"
                     style={{
                         background: "linear-gradient(135deg, #1a1919 0%, #131313 100%)",
                         border: "1px solid rgba(208,188,255,0.12)"

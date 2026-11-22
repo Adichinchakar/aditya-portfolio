@@ -236,7 +236,7 @@ export function NexusUI() {
     const [view, setView] = useState<"before" | "after">("after");
 
     return (
-        <section className="py-24 px-6 bg-[#000000] relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-[#000000] relative overflow-hidden">
             {/* Background pattern */}
             <div className="absolute inset-0 z-0 opacity-20 pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]" />
 
@@ -251,7 +251,7 @@ export function NexusUI() {
                         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[11px] font-black uppercase tracking-[0.2em] mb-6">
                             04c — Consumer FinTech
                         </div>
-                        <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white mb-4">
+                        <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white mb-6">
                             Production-Grade Reality
                         </h2>
                         <p className="text-lg text-white/50 font-medium leading-relaxed">

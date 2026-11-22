@@ -15,15 +15,15 @@ export function DecisionCallout({ chose, rejected, why }: DecisionCalloutProps) 
             <div className="grid sm:grid-cols-2 divide-y sm:divide-y-0 sm:divide-x divide-zinc-200">
                 <div className="p-5">
                     <div className="flex items-center gap-2 mb-2">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0" aria-hidden="true" />
-                        <span className="text-xs font-bold uppercase tracking-wider text-emerald-700">Chose</span>
+                        <CheckCircle2 strokeWidth={1.5} className="w-4 h-4 text-zinc-600 shrink-0" aria-hidden="true" />
+                        <span className="text-xs font-bold uppercase tracking-wider text-zinc-600">Chose</span>
                     </div>
                     <p className="text-sm font-semibold text-zinc-900 leading-snug">{chose}</p>
                 </div>
                 <div className="p-5">
                     <div className="flex items-center gap-2 mb-2">
-                        <XCircle className="w-4 h-4 text-red-400 shrink-0" aria-hidden="true" />
-                        <span className="text-xs font-bold uppercase tracking-wider text-red-600">Rejected</span>
+                        <XCircle strokeWidth={1.5} className="w-4 h-4 text-zinc-500 shrink-0" aria-hidden="true" />
+                        <span className="text-xs font-bold uppercase tracking-wider text-zinc-600">Rejected</span>
                     </div>
                     <p className="text-sm font-semibold text-zinc-900 leading-snug">{rejected}</p>
                 </div>

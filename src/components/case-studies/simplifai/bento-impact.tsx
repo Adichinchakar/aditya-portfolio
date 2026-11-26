@@ -9,7 +9,7 @@ const cards = [
     {
         id: 1,
         icon: Zap,
-        label: "Time-to-Market",
+        label: "Time to market",
         iconBg: "bg-zinc-900/10",
         iconColor: "text-zinc-600",
         spotlight: "rgba(59, 130, 246, 0.1)",
@@ -35,7 +35,7 @@ const cards = [
     {
         id: 3,
         icon: TrendingUp,
-        label: "Commercial Impact",
+        label: "Commercial impact",
         iconBg: "bg-zinc-900/10",
         iconColor: "text-zinc-600",
         spotlight: "rgba(245, 158, 11, 0.1)",
@@ -48,7 +48,7 @@ const cards = [
     {
         id: 4,
         icon: Trophy,
-        label: "UX Architecture",
+        label: "UX architecture",
         iconBg: "bg-zinc-900/10",
         iconColor: "text-zinc-600",
         spotlight: "rgba(16, 185, 129, 0.1)",
@@ -78,12 +78,12 @@ function BentoCard({ card, delay }: { card: typeof cards[0]; delay: number }) {
             viewport={{ once: true }}
             onMouseMove={handleMouseMove}
             className={cn(
-                "group relative overflow-hidden rounded-[2rem] bg-white border border-zinc-200 p-8 flex flex-col justify-between shadow-[0_4px_20px_rgb(0,0,0,0.04)] transition-all duration-500",
+                "group relative overflow-hidden rounded-3xl bg-white border border-zinc-200 p-8 flex flex-col justify-between shadow-[0_4px_20px_rgb(0,0,0,0.04)] transition-all duration-500",
                 card.hoverBorder
             )}
         >
             <motion.div
-                className="pointer-events-none absolute -inset-px rounded-[2rem] opacity-0 transition duration-500 group-hover:opacity-100"
+                className="pointer-events-none absolute -inset-px rounded-3xl opacity-0 transition duration-500 group-hover:opacity-100"
                 style={{
                     background: useMotionTemplate`radial-gradient(500px circle at ${mouseX}px ${mouseY}px, ${card.spotlight}, transparent 80%)`,
                 }}
@@ -94,10 +94,10 @@ function BentoCard({ card, delay }: { card: typeof cards[0]; delay: number }) {
                     <div className={cn("p-3 rounded-2xl ring-1 ring-white/50", card.iconBg)}>
                         <card.icon className={cn("w-5 h-5", card.iconColor)} />
                     </div>
-                    <span className="text-zinc-600 font-bold tracking-widest uppercase text-xs">{card.label}</span>
+                    <span className="text-zinc-600 font-semibold text-xs">{card.label}</span>
                 </div>
 
-                <h3 className="text-6xl md:text-7xl font-black text-zinc-900 mb-2 tracking-tighter">
+                <h3 className="text-6xl md:text-7xl font-medium text-zinc-900 mb-2 tracking-tighter">
                     {card.metric}
                 </h3>
                 <p className="text-xl text-zinc-700 font-semibold mb-8">
@@ -107,7 +107,7 @@ function BentoCard({ card, delay }: { card: typeof cards[0]; delay: number }) {
                 <div className="p-4 bg-white rounded-2xl border border-white/80 inline-flex items-start gap-2 max-w-md">
                     <span className="w-1.5 h-1.5 rounded-full bg-zinc-400 mt-1.5 shrink-0" />
                     <p className="text-zinc-600 text-sm font-medium">
-                        <span className="text-zinc-900 font-bold">So What?</span>{" "}
+                        <span className="text-zinc-900 font-semibold">So What?</span>{" "}
                         {card.note}
                     </p>
                 </div>
@@ -133,7 +133,7 @@ export function BentoImpact() {
                         whileInView={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.5 }}
                         viewport={{ once: true }}
-                        className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-white/80 text-sm font-semibold text-zinc-600 mb-8 shadow-sm"
+                        className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-lg bg-white border border-white/80 text-sm font-semibold text-zinc-600 mb-8 shadow-sm"
                     >
                         <Trophy strokeWidth={1.5} className="w-4 h-4 text-zinc-600" />
                         Measurable Impact
@@ -143,7 +143,7 @@ export function BentoImpact() {
                         whileInView={{ opacity: 1, y: 0 }}
                         transition={{ type: "spring" as const, stiffness: 260, damping: 20, delay: 0.05 }}
                         viewport={{ once: true }}
-                        className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4"
+                        className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-4"
                     >
                         Results That Speak
                     </motion.h2>
@@ -176,7 +176,7 @@ export function BentoImpact() {
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.3 }}
                     viewport={{ once: true }}
-                    className="rounded-[2rem] bg-white border border-zinc-200 p-8 relative overflow-hidden group hover:border-zinc-300/60 transition-all duration-500 shadow-[0_4px_20px_rgb(0,0,0,0.04)]"
+                    className="rounded-3xl bg-white border border-zinc-200 p-8 relative overflow-hidden group hover:border-zinc-300/60 transition-all duration-500 shadow-[0_4px_20px_rgb(0,0,0,0.04)]"
                 >
                     <div className="grid md:grid-cols-2 gap-8 items-center relative z-10">
                         <div>
@@ -184,15 +184,15 @@ export function BentoImpact() {
                                 <div className="p-3 rounded-2xl bg-zinc-900/10 ring-1 ring-white/50">
                                     <Code strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                                 </div>
-                                <span className="text-zinc-600 font-bold tracking-widest uppercase text-xs">Scalability</span>
+                                <span className="text-zinc-600 font-semibold text-xs">Scalability</span>
                             </div>
-                            <h3 className="text-3xl font-black tracking-tighter text-zinc-900 mb-4">
-                                Custom Design System
+                            <h3 className="text-3xl font-medium tracking-tighter text-zinc-900 mb-4">
+                                Custom design system
                             </h3>
                             <div className="p-4 bg-white rounded-2xl border border-white/80 inline-flex items-center gap-2">
                                 <ShieldCheck strokeWidth={1.5} className="w-4 h-4 text-zinc-600 shrink-0" />
                                 <p className="text-zinc-600 text-sm font-medium">
-                                    <span className="text-zinc-900 font-bold">So What?</span>{" "}
+                                    <span className="text-zinc-900 font-semibold">So What?</span>{" "}
                                     Unified UI reduces technical debt & bugs.
                                 </p>
                             </div>

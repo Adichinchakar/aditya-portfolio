@@ -11,11 +11,11 @@ export function TechnicalEvolution() {
 
                 {/* Header */}
                 <div className="max-w-3xl space-y-5">
-                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-600 text-xs font-bold uppercase tracking-widest">
+                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-zinc-100 border border-zinc-200 text-zinc-600 text-xs font-semibold">
                         <AlertTriangle strokeWidth={1.5} className="w-4 h-4" />
-                        The Challenge
+                        The challenge
                     </div>
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900">
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900">
                         The gap between<br />
                         <span className="">
                             spec and production.
@@ -27,19 +27,19 @@ export function TechnicalEvolution() {
                 </div>
 
                 {/* Split comparison */}
-                <div className="grid lg:grid-cols-2 gap-8 items-start">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
 
                     {/* Left: The Ideal */}
                     <div className="space-y-6">
                         <div className="space-y-3">
-                            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-100 text-zinc-600 text-xs font-bold border border-zinc-200 uppercase tracking-widest">
+                            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-zinc-100 text-zinc-600 text-xs font-semibold border border-zinc-200">
                                 <span className="relative flex h-2 w-2">
                                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-zinc-300 opacity-75" />
                                     <span className="relative inline-flex rounded-full h-2 w-2 bg-zinc-900" />
                                 </span>
                                 Design System Spec
                             </div>
-                            <h3 className="text-2xl font-black text-zinc-900">The &ldquo;Ideal&rdquo; State</h3>
+                            <h3 className="text-2xl font-medium text-zinc-900">The &ldquo;Ideal&rdquo; State</h3>
                             <p className="text-zinc-500 leading-relaxed">
                                 We built a robust system. Tokens were defined, guidelines were clear, and the Figma library was pristine.
                                 <br /><br />
@@ -49,7 +49,7 @@ export function TechnicalEvolution() {
 
                         <div className="p-8 bg-zinc-50 rounded-2xl border border-zinc-200 relative group">
                             <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
-                                <div className="flex gap-2 text-[10px] bg-white border border-zinc-200 shadow-sm rounded px-2 py-1 text-zinc-500 font-mono">
+                                <div className="flex gap-2 text-xs bg-white border border-zinc-200 shadow-sm rounded px-2 py-1 text-zinc-500 font-mono">
                                     <span>bg-zinc-900</span>
                                     <span>text-white</span>
                                     <span>h-11</span>
@@ -70,11 +70,11 @@ export function TechnicalEvolution() {
                     {/* Right: The Reality */}
                     <div className="space-y-6">
                         <div className="space-y-3">
-                            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-100 text-zinc-600 text-xs font-bold border border-zinc-200 uppercase tracking-widest">
+                            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-zinc-100 text-zinc-600 text-xs font-semibold border border-zinc-200">
                                 <AlertTriangle strokeWidth={1.5} className="w-4 h-4" />
-                                Production Reality
+                                Production reality
                             </div>
-                            <h3 className="text-2xl font-black text-zinc-900">The gap between design intent and product reality.</h3>
+                            <h3 className="text-2xl font-medium text-zinc-900">The gap between design intent and product reality.</h3>
                             <p className="text-zinc-500 leading-relaxed">
                                 Small deviations—a hex code here, a hardcoded margin there—were breaking accessibility silently.
                                 <br /><br />
@@ -100,7 +100,7 @@ export function TechnicalEvolution() {
                                         transition={{ delay: 1 }}
                                         className="absolute -top-3 -right-3 w-6 h-6 bg-zinc-900 rounded-full flex items-center justify-center text-white border-2 border-white z-10"
                                     >
-                                        <span className="text-xs font-bold">!</span>
+                                        <span className="text-xs font-semibold">!</span>
                                     </motion.div>
                                 </button>
 
@@ -111,7 +111,7 @@ export function TechnicalEvolution() {
                                     transition={{ delay: 1.2 }}
                                     className="bg-white border border-zinc-200 shadow-md text-zinc-600 text-xs p-3 rounded-xl max-w-[200px]"
                                 >
-                                    <div className="flex items-center gap-2 mb-1 font-bold text-zinc-600">
+                                    <div className="flex items-center gap-2 mb-1 font-semibold text-zinc-600">
                                         <ShieldCheck strokeWidth={1.5} className="w-4 h-4" />
                                         Contrast Violation
                                     </div>
@@ -125,7 +125,7 @@ export function TechnicalEvolution() {
 
                 {/* Closing statement bridging to Aulys */}
                 <div className="bg-zinc-900 rounded-3xl p-8 text-center space-y-8">
-                    <blockquote className="text-2xl md:text-4xl font-black leading-tight text-white">
+                    <blockquote className="text-2xl md:text-4xl font-semibold leading-tight text-white">
                         &ldquo;A design system is only as strong as its enforcement.{" "}
                         <span className="">
                             Aulys is the automated layer of that enforcement.
@@ -135,7 +135,7 @@ export function TechnicalEvolution() {
 
                     <Link
                         href="/work/aulys"
-                        className="inline-flex items-center gap-3 px-7 py-3.5 bg-white text-zinc-900 rounded-full font-bold text-sm hover:bg-zinc-100 transition-all hover:gap-4 group"
+                        className="inline-flex items-center gap-3 px-7 py-3.5 bg-white text-zinc-900 rounded-lg font-semibold text-sm hover:bg-zinc-100 transition-all hover:gap-4 group"
                     >
                         See How I Built Aulys
                         <ArrowRight strokeWidth={1.5} className="w-4 h-4 transition-transform group-hover:translate-x-1" />

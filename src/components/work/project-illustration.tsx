@@ -27,7 +27,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75" />
                                     <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-indigo-500" />
                                 </span>
-                                <span className="text-[9px] font-mono font-bold text-zinc-500 tracking-widest uppercase">Compatibility Engine</span>
+                                <span className="text-[11px] font-mono font-semibold text-zinc-500 tracking-widest uppercase">Compatibility Engine</span>
                             </div>
                         </div>
 
@@ -47,8 +47,8 @@ function ProjectIllustration({ slug }: { slug: string }) {
                                     />
                                 </svg>
                                 <div className="absolute inset-0 flex flex-col items-center justify-center">
-                                    <span className="text-xl font-black text-white leading-none opacity-0 group-hover:opacity-100 [transition:opacity_0.4s_ease-out_1.8s]">92</span>
-                                    <span className="text-[8px] font-bold text-zinc-500 tracking-wider opacity-0 group-hover:opacity-100 [transition:opacity_0.4s_ease-out_1.8s]">MATCH</span>
+                                    <span className="text-xl font-semibold text-white leading-none opacity-0 group-hover:opacity-100 [transition:opacity_0.4s_ease-out_1.8s]">92</span>
+                                    <span className="text-[11px] font-semibold text-zinc-500 tracking-wider opacity-0 group-hover:opacity-100 [transition:opacity_0.4s_ease-out_1.8s]">MATCH</span>
                                 </div>
                             </div>
 
@@ -58,7 +58,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                                 <div className="flex flex-col gap-1.5">
                                     <div className="flex items-center gap-1.5">
                                         <div className="w-1.5 h-1.5 rounded-full bg-indigo-500 group-hover:animate-ping" />
-                                        <span className="text-[8px] font-mono font-bold text-zinc-500 tracking-wider">AGENT A · ANALYZER</span>
+                                        <span className="text-[11px] font-mono font-semibold text-zinc-500 tracking-wider">AGENT A · ANALYZER</span>
                                     </div>
                                     <div className="h-[3px] bg-zinc-700 rounded-full overflow-hidden">
                                         <div className="h-full bg-gradient-to-r from-indigo-500 to-indigo-400 rounded-full w-0 group-hover:w-full transition-[width] duration-[1000ms] ease-out delay-500" />
@@ -68,7 +68,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                                 <div className="flex flex-col gap-1.5">
                                     <div className="flex items-center gap-1.5">
                                         <div className="w-1.5 h-1.5 rounded-full bg-violet-500 group-hover:animate-ping [animation-delay:500ms]" />
-                                        <span className="text-[8px] font-mono font-bold text-zinc-500 tracking-wider">AGENT B · CRITIC</span>
+                                        <span className="text-[11px] font-mono font-semibold text-zinc-500 tracking-wider">AGENT B · CRITIC</span>
                                     </div>
                                     <div className="h-[3px] bg-zinc-700 rounded-full overflow-hidden">
                                         <div className="h-full bg-gradient-to-r from-violet-500 to-violet-400 rounded-full w-0 group-hover:w-[88%] transition-[width] duration-[1000ms] ease-out delay-700" />
@@ -77,7 +77,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                                 {/* Result chip */}
                                 <div className="flex items-center gap-1.5 opacity-0 group-hover:opacity-100 [transition:opacity_0.4s_ease-out_2s]">
                                     <div className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                                    <span className="text-[8px] font-mono font-bold text-emerald-400 tracking-wide">STRONG MATCH · PROCEED</span>
+                                    <span className="text-[11px] font-mono font-semibold text-emerald-400 tracking-wide">STRONG MATCH · PROCEED</span>
                                 </div>
                             </div>
                         </div>
@@ -117,7 +117,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                                 <div className="w-2.5 h-2.5 rounded-full bg-yellow-400/60" />
                                 <div className="w-2.5 h-2.5 rounded-full bg-green-500/70" />
                             </div>
-                            <span className="ml-1 text-[10px] font-mono text-zinc-500">Dashboard.tsx</span>
+                            <span className="ml-1 text-[11px] font-mono text-zinc-500">Dashboard.tsx</span>
                         </div>
 
                         {/* Code body */}
@@ -145,10 +145,10 @@ function ProjectIllustration({ slug }: { slug: string }) {
 
                             {/* Diagnostic chip — slides in on hover */}
                             <div className="mt-4 rounded-lg border border-rose-500/30 bg-rose-500/10 p-2.5 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-700 delay-200">
-                                <div className="text-[9px] font-bold uppercase tracking-widest text-rose-300 mb-1.5">
+                                <div className="text-[11px] font-semibold uppercase tracking-widest text-rose-300 mb-1.5">
                                     WCAG 1.1.1 · Missing alt text
                                 </div>
-                                <span className="inline-flex items-center gap-1 rounded-md bg-blue-500/20 border border-blue-400/30 px-2 py-0.5 text-[9px] font-semibold text-blue-200">
+                                <span className="inline-flex items-center gap-1 rounded-md bg-blue-500/20 border border-blue-400/30 px-2 py-0.5 text-[11px] font-semibold text-blue-200">
                                     <Wand2 className="w-2.5 h-2.5" aria-hidden="true" /> Quick Fix
                                 </span>
                             </div>
@@ -172,10 +172,10 @@ function ProjectIllustration({ slug }: { slug: string }) {
                                     <path d="M61.6982 10.0812C75.1001 9.44539 75.2754 12.4175 80.8997 23.4662L118 95.5453C112.67 95.6015 106.321 96.0207 101.144 94.9411C97.7722 94.2378 95.4385 88.1796 93.9116 85.1711L87.9193 73.4022L65.0721 28.8272L64.146 27.1631C63.2026 29.2586 61.5496 32.2502 60.4668 34.364L53.124 48.7154L39.1459 75.928C36.683 80.72 32.8562 89.686 30.6221 94.2303C29.591 96.3277 10 95.9782 10 95.9782L47.9697 22.3418C51.9076 14.6116 52.2777 10.9168 61.6982 10.0812Z" fill="currentColor"/>
                                 </svg>
                             </div>
-                            <span className="text-[10px] font-bold text-zinc-700">Aulys Scanner</span>
+                            <span className="text-[11px] font-semibold text-zinc-700">Aulys Scanner</span>
                             <div className="ml-auto flex items-center gap-1.5">
                                 <div className="w-1.5 h-1.5 rounded-full bg-rose-400 group-hover:bg-emerald-400 transition-colors duration-500 delay-[1200ms]" />
-                                <span className="text-[8px] font-mono font-bold text-rose-500 group-hover:text-emerald-600 transition-colors duration-500 delay-[1200ms]">
+                                <span className="text-[11px] font-mono font-semibold text-rose-500 group-hover:text-emerald-600 transition-colors duration-500 delay-[1200ms]">
                                     3 issues
                                 </span>
                             </div>
@@ -190,7 +190,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                                     <div className="w-3 h-2 rounded-sm bg-zinc-300" />
                                 </div>
                                 <div className="flex-1">
-                                    <div className="text-[8px] font-mono text-zinc-400 mb-0.5">image</div>
+                                    <div className="text-[11px] font-mono text-zinc-400 mb-0.5">image</div>
                                     <div className="w-3/4 h-1 bg-zinc-100 rounded-full" />
                                 </div>
                                 {/* X → check icon */}
@@ -205,10 +205,10 @@ function ProjectIllustration({ slug }: { slug: string }) {
                             {/* Row 2 — text, low contrast */}
                             <div className="flex items-center gap-2.5 px-2.5 py-2 rounded-lg border bg-rose-50/60 border-rose-100/80 group-hover:bg-emerald-50/60 group-hover:border-emerald-100/80 transition-all duration-500 delay-500">
                                 <div className="w-5 h-5 rounded flex items-center justify-center flex-shrink-0 bg-zinc-50 border border-zinc-100">
-                                    <span className="text-[7px] font-bold text-zinc-300">T</span>
+                                    <span className="text-[11px] leading-none font-semibold text-zinc-300">T</span>
                                 </div>
                                 <div className="flex-1">
-                                    <div className="text-[8px] font-mono text-zinc-400 mb-0.5">text</div>
+                                    <div className="text-[11px] font-mono text-zinc-400 mb-0.5">text</div>
                                     <div className="w-1/2 h-1 bg-zinc-100 rounded-full" />
                                 </div>
                                 <div className="w-4 h-4 rounded-full flex items-center justify-center flex-shrink-0 bg-rose-100 group-hover:bg-emerald-100 transition-colors duration-400 delay-500">
@@ -225,7 +225,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                                     <div className="w-3 h-1.5 rounded-full bg-zinc-300" />
                                 </div>
                                 <div className="flex-1">
-                                    <div className="text-[8px] font-mono text-zinc-400 mb-0.5">button</div>
+                                    <div className="text-[11px] font-mono text-zinc-400 mb-0.5">button</div>
                                     <div className="w-2/3 h-1 bg-zinc-100 rounded-full" />
                                 </div>
                                 <div className="w-4 h-4 rounded-full flex items-center justify-center flex-shrink-0 bg-rose-100 group-hover:bg-emerald-100 transition-colors duration-400 delay-700">
@@ -249,8 +249,8 @@ function ProjectIllustration({ slug }: { slug: string }) {
                             </svg>
                         </div>
                         <div>
-                            <div className="text-[9px] font-bold text-zinc-700 leading-tight">3 issues fixed</div>
-                            <div className="text-[8px] text-zinc-400">WCAG 2.2 AA</div>
+                            <div className="text-[11px] font-semibold text-zinc-700 leading-tight">3 issues fixed</div>
+                            <div className="text-[11px] text-zinc-400">WCAG 2.2 AA</div>
                         </div>
                     </div>
                 </div>
@@ -440,13 +440,13 @@ function ProjectIllustration({ slug }: { slug: string }) {
 
                             {/* Floating UI Data Snippets */}
                             <div className="absolute top-[20%] left-[10%] w-20 h-10 rounded-lg bg-white border border-white flex flex-col justify-center px-3 shadow-lg transform -translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-700 delay-300">
-                                <div className="text-[10px] font-bold text-zinc-500 uppercase">BPM</div>
-                                <div className="text-sm font-black text-emerald-600">72</div>
+                                <div className="text-[11px] font-semibold text-zinc-500 uppercase">BPM</div>
+                                <div className="text-sm font-semibold text-emerald-600">72</div>
                             </div>
 
                             <div className="absolute bottom-[20%] right-[10%] w-24 h-10 rounded-lg bg-white border border-white flex items-center px-3 gap-2 shadow-lg transform translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-700 delay-500">
                                 <div className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
-                                <div className="text-[10px] font-bold text-zinc-600">SECURE</div>
+                                <div className="text-[11px] font-semibold text-zinc-600">SECURE</div>
                             </div>
                         </div>
                 </div>
@@ -543,7 +543,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
                                         <div className="text-white/80 font-mono text-lg tracking-[0.2em] drop-shadow-sm">••••</div>
                                         <div className="text-white/80 font-mono text-lg tracking-[0.2em] drop-shadow-sm">••••</div>
                                         <div className="text-white/80 font-mono text-lg tracking-[0.2em] drop-shadow-sm">••••</div>
-                                        <div className="text-white font-mono text-lg tracking-[0.2em] drop-shadow-sm font-bold">4289</div>
+                                        <div className="text-white font-mono text-lg tracking-[0.2em] drop-shadow-sm font-semibold">4289</div>
                                     </div>
                                     <div className="flex justify-between items-center">
                                         <div className="text-white/80 text-xs font-semibold tracking-widest uppercase drop-shadow-sm">Nexus Premium</div>
@@ -558,7 +558,7 @@ function ProjectIllustration({ slug }: { slug: string }) {
 
                         {/* Floating Coins */}
                         <div className="absolute w-12 h-12 rounded-full bg-gradient-to-br from-blue-300 to-indigo-500 shadow-xl transform translate-x-24 -translate-y-16 rotate-y-[30deg] group-hover:-translate-y-24 group-hover:rotate-y-[0deg] transition-all duration-[1500ms] delay-100 flex items-center justify-center border border-white/40 z-10">
-                            <div className="text-white font-black text-xl">$</div>
+                            <div className="text-white font-semibold text-xl">$</div>
                         </div>
                         <div className="absolute w-8 h-8 rounded-full bg-gradient-to-br from-cyan-300 to-blue-500 shadow-xl transform -translate-x-28 translate-y-16 rotate-y-[-30deg] group-hover:translate-y-24 group-hover:rotate-y-[0deg] transition-all duration-[1500ms] delay-200 border border-white/40 z-30" />
                     </div>
@@ -613,14 +613,14 @@ function ProjectIllustration({ slug }: { slug: string }) {
 
                             {/* Diagnostic + Quick Fix chip — slides up on hover */}
                             <div className="absolute left-4 right-4 bottom-3 rounded-lg border border-rose-500/30 bg-rose-500/10 p-2.5 translate-y-3 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-700 delay-300">
-                                <div className="text-[9px] font-bold uppercase tracking-widest text-rose-300 mb-1.5">
+                                <div className="text-[11px] font-semibold uppercase tracking-widest text-rose-300 mb-1.5">
                                     WCAG 1.1.1 · Missing alt text
                                 </div>
                                 <div className="flex gap-2">
-                                    <span className="inline-flex items-center gap-1 rounded-md bg-blue-500/20 border border-blue-400/30 px-2 py-0.5 text-[9px] font-semibold text-blue-200">
+                                    <span className="inline-flex items-center gap-1 rounded-md bg-blue-500/20 border border-blue-400/30 px-2 py-0.5 text-[11px] font-semibold text-blue-200">
                                         ⚡ Quick Fix
                                     </span>
-                                    <span className="inline-flex items-center gap-1 rounded-md bg-white/5 border border-white/10 px-2 py-0.5 text-[9px] font-semibold text-zinc-300">
+                                    <span className="inline-flex items-center gap-1 rounded-md bg-white/5 border border-white/10 px-2 py-0.5 text-[11px] font-semibold text-zinc-300">
                                         Ask Aulys AI
                                     </span>
                                 </div>

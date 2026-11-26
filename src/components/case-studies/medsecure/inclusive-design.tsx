@@ -52,7 +52,7 @@ export function InclusiveDesign() {
                         viewport={{ once: true }}
                         transition={{ duration: 0.6 }}
                     >
-                        <h2 className="text-4xl md:text-5xl font-black text-white tracking-tight mb-6">
+                        <h2 className="text-4xl md:text-5xl font-medium text-white tracking-tight mb-6">
                             Building for the<br />
                             <span className="text-zinc-500">Next Billion Users.</span>
                         </h2>
@@ -62,7 +62,7 @@ export function InclusiveDesign() {
                     </motion.div>
                 </div>
 
-                <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
                     {/* Left: UI Comparison mockup */}
                     <motion.div
                         initial={{ opacity: 0, scale: 0.95 }}
@@ -75,7 +75,7 @@ export function InclusiveDesign() {
                         <div className="relative bg-[#1A1A1A] border border-zinc-800 rounded-3xl overflow-hidden shadow-2xl flex">
                             {/* Half 1: English (Urban) */}
                             <div className="w-1/2 border-r border-zinc-800 p-6 opacity-70">
-                                <div className="text-[10px] font-bold text-zinc-500 mb-6 uppercase tracking-wider">English Locale</div>
+                                <div className="text-xs font-semibold text-zinc-500 mb-6">English locale</div>
                                 <div className="space-y-4">
                                     <div className="h-10 bg-zinc-800/50 rounded-xl w-full" />
                                     <div className="h-6 bg-zinc-800 rounded-lg w-3/4" />
@@ -89,7 +89,7 @@ export function InclusiveDesign() {
 
                             {/* Half 2: Hindi (Rural + Accessible) */}
                             <div className="w-1/2 p-6 bg-[#222]">
-                                <div className="text-[10px] font-bold text-zinc-500 mb-6 uppercase tracking-wider">Hindi Locale + Accessible Mode</div>
+                                <div className="text-xs font-semibold text-zinc-500 mb-6">Hindi locale + accessible mode</div>
                                 <div className="space-y-4">
                                     <div className="h-10 bg-zinc-900/20 rounded-xl w-full flex items-center px-3 border border-zinc-900/30">
                                         <div className="w-5 h-5 rounded-full bg-zinc-900" />
@@ -116,10 +116,10 @@ export function InclusiveDesign() {
                         </div>
 
                         {/* Annotations */}
-                        <div className="absolute -right-8 top-1/3 bg-zinc-800 border border-zinc-700 text-white text-xs py-1.5 px-3 rounded-full shadow-xl">
+                        <div className="absolute -right-8 top-1/3 bg-zinc-800 border border-zinc-700 text-white text-xs py-1.5 px-3 rounded-lg shadow-xl">
                             High Contrast Icons
                         </div>
-                        <div className="absolute -left-6 bottom-1/4 bg-zinc-900 border border-zinc-900 text-zinc-200 text-xs py-1.5 px-3 rounded-full shadow-xl">
+                        <div className="absolute -left-6 bottom-1/4 bg-zinc-900 border border-zinc-900 text-zinc-200 text-xs py-1.5 px-3 rounded-lg shadow-xl">
                             Dynamic Layout
                         </div>
                     </motion.div>
@@ -138,7 +138,7 @@ export function InclusiveDesign() {
                                 <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-5 ${feature.bg} ${feature.border} border`}>
                                     <feature.icon className={`w-6 h-6 ${feature.color}`} />
                                 </div>
-                                <h3 className="text-white font-bold text-lg mb-2">{feature.title}</h3>
+                                <h3 className="text-white font-medium text-lg mb-2">{feature.title}</h3>
                                 <p className="text-sm text-zinc-500 leading-relaxed font-medium">{feature.description}</p>
                             </motion.div>
                         ))}

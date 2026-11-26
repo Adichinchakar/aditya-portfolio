@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Geist, JetBrains_Mono, Epilogue } from "next/font/google";
+import { Atkinson_Hyperlegible_Next, Atkinson_Hyperlegible_Mono } from "next/font/google";
 import "./globals.css";
 import { SmoothScroll } from "@/components/layout/smooth-scroll";
 import { Header } from "@/components/layout/header";
@@ -9,28 +9,15 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { GoogleAnalytics } from "@/components/analytics/google-analytics";
 import { CommandMenu } from "@/components/ui/command-menu";
 
-const inter = Inter({
-  variable: "--font-inter",
+const atkinson = Atkinson_Hyperlegible_Next({
+  variable: "--font-atkinson",
   subsets: ["latin"],
   display: "swap",
 });
 
-const geist = Geist({
-  variable: "--font-geist",
+const atkinsonMono = Atkinson_Hyperlegible_Mono({
+  variable: "--font-atkinson-mono",
   subsets: ["latin"],
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const epilogue = Epilogue({
-  variable: "--font-epilogue",
-  subsets: ["latin"],
-  weight: ["700", "800", "900"],
   display: "swap",
 });
 
@@ -183,7 +170,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`${atkinson.variable} ${atkinsonMono.variable}`} suppressHydrationWarning>
       <head>
         <script
           type="application/ld+json"
@@ -191,14 +178,14 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${inter.variable} ${geist.variable} ${jetbrainsMono.variable} ${epilogue.variable} antialiased bg-zinc-50 text-zinc-600`}
+        className="antialiased bg-zinc-50 text-zinc-600"
         suppressHydrationWarning
       >
         <SmoothScroll>
           {/* Skip to main content — WCAG 2.4.1 Bypass Blocks */}
           <a
             href="#main-content"
-            className="absolute left-4 top-4 z-[9999] -translate-y-20 rounded-lg bg-zinc-900 px-4 py-2 text-sm font-bold text-white focus:translate-y-0 focus:outline-none focus:ring-2 focus:ring-zinc-300 focus:ring-offset-2 transition-transform"
+            className="absolute left-4 top-4 z-[9999] -translate-y-20 rounded-lg bg-zinc-900 px-4 py-2 text-sm font-semibold text-white focus:translate-y-0 transition-transform"
           >
             Skip to main content
           </a>

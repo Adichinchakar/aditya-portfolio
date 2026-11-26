@@ -18,7 +18,7 @@ export default function NowPage() {
         <div className="bg-zinc-50 min-h-screen">
             <section className="container mx-auto max-w-3xl px-6 pt-20 pb-24">
                 <div className="mb-12">
-                    <h1 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4">
+                    <h1 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-4">
                         What I&apos;m doing <span className="text-zinc-500">now.</span>
                     </h1>
                     <p className="text-base text-zinc-500 leading-relaxed">
@@ -38,7 +38,7 @@ export default function NowPage() {
                                 <MapPin strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                             </div>
                             <div>
-                                <h2 className="text-lg font-bold text-zinc-900 mb-2">Location</h2>
+                                <h2 className="text-lg font-medium text-zinc-900 mb-2">Location</h2>
                                 <p className="text-zinc-600 leading-relaxed">
                                     I am currently based in <strong className="text-zinc-900 font-semibold">Pune, India</strong>.
                                 </p>
@@ -54,7 +54,7 @@ export default function NowPage() {
                                 <Briefcase strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                             </div>
                             <div>
-                                <h2 className="text-lg font-bold text-zinc-900 mb-2">Career Focus</h2>
+                                <h2 className="text-lg font-medium text-zinc-900 mb-2">Career Focus</h2>
                                 <p className="text-zinc-600 leading-relaxed mb-4">
                                                                     I am a Senior Product Designer at Infosys, working on GenAI tooling for education. Alongside that I am studying for the IAAP CPACC certification — formalising the accessibility work I have been doing in practice through Aulys and the WCAG 2.2 tooling I build.
                                                                 </p>
@@ -71,7 +71,7 @@ export default function NowPage() {
                                 <Rocket strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                             </div>
                             <div>
-                                <h2 className="text-lg font-bold text-zinc-900 mb-2">What I&apos;m Building</h2>
+                                <h2 className="text-lg font-medium text-zinc-900 mb-2">What I&apos;m Building</h2>
                                 <p className="text-zinc-600 leading-relaxed">
                                     Outside of job hunting, I am building the <strong className="text-zinc-900">Aulys Accessibility Ecosystem</strong> — an end-to-end accessibility operating system for product teams. 
                                     I've already shipped the core suite, which includes the <Link href="https://aulys-app.vercel.app" target="_blank" className="font-semibold text-zinc-600 hover:underline">WCAG 2.2 Figma Plugin</Link>, 
@@ -89,7 +89,7 @@ export default function NowPage() {
                                 <BookOpen strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                             </div>
                             <div>
-                                <h2 className="text-lg font-bold text-zinc-900 mb-2">Exploring & Learning</h2>
+                                <h2 className="text-lg font-medium text-zinc-900 mb-2">Exploring & Learning</h2>
                                 <p className="text-zinc-600 leading-relaxed mb-4">
                                     When I&apos;m not pushing pixels or writing code, I am diving deep into the intersection of AI and accessibility. 
                                     I am currently exploring new Generative UI patterns and figuring out how interfaces can dynamically adapt to a user's specific motor or visual needs in real-time.
@@ -103,12 +103,12 @@ export default function NowPage() {
                 <div className="mt-20 pt-10 border-t border-zinc-200">
                     <div className="bg-white rounded-2xl border border-zinc-200 p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-sm">
                         <div>
-                            <h3 className="text-zinc-900 font-bold mb-1">Looking for a designer?</h3>
-                            <p className="text-sm text-zinc-500">I have immediate availability for contracts.</p>
+                            <h3 className="text-zinc-900 font-medium mb-1">Say hello</h3>
+                            <p className="text-sm text-zinc-500">Questions about anything on this page, or accessibility tooling in general.</p>
                         </div>
                         <a 
                             href="mailto:adichinchakar@gmail.com" 
-                            className="inline-flex items-center gap-2 px-6 py-2.5 bg-zinc-900 text-white text-sm font-semibold rounded-full hover:bg-zinc-800 transition-colors w-full sm:w-auto justify-center"
+                            className="inline-flex items-center gap-2 px-6 py-2.5 bg-zinc-900 text-white text-sm font-semibold rounded-lg hover:bg-zinc-800 transition-colors w-full sm:w-auto justify-center"
                         >
                             Get in touch <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                         </a>

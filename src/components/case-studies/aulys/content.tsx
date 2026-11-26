@@ -48,10 +48,10 @@ export default function AulysPage() {
                 investment="Each scan trains the designer's eye. Over weeks, they stop making the violations. The tool doesn't just fix problems — it builds intuition."
             />
 
-            {/* 02 — The Insight */}
+            {/* 02 — The insight */}
             <TheInsight />
 
-            {/* 03 — How I Built It */}
+            {/* 03 — How I built it */}
             <TheStory />
 
             {/* 03.5 — Design */}

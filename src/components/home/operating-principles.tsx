@@ -51,7 +51,7 @@ function PrincipleCard({ item, index }: { item: typeof principles[0]; index: num
                 <span className="font-mono text-sm font-medium tracking-widest text-zinc-500">
                     {item.index}
                 </span>
-                <h3 className="text-lg font-semibold tracking-tight text-zinc-900">{item.title}</h3>
+                <h3 className="text-lg font-medium text-zinc-900">{item.title}</h3>
             </div>
 
             <p className="text-base font-medium text-zinc-800 leading-snug">
@@ -86,7 +86,7 @@ export function OperatingPrinciples() {
                         initial={{ opacity: 0, y: 12 }}
                         animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
                         transition={{ duration: 0.5 }}
-                        className="text-xs font-mono font-medium uppercase tracking-[0.2em] text-zinc-500 mb-6"
+                        className="text-xs font-mono font-medium text-zinc-500 mb-6"
                     >
                         How I work
                     </motion.p>
@@ -94,7 +94,7 @@ export function OperatingPrinciples() {
                         initial={{ opacity: 0, y: 16 }}
                         animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
                         transition={{ duration: 0.5, delay: 0.08, ease: "easeOut" }}
-                        className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-zinc-900 leading-[1.05]"
+                        className="text-4xl md:text-5xl font-medium tracking-[-0.03em] text-zinc-900 leading-[1.05]"
                     >
                         Four calls I made, and what each one cost.
                     </motion.h2>
@@ -115,14 +115,14 @@ export function OperatingPrinciples() {
                 </div>
 
                 <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
-                    <span className="text-xs font-mono font-medium uppercase tracking-[0.2em] text-zinc-500 shrink-0">
+                    <span className="text-xs font-mono font-medium text-zinc-500 shrink-0">
                         Where I go deep
                     </span>
                     <ul className="flex flex-wrap gap-2">
                         {focus.map((item) => (
                             <li
                                 key={item}
-                                className="rounded-full border border-zinc-200 bg-white px-3.5 py-1.5 text-sm text-zinc-700"
+                                className="rounded-lg border border-zinc-200 bg-white px-3.5 py-1.5 text-sm text-zinc-700"
                             >
                                 {item}
                             </li>

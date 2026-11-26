@@ -129,13 +129,13 @@ export default function WritingPage() {
         <div className="bg-zinc-50 min-h-screen">
             {/* Hero */}
             <section className="container mx-auto max-w-4xl px-6 pt-20 pb-16">
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-zinc-200 text-xs font-bold text-zinc-500 uppercase tracking-widest mb-8">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white border border-zinc-200 text-xs font-semibold text-zinc-500 mb-8">
                     <span className="w-1.5 h-1.5 rounded-full bg-zinc-900" />
                     Writing
                 </div>
-                <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter text-zinc-900 mb-6 leading-[1.08]">
+                <h1 className="text-4xl sm:text-5xl md:text-6xl font-medium tracking-tighter text-zinc-900 mb-6 leading-[1.08]">
                     Thinking out loud<br />
-                    <span className="text-zinc-500 font-bold">on design, AI & craft.</span>
+                    <span className="text-zinc-500 font-semibold">on design, AI & craft.</span>
                 </h1>
                 <p className="text-lg text-zinc-500 max-w-2xl leading-relaxed mb-8">
                     Practical essays on AI UX, design systems, accessibility, and what building 0→1 products actually looks like.
@@ -148,7 +148,7 @@ export default function WritingPage() {
                         href="https://medium.com/@adichinchakar"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-900 text-white text-sm font-semibold hover:bg-zinc-700 transition-colors"
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-zinc-900 text-white text-sm font-semibold hover:bg-zinc-700 transition-colors"
                     >
                         Follow on Medium <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </Link>
@@ -156,7 +156,7 @@ export default function WritingPage() {
                         href="https://linkedin.com/in/adityachinchakar"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
                     >
                         Follow on LinkedIn <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </Link>
@@ -166,11 +166,11 @@ export default function WritingPage() {
             {/* Topic tags */}
             <section className="container mx-auto max-w-4xl px-6 pb-8">
                 <div className="flex flex-wrap gap-2">
-                    <span className="px-3 py-1.5 rounded-full bg-zinc-900 text-white text-xs font-semibold cursor-pointer">
+                    <span className="px-3 py-1.5 rounded-lg bg-zinc-900 text-white text-xs font-semibold cursor-pointer">
                         All topics
                     </span>
                     {allTags.map((tag) => (
-                        <span key={tag} className="px-3 py-1.5 rounded-full bg-white border border-zinc-200 text-xs font-medium text-zinc-600 cursor-pointer hover:border-zinc-400 transition-colors">
+                        <span key={tag} className="px-3 py-1.5 rounded-lg bg-white border border-zinc-200 text-xs font-medium text-zinc-600 cursor-pointer hover:border-zinc-400 transition-colors">
                             {tag}
                         </span>
                     ))}
@@ -191,11 +191,11 @@ export default function WritingPage() {
                                 <div className="flex-1 min-w-0">
                                     {/* Meta row */}
                                     <div className="flex flex-wrap items-center gap-2 mb-3">
-                                        <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${platform.bg} ${platform.color} ${platform.border}`}>
+                                        <span className={`text-xs font-semibold px-2 py-0.5 rounded-full border ${platform.bg} ${platform.color} ${platform.border}`}>
                                             {platform.label}
                                         </span>
                                         {isComingSoon && (
-                                            <span className="text-[10px] font-bold px-2 py-0.5 rounded-full border bg-zinc-100 text-zinc-600 border-zinc-200">
+                                            <span className="text-xs font-semibold px-2 py-0.5 rounded-full border bg-zinc-100 text-zinc-600 border-zinc-200">
                                                 Coming soon
                                             </span>
                                         )}
@@ -205,7 +205,7 @@ export default function WritingPage() {
                                     </div>
 
                                     {/* Title */}
-                                    <h2 className="text-lg font-bold text-zinc-900 mb-2 leading-snug group-hover:text-zinc-700 transition-colors">
+                                    <h2 className="text-lg font-medium text-zinc-900 mb-2 leading-snug group-hover:text-zinc-700 transition-colors">
                                         {post.title}
                                         {!isComingSoon && !isInternal && <ArrowUpRight strokeWidth={1.5} className="inline w-4 h-4 mb-0.5 ml-1" />}
                                     </h2>
@@ -218,7 +218,7 @@ export default function WritingPage() {
                                     {/* Tags */}
                                     <div className="flex flex-wrap gap-1.5">
                                         {post.tags.map((tag) => (
-                                            <span key={tag} className="text-[10px] font-medium px-2 py-0.5 rounded-full bg-zinc-50 border border-zinc-100 text-zinc-500">
+                                            <span key={tag} className="text-xs font-medium px-2 py-0.5 rounded-full bg-zinc-50 border border-zinc-100 text-zinc-500">
                                                 {tag}
                                             </span>
                                         ))}
@@ -226,7 +226,7 @@ export default function WritingPage() {
                                 </div>
 
                                 {/* Number */}
-                                <div className="hidden sm:flex items-center justify-center w-10 h-10 rounded-xl bg-zinc-50 border border-zinc-100 flex-shrink-0 text-lg font-black text-zinc-500">
+                                <div className="hidden sm:flex items-center justify-center w-10 h-10 rounded-xl bg-zinc-50 border border-zinc-100 flex-shrink-0 text-lg font-semibold text-zinc-500">
                                     {String(i + 1).padStart(2, "0")}
                                 </div>
                             </div>
@@ -246,8 +246,8 @@ export default function WritingPage() {
 
                 {/* Newsletter / notify section */}
                 <div className="mt-12 bg-zinc-900 rounded-3xl p-8 md:p-8 text-center">
-                    <p className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500 mb-3">Get notified</p>
-                    <h2 className="text-2xl font-black text-white mb-3 tracking-tight">New posts drop on Medium & LinkedIn.</h2>
+                    <p className="text-xs font-semibold text-zinc-500 mb-3">Get notified</p>
+                    <h2 className="text-2xl font-medium text-white mb-3">New posts drop on Medium & LinkedIn.</h2>
                     <p className="text-zinc-500 text-sm mb-6 max-w-sm mx-auto">
                         Follow on either platform to get notified when new essays publish — no spam, just signal.
                     </p>
@@ -256,7 +256,7 @@ export default function WritingPage() {
                             href="https://medium.com/@adichinchakar"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-zinc-900 text-sm font-bold hover:bg-zinc-100 transition-colors"
+                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white text-zinc-900 text-sm font-semibold hover:bg-zinc-100 transition-colors"
                         >
                             Follow on Medium <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                         </Link>
@@ -264,7 +264,7 @@ export default function WritingPage() {
                             href="https://linkedin.com/in/adityachinchakar"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-800 text-white text-sm font-bold hover:bg-zinc-700 transition-colors border border-zinc-700"
+                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-zinc-800 text-white text-sm font-semibold hover:bg-zinc-700 transition-colors border border-zinc-700"
                         >
                             Follow on LinkedIn <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                         </Link>

@@ -4,7 +4,6 @@ import React, { useState } from "react";
 import { motion, MotionConfig } from "@/lib/motion";
 import { ChevronRight, ArrowUpRight } from "lucide-react";
 import { ContactSheet } from "@/components/ui/contact-sheet";
-import { HeroVisual } from "@/components/home/hero-visual";
 import Link from "next/link";
 
 // ─── Proof strip — outcomes first, each links to its receipt ─────────────────
@@ -35,12 +34,10 @@ export function Hero() {
     return (
         <MotionConfig reducedMotion="user">
         <section
-            className="relative min-h-[80vh] flex flex-col items-center justify-center px-6 pt-16 md:pt-24 pb-16 md:pb-24 overflow-hidden selection:bg-zinc-200 bg-background"
+            className="relative min-h-[calc(100svh-5rem)] flex flex-col justify-center pt-12 md:pt-16 pb-16 md:pb-20 overflow-hidden selection:bg-zinc-200 bg-background"
         >
-            {/* Design System Artifact Moment — assembled isometric layers */}
-            <HeroVisual />
 
-            <div className="max-w-4xl w-full z-10 flex flex-col items-start text-left">
+            <div className="container mx-auto px-6 z-10 flex flex-col items-start text-left">
 
                 <div className="flex flex-col items-start gap-6 w-full">
 
@@ -49,7 +46,7 @@ export function Hero() {
                         initial={{ opacity: 0, y: 16 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.08, ease: "easeOut" }}
-                        className="text-4xl sm:text-5xl md:text-6xl font-semibold tracking-[-0.03em] text-zinc-900 leading-[1.08] max-w-3xl"
+                        className="text-4xl sm:text-5xl font-medium tracking-tight text-zinc-900 max-w-[42rem]"
                     >
                         I design enterprise AI products —{" "}
                         <span className="text-zinc-500">and build the accessibility tooling they ship with.</span>
@@ -60,7 +57,7 @@ export function Hero() {
                         initial={{ opacity: 0, y: 12 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.16, ease: "easeOut" }}
-                        className="text-base sm:text-lg text-zinc-600 max-w-2xl leading-relaxed"
+                        className="text-base sm:text-lg text-zinc-600 max-w-[38rem]"
                     >
                         Senior Product Designer · 9 years across EdTech, HealthTech and
                         enterprise SaaS, specialising in accessibility. I built Aulys, a
@@ -73,7 +70,7 @@ export function Hero() {
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.24, ease: "easeOut" }}
-                        className="flex flex-col sm:flex-row items-start sm:items-center gap-3 pt-1"
+                        className="flex flex-wrap items-center gap-3 pt-1"
                     >
                         <Link
                             href="/work"
@@ -102,7 +99,7 @@ export function Hero() {
                                 <li key={stat.href} className="flex-1">
                                     <Link
                                         href={stat.href}
-                                        className="group flex h-full flex-col justify-center gap-1.5 px-5 py-4 hover:bg-zinc-50/70 transition-colors focus-visible:outline-none focus-visible:bg-zinc-50/80"
+                                        className="group flex h-full flex-col justify-center gap-1.5 px-5 py-4 hover:bg-zinc-50/70 transition-colors focus-visible:bg-zinc-50/80 focus-inset"
                                     >
                                         <div className="flex items-center justify-between w-full">
                                             <span className="text-3xl font-semibold tracking-tight text-zinc-900 leading-none tabular-nums">

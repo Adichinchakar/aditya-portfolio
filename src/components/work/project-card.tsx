@@ -8,25 +8,26 @@ import { cn } from "@/lib/utils";
 import { PROJECTS } from "@/data/projects";
 import { ProjectIllustration } from "./project-illustration";
 
-function ProjectCard({ project, index }: { project: typeof PROJECTS[0]; index: number }) {
+function ProjectCard({ project, index, stack = false, className }: { project: typeof PROJECTS[0]; index: number; stack?: boolean; className?: string }) {
     return (
         <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 + index * 0.06, duration: 0.5, ease: "easeOut" }}
+            className={className}
         >
             <article
-                className="group relative h-full overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-colors duration-300 hover:border-zinc-300 min-h-[400px] flex flex-col-reverse md:flex-row items-stretch"
+                className={cn("group relative h-full overflow-hidden rounded-2xl border border-zinc-200 bg-white transition-colors duration-300 hover:border-zinc-300 min-h-[400px] flex flex-col-reverse items-stretch", !stack && "md:flex-row")}
             >
                 {/* Stretched main navigation link — covers the whole card */}
                 <Link
                     href={`/work/${project.slug}`}
                     aria-label={`View ${project.company} case study`}
-                    className="absolute inset-0 z-20 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2"
+                    className="absolute inset-0 z-20 rounded-2xl focus-inset"
                 />
 
                 {/* Content — pointer-events-none so clicks fall through to the stretched link */}
-                <div className="relative z-30 flex-1 flex flex-col gap-6 p-7 md:p-12 md:pr-10 pointer-events-none">
+                <div className={cn("relative z-30 flex-1 flex flex-col gap-6 pointer-events-none", stack ? "p-8" : "p-7 md:p-12 md:pr-10")}>
                     {/* Top row */}
                     <div className="flex justify-between items-start mb-2">
                         <span className="text-sm font-mono font-medium tracking-widest text-zinc-500">
@@ -44,12 +45,12 @@ function ProjectCard({ project, index }: { project: typeof PROJECTS[0]; index: n
                                 {project.domain}
                             </p>
                             {project.conceptual && (
-                                <span className="px-2 py-0.5 rounded-md border border-zinc-200 bg-zinc-50 text-[11px] font-medium text-zinc-500">
+                                <span className="px-2 py-0.5 rounded-md border border-zinc-200 bg-zinc-50 text-xs font-medium text-zinc-500">
                                     Concept
                                 </span>
                             )}
                         </div>
-                        <h2 className={cn("text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900 mb-4", project.highlight && "md:text-4xl")}>
+                        <h2 className={cn("font-medium tracking-tight text-zinc-900 mb-4", stack ? "text-2xl md:text-3xl" : "text-3xl md:text-4xl")}>
                             {project.company}
                         </h2>
                         <p className={cn("text-zinc-600 leading-relaxed mb-8", project.highlight ? "text-lg max-w-xl" : "line-clamp-3")}>
@@ -87,7 +88,7 @@ function ProjectCard({ project, index }: { project: typeof PROJECTS[0]; index: n
                                     href={project.liveLink.url}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="relative z-30 pointer-events-auto inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-700 hover:border-zinc-300 transition-colors mb-4 w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2"
+                                    className="relative z-30 pointer-events-auto inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-700 hover:border-zinc-300 transition-colors mb-4 w-fit"
                                 >
                                     <span className="inline-flex h-1.5 w-1.5 rounded-full bg-zinc-900 shrink-0" aria-hidden="true" />
                                     {project.liveLink.label}
@@ -96,7 +97,7 @@ function ProjectCard({ project, index }: { project: typeof PROJECTS[0]; index: n
                             ) : (
                                 <Link
                                     href={project.liveLink.url}
-                                    className="relative z-30 pointer-events-auto inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-700 hover:border-zinc-300 transition-colors mb-4 w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2"
+                                    className="relative z-30 pointer-events-auto inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-700 hover:border-zinc-300 transition-colors mb-4 w-fit"
                                 >
                                     <span className="inline-flex h-1.5 w-1.5 rounded-full bg-zinc-900 shrink-0" aria-hidden="true" />
                                     {project.liveLink.label}
@@ -120,7 +121,7 @@ function ProjectCard({ project, index }: { project: typeof PROJECTS[0]; index: n
                 </div>
 
                 {/* Graphic Side */}
-                <div className={cn("relative overflow-hidden flex-shrink-0 border-zinc-200", project.highlight ? "hidden md:flex flex-1 border-l" : "h-64 sm:h-72 md:h-auto md:w-5/12 lg:w-1/2 border-b md:border-b-0 md:border-l bg-zinc-50")}>
+                <div className={cn("relative overflow-hidden flex-shrink-0 border-zinc-200", project.highlight ? "hidden md:flex flex-1 border-l" : stack ? "h-56 border-b bg-zinc-50" : "h-64 sm:h-72 md:h-auto md:w-5/12 lg:w-1/2 border-b md:border-b-0 md:border-l bg-zinc-50")}>
                     {project.image ? (
                         <Image
                             src={project.image.src}

@@ -23,7 +23,7 @@ const fadeUpProps = (delay: number) => ({
 
 const SectionLabel = ({ children }: { children: React.ReactNode }) => (
     <div className="flex items-center gap-3 mb-8">
-        <span className="text-xs font-semibold uppercase tracking-[0.15em] text-zinc-500">{children}</span>
+        <span className="text-xs font-semibold text-zinc-500">{children}</span>
         <div className="flex-1 h-px bg-zinc-200" />
     </div>
 );
@@ -43,7 +43,7 @@ export function ResumePage({ data }: ResumePageProps) {
                     <div className="max-w-3xl mx-auto flex items-center justify-between">
                         <Link
                             href="/"
-                            className="inline-flex items-center gap-1.5 text-sm font-medium text-zinc-600 hover:text-zinc-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 rounded-md"
+                            className="inline-flex items-center gap-1.5 text-sm font-medium text-zinc-600 hover:text-zinc-900 transition-colors rounded-md"
                         >
                             <ArrowLeft strokeWidth={1.5} className="w-4 h-4" />
                             Back
@@ -54,7 +54,7 @@ export function ResumePage({ data }: ResumePageProps) {
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={() => trackEvent("download_resume", { source: "resume_top_nav" })}
-                            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-900 text-white text-xs font-semibold hover:bg-zinc-700 transition-colors shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900"
+                            className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-zinc-900 text-white text-xs font-semibold hover:bg-zinc-700 transition-colors shadow-sm"
                         >
                             <Download strokeWidth={1.5} className="w-4 h-4" />
                             Download PDF
@@ -70,13 +70,13 @@ export function ResumePage({ data }: ResumePageProps) {
                         <div className="px-10 pt-12 pb-10 border-b border-zinc-100">
                             <motion.p
                                 {...fadeUpProps(0)}
-                                className="text-xs font-semibold uppercase tracking-[0.15em] text-zinc-600 mb-3"
+                                className="text-xs font-semibold text-zinc-600 mb-3"
                             >
                                 {data.title}
                             </motion.p>
                             <motion.h1
                                 {...fadeUpProps(0.1)}
-                                className="text-4xl sm:text-5xl font-black tracking-tight text-zinc-900 mb-5"
+                                className="text-4xl sm:text-5xl font-medium tracking-tight text-zinc-900 mb-5"
                             >
                                 {data.name}
                             </motion.h1>
@@ -134,7 +134,7 @@ export function ResumePage({ data }: ResumePageProps) {
                             {/* Skills */}
                             <section aria-labelledby="skills-heading">
                                 <SectionLabel>
-                                    <span id="skills-heading">Core Skills</span>
+                                    <span id="skills-heading">Core skills</span>
                                 </SectionLabel>
                                 <div className="space-y-7">
                                     {data.skills.map((group, i) => (
@@ -167,7 +167,7 @@ export function ResumePage({ data }: ResumePageProps) {
                             {data.featuredProject && (
                                 <section aria-labelledby="project-heading">
                                     <SectionLabel>
-                                        <span id="project-heading">Featured Project</span>
+                                        <span id="project-heading">Featured project</span>
                                     </SectionLabel>
                                     <motion.div
                                         initial={{ opacity: 0, y: 16 }}
@@ -178,7 +178,7 @@ export function ResumePage({ data }: ResumePageProps) {
                                     >
                                         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
                                             <div>
-                                                <h3 className="text-base font-semibold text-zinc-900 tracking-tight">{data.featuredProject.name}</h3>
+                                                <h3 className="text-base font-medium text-zinc-900">{data.featuredProject.name}</h3>
                                                 <p className="text-sm text-zinc-500">{data.featuredProject.role}</p>
                                             </div>
                                             <a
@@ -217,10 +217,10 @@ export function ResumePage({ data }: ResumePageProps) {
                                         className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1 mb-3 last:mb-0"
                                     >
                                         <div>
-                                            <h3 className="text-base font-semibold text-zinc-900 tracking-tight">{edu.institution}</h3>
+                                            <h3 className="text-base font-medium text-zinc-900">{edu.institution}</h3>
                                             <p className="text-sm text-zinc-500">{edu.degree} · {edu.field}</p>
                                         </div>
-                                        <span className="shrink-0 text-xs font-medium text-zinc-500 bg-zinc-100 px-2.5 py-1 rounded-full h-fit mt-0.5">
+                                        <span className="shrink-0 text-xs font-medium text-zinc-500 bg-zinc-100 px-2.5 py-1 rounded-lg h-fit mt-0.5">
                                             {edu.period}
                                         </span>
                                     </motion.div>
@@ -261,7 +261,7 @@ export function ResumePage({ data }: ResumePageProps) {
                         {/* ── Footer CTA ───────────────────────── */}
                         <div className="px-10 py-8 bg-zinc-50 border-t border-zinc-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                             <p className="text-sm text-zinc-500">
-                                Want to work together?{" "}
+                                Get in touch:{" "}
                                 <a 
                                     href={`mailto:${data.contact.email}`} 
                                     onClick={() => trackEvent("click_email", { source: "resume_bottom" })}
@@ -276,7 +276,7 @@ export function ResumePage({ data }: ResumePageProps) {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 onClick={() => trackEvent("download_resume", { source: "resume_bottom" })}
-                                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-900 text-white text-sm font-semibold hover:bg-zinc-700 transition-colors shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900"
+                                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-zinc-900 text-white text-sm font-semibold hover:bg-zinc-700 transition-colors shadow-sm"
                             >
                                 <Download strokeWidth={1.5} className="w-4 h-4" />
                                 Download PDF Resume

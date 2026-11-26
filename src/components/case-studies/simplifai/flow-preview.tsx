@@ -176,8 +176,8 @@ function FlowCanvas({ useCase, activeNode, setActiveNode }: { useCase: UseCase; 
                                 <node.icon className="w-4 h-4" />
                             </div>
                             <div className="flex flex-col min-w-0">
-                                <span className={cn("text-[9px] uppercase tracking-wider font-bold px-1.5 py-0.5 rounded w-fit mb-0.5", s.badge)}>{node.type}</span>
-                                <span className="font-bold text-xs text-zinc-900 leading-tight">{node.label}</span>
+                                <span className={cn("text-[11px] uppercase tracking-wider font-semibold px-1.5 py-0.5 rounded w-fit mb-0.5", s.badge)}>{node.type}</span>
+                                <span className="font-semibold text-xs text-zinc-900 leading-tight">{node.label}</span>
                             </div>
                         </motion.div>
                     );
@@ -207,7 +207,7 @@ export function FlowPreview() {
                 </div>
 
                 <div className="mb-6">
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-3">
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-3">
                         The Flow Builder
                     </h2>
                     <p className="text-lg text-zinc-600 font-medium max-w-2xl">
@@ -224,13 +224,13 @@ export function FlowPreview() {
                 >
                     <div className="flex-1 relative z-10">
                         <p className="text-white font-medium text-sm leading-relaxed">
-                            <span className="text-indigo-400 font-bold">Scenario: </span>
+                            <span className="text-indigo-400 font-semibold">Scenario: </span>
                             {data.story}
                         </p>
                     </div>
                     <div className="flex items-center gap-3 shrink-0 relative z-10 bg-white/10 rounded-xl px-5 py-3 border border-white/10">
                         <div>
-                            <div className="text-white font-black text-2xl">{data.metric}</div>
+                            <div className="text-white font-semibold text-2xl tabular-nums">{data.metric}</div>
                             <div className="text-zinc-600 text-xs font-medium">{data.metricLabel}</div>
                         </div>
                     </div>
@@ -242,7 +242,7 @@ export function FlowPreview() {
                         <button
                             key={key}
                             onClick={() => { setActiveCase(key); setActiveNode(null); }}
-                            className={`px-5 py-2 rounded-lg text-sm font-bold transition-all duration-300 ${activeCase === key
+                            className={`px-5 py-2 rounded-lg text-sm font-semibold transition-all duration-300 ${activeCase === key
                                 ? "bg-white text-zinc-900 shadow-sm border border-zinc-200"
                                 : "text-zinc-600 hover:text-zinc-800"
                                 }`}
@@ -318,13 +318,13 @@ export function FlowPreview() {
                     className="mt-6 rounded-2xl border border-zinc-200 bg-white p-5 flex flex-col md:flex-row md:items-center justify-between gap-4"
                 >
                     <p className="text-sm text-zinc-600 font-medium max-w-xl">
-                        <span className="font-bold text-zinc-900">Design impact:</span> This single canvas replaced the need for 3 manual approval processes. The visual programming model tested at a <span className="font-bold text-purple-700">92% task-completion rate</span> vs 41% for the previous text-config interface.
+                        <span className="font-semibold text-zinc-900">Design impact:</span> This single canvas replaced the need for 3 manual approval processes. The visual programming model tested at a <span className="font-semibold text-purple-700">92% task-completion rate</span> vs 41% for the previous text-config interface.
                     </p>
                     <div className="flex items-center gap-2 shrink-0">
-                        <span className="text-2xl font-black text-zinc-900">92%</span>
+                        <span className="text-2xl font-semibold text-zinc-900">92%</span>
                         <span className="text-xs text-zinc-600 font-medium leading-tight">task completion<br />rate (usability test)</span>
                         <ArrowRight className="w-4 h-4 text-zinc-300" />
-                        <span className="text-2xl font-black text-zinc-900">41%</span>
+                        <span className="text-2xl font-semibold text-zinc-900">41%</span>
                         <span className="text-xs text-zinc-600 font-medium leading-tight">before<br />redesign</span>
                     </div>
                 </motion.div>

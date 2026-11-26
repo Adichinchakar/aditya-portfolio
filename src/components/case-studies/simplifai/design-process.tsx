@@ -39,11 +39,11 @@ const steps = [
         id: "system",
         num: "03",
         icon: Layers,
-        title: "Design System",
+        title: "Design system",
         tagline: "Built 28 components in Figma",
         description:
             "Established the Simplifai Design System from scratch — semantic tokens, a 28-component library, and a documentation site.",
-        tags: ["Component Library", "Token Architecture", "Figma → React"],
+        tags: ["Component Library", "Token architecture", "Figma → React"],
         color: "text-zinc-900",
         bg: "bg-zinc-900/8",
         border: "border-zinc-900/20",
@@ -76,7 +76,7 @@ export function DesignProcess() {
             <div className="container mx-auto max-w-6xl relative z-10">
                 {/* Section header */}
                 <div className="flex items-center gap-3 mb-12">
-                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-white/80 text-sm font-semibold text-zinc-600 shadow-sm">
+                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-lg bg-white border border-white/80 text-sm font-semibold text-zinc-600 shadow-sm">
                         <PenLine strokeWidth={1.5} className="w-4 h-4 text-zinc-600" />
                         Design Process
                     </div>
@@ -87,7 +87,7 @@ export function DesignProcess() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.5 }}
-                    className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-12"
+                    className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-12"
                 >
                     How We Got There
                 </motion.h2>
@@ -117,12 +117,12 @@ export function DesignProcess() {
                             >
                                 <step.icon className="w-4 h-4" />
                             </div>
-                            <div className="text-[11px] font-bold text-zinc-600 mb-1 tracking-widest uppercase">
+                            <div className="text-xs font-semibold text-zinc-600 mb-1">
                                 {step.num}
                             </div>
                             <div
                                 className={cn(
-                                    "text-sm font-bold transition-colors duration-300",
+                                    "text-sm font-semibold transition-colors duration-300",
                                     activeStep === step.id ? "text-zinc-900" : "text-zinc-600"
                                 )}
                             >
@@ -140,14 +140,14 @@ export function DesignProcess() {
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: -8 }}
                         transition={{ duration: 0.3 }}
-                        className="rounded-[2rem] border border-zinc-200 bg-white p-8 md:p-8 shadow-[0_4px_20px_rgb(0,0,0,0.05)]"
+                        className="rounded-3xl border border-zinc-200 bg-white p-8 md:p-8 shadow-[0_4px_20px_rgb(0,0,0,0.05)]"
                     >
                         <div className="grid md:grid-cols-2 gap-8 items-start">
                             <div>
-                                <p className={cn("text-sm font-bold mb-2 uppercase tracking-widest", active.color)}>
+                                <p className={cn("text-sm font-semibold mb-2", active.color)}>
                                     Step {active.num} — {active.title}
                                 </p>
-                                <h3 className="text-2xl font-black tracking-tight text-zinc-900 mb-4">
+                                <h3 className="text-2xl font-medium text-zinc-900 mb-4">
                                     {active.tagline}
                                 </h3>
                                 <p className="text-zinc-600 leading-relaxed font-medium text-base">
@@ -160,7 +160,7 @@ export function DesignProcess() {
                                     <span
                                         key={tag}
                                         className={cn(
-                                            "px-4 py-2 rounded-full border text-sm font-semibold",
+                                            "px-4 py-2 rounded-lg border text-sm font-semibold",
                                             active.bg,
                                             active.border,
                                             active.color

@@ -59,14 +59,14 @@ export function LiveTransaction() {
                 style={{ backgroundImage: 'radial-gradient(#fff 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
 
             <div className="container mx-auto max-w-6xl relative z-10">
-                <div className="grid lg:grid-cols-2 gap-16 items-center">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                     {/* Left: Explanation */}
                     <div className="max-w-xl">
                         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-semibold mb-6">
                             <Cpu className="w-4 h-4" />
                             Technical Architecture in Action
                         </div>
-                        <h2 className="text-4xl md:text-5xl font-black tracking-tight mb-6">
+                        <h2 className="text-4xl md:text-5xl font-medium tracking-tight mb-6">
                             Zero-Trust by Design.
                         </h2>
                         <p className="text-zinc-500 text-lg leading-relaxed mb-10 font-medium">
@@ -78,7 +78,7 @@ export function LiveTransaction() {
                         {!isSimulating && !isComplete && (
                             <button
                                 onClick={handleStart}
-                                className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 rounded-xl font-bold transition-all shadow-[0_0_20px_rgba(37,99,235,0.3)] hover:shadow-[0_0_30px_rgba(37,99,235,0.5)] transform hover:-translate-y-0.5"
+                                className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 rounded-xl font-semibold transition-all shadow-[0_0_20px_rgba(37,99,235,0.3)] hover:shadow-[0_0_30px_rgba(37,99,235,0.5)] transform hover:-translate-y-0.5"
                             >
                                 <Terminal className="w-5 h-5" />
                                 Simulate Record Fetch
@@ -87,7 +87,7 @@ export function LiveTransaction() {
                         {isComplete && (
                             <button
                                 onClick={handleReset}
-                                className="inline-flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 text-zinc-300 px-6 py-3 rounded-xl font-bold transition-all"
+                                className="inline-flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 text-zinc-300 px-6 py-3 rounded-xl font-semibold transition-all"
                             >
                                 Run Simulation Again
                             </button>
@@ -113,7 +113,7 @@ export function LiveTransaction() {
                             {/* Terminal Body */}
                             <div className="p-6 overflow-y-auto flex-1 flex flex-col gap-3">
                                 <div className="text-zinc-500">
-                                    <span className="text-blue-400 font-bold">root@node-01</span>:<span className="text-emerald-400">~/medsecure-core</span>$ ./fetch-record.sh --patient_id=ABHA-9876
+                                    <span className="text-blue-400 font-semibold">root@node-01</span>:<span className="text-emerald-400">~/medsecure-core</span>$ ./fetch-record.sh --patient_id=ABHA-9876
                                 </div>
 
                                 {isSimulating && (
@@ -126,7 +126,7 @@ export function LiveTransaction() {
                                                         initial={{ opacity: 0, x: -10 }}
                                                         animate={{ opacity: 1, x: 0 }}
                                                         transition={{ duration: 0.2 }}
-                                                        className={`flex gap-3 leading-relaxed ${index === STEPS.length - 1 ? "text-emerald-400 font-bold" : "text-zinc-300"
+                                                        className={`flex gap-3 leading-relaxed ${index === STEPS.length - 1 ? "text-emerald-400 font-semibold" : "text-zinc-300"
                                                             }`}
                                                     >
                                                         <span className="text-zinc-600 select-none shrink-0">{`[${new Date().toISOString().split('T')[1].slice(0, 12)}]`}</span>
@@ -164,7 +164,7 @@ export function LiveTransaction() {
                                     className="absolute -right-6 top-1/4 bg-blue-900 border border-blue-700 p-4 rounded-xl shadow-2xl flex items-center gap-3 z-20"
                                 >
                                     <Database className="w-5 h-5 text-blue-300" />
-                                    <div className="text-blue-100 font-bold text-sm">Validating Ledger</div>
+                                    <div className="text-blue-100 font-semibold text-sm">Validating Ledger</div>
                                 </motion.div>
                             )}
 
@@ -176,7 +176,7 @@ export function LiveTransaction() {
                                     className="absolute -left-6 bottom-1/4 bg-purple-900 border border-purple-700 p-4 rounded-xl shadow-2xl flex items-center gap-3 z-20"
                                 >
                                     <Shield className="w-5 h-5 text-purple-300" />
-                                    <div className="text-purple-100 font-bold text-sm">IPFS Decryption</div>
+                                    <div className="text-purple-100 font-semibold text-sm">IPFS Decryption</div>
                                 </motion.div>
                             )}
 
@@ -187,7 +187,7 @@ export function LiveTransaction() {
                                     className="absolute -right-4 bottom-12 bg-emerald-900 border border-emerald-700 p-4 rounded-xl shadow-2xl flex items-center gap-3 z-20"
                                 >
                                     <FileCheck2 className="w-5 h-5 text-emerald-300" />
-                                    <div className="text-emerald-100 font-bold text-sm">Payload Ready</div>
+                                    <div className="text-emerald-100 font-semibold text-sm">Payload Ready</div>
                                 </motion.div>
                             )}
                         </AnimatePresence>

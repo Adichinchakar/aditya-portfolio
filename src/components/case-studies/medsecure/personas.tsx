@@ -88,10 +88,10 @@ export function Personas() {
                     viewport={{ once: true }}
                     className="mb-16"
                 >
-                    <p className="text-xs font-mono font-bold text-zinc-900 uppercase tracking-[0.2em] mb-4">
-                        02 — User Research
+                    <p className="text-xs font-mono font-semibold text-zinc-900 mb-4">
+                        02 — User research
                     </p>
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-6">
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-6">
                         Three Users. <span className="text-zinc-500">One System.</span>
                     </h2>
                     <p className="text-xl text-zinc-600 max-w-2xl leading-relaxed">
@@ -108,17 +108,17 @@ export function Personas() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.12 }}
-                            className={`rounded-[2rem] border ${persona.border} bg-white p-8 overflow-hidden relative flex flex-col`}
+                            className={`rounded-3xl border ${persona.border} bg-white p-8 overflow-hidden relative flex flex-col`}
                             aria-label={`Persona: ${persona.name}`}
                         >
                             {/* Top - Avatar + Name */}
                             <div className="flex items-center gap-4 mb-6">
-                                <div className={`w-14 h-14 rounded-2xl ${persona.avatarBg} flex items-center justify-center text-white text-xl font-black shadow-lg`}>
+                                <div className={`w-14 h-14 rounded-2xl ${persona.avatarBg} flex items-center justify-center text-white text-xl font-semibold shadow-lg`}>
                                     {persona.avatar}
                                 </div>
                                 <div>
-                                    <div className="font-black text-zinc-900 text-lg">{persona.name}</div>
-                                    <span className={`inline-flex px-2 py-0.5 rounded-full text-xs font-bold border ${persona.tagColor}`}>
+                                    <div className="font-semibold text-zinc-900 text-lg">{persona.name}</div>
+                                    <span className={`inline-flex px-2 py-0.5 rounded-full text-xs font-semibold border ${persona.tagColor}`}>
                                         {persona.tag}
                                     </span>
                                 </div>
@@ -137,17 +137,17 @@ export function Personas() {
 
                             {/* Goal */}
                             <div className="mb-5">
-                                <h3 className="text-xs font-mono font-bold uppercase tracking-widest text-zinc-500 mb-2">Goal</h3>
+                                <h3 className="text-xs font-mono font-medium text-zinc-500 mb-2">Goal</h3>
                                 <p className="text-sm text-zinc-700 leading-relaxed font-medium">{persona.goal}</p>
                             </div>
 
                             {/* Pain Points */}
                             <div className="mb-5 flex-1">
-                                <h3 className="text-xs font-mono font-bold uppercase tracking-widest text-zinc-500 mb-2">Pain Points</h3>
+                                <h3 className="text-xs font-mono font-medium text-zinc-500 mb-2">Pain points</h3>
                                 <ul className="space-y-2" role="list">
                                     {persona.painPoints.map((p, j) => (
                                         <li key={j} className="flex gap-2 items-start text-sm text-zinc-600">
-                                            <span className="text-zinc-500 font-bold shrink-0 mt-0.5">·</span>
+                                            <span className="text-zinc-500 font-semibold shrink-0 mt-0.5">·</span>
                                             <span>{p}</span>
                                         </li>
                                     ))}
@@ -156,7 +156,7 @@ export function Personas() {
 
                             {/* Design Implication */}
                             <div className="mb-6 p-4 rounded-2xl bg-white/60 border border-white/80">
-                                <h3 className="text-xs font-mono font-bold uppercase tracking-widest text-zinc-500 mb-1">Design Implication</h3>
+                                <h3 className="text-xs font-mono font-medium text-zinc-500 mb-1">Design implication</h3>
                                 <p className="text-sm text-zinc-700 font-semibold">{persona.designImplication}</p>
                             </div>
 

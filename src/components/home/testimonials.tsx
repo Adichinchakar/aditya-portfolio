@@ -55,7 +55,7 @@ export function Testimonials() {
                     initial={{ opacity: 0, y: 12 }}
                     animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
                     transition={{ duration: 0.5 }}
-                    className="text-xs font-mono font-medium uppercase tracking-[0.2em] text-zinc-500 mb-6"
+                    className="text-xs font-mono font-medium text-zinc-500 mb-6"
                 >
                     References
                 </motion.p>
@@ -63,7 +63,7 @@ export function Testimonials() {
                     initial={{ opacity: 0, y: 16 }}
                     animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
                     transition={{ duration: 0.5, delay: 0.08, ease: "easeOut" }}
-                    className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-zinc-900 leading-[1.05]"
+                    className="text-4xl md:text-5xl font-medium tracking-[-0.03em] text-zinc-900 leading-[1.05]"
                 >
                     What they say about the work.
                 </motion.h2>

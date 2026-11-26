@@ -27,25 +27,25 @@ const GITHUB_URL = "https://github.com/Adichinchakar/aulys-code-extension-showca
 
 function Hero() {
     return (
-        <section className="relative pt-32 pb-20 px-6 overflow-hidden bg-zinc-50">
+        <section className="relative pt-12 md:pt-20 pb-20 px-6 overflow-hidden bg-zinc-50">
 
             <div className="container mx-auto max-w-6xl relative z-10">
                 <Link
                     href="/work"
-                    className="inline-flex items-center gap-2 text-zinc-600 hover:text-zinc-900 mb-12 transition-colors group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2 rounded-md px-2 py-1 -ml-2"
+                    className="inline-flex items-center gap-2 text-zinc-600 hover:text-zinc-900 mb-12 transition-colors group rounded-md px-2 py-1 -ml-2"
                 >
                     <ArrowLeft strokeWidth={1.5} className="w-4 h-4 group-hover:-translate-x-1 transition-transform" aria-hidden="true" />
                     <span className="text-sm font-semibold tracking-wide">Back to Case Studies</span>
                 </Link>
 
-                <div className="grid lg:grid-cols-2 gap-16 items-center">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                     <motion.div
                         initial={{ opacity: 0, y: 24 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ type: "spring" as const, stiffness: 260, damping: 22 }}
                     >
                         <div
-                            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/10 border border-zinc-900/20 text-zinc-600 text-sm font-semibold mb-8"
+                            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-zinc-900/10 border border-zinc-900/20 text-zinc-600 text-sm font-semibold mb-8"
                             aria-label="Case study type: VS Code extension, real product, in beta"
                         >
                             <span className="relative flex h-2 w-2" aria-hidden="true">
@@ -55,9 +55,9 @@ function Hero() {
                             VS Code Extension · Solo Built · Live in Beta
                         </div>
 
-                        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tighter text-zinc-900 mb-6 leading-[1.05]">
+                        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium tracking-tighter text-zinc-900 mb-6 leading-[1.05]">
                             Aulys Code:<br />
-                            <span className="text-zinc-600 font-bold">
+                            <span className="text-zinc-600 font-semibold">
                                 Accessibility, As You Type.
                             </span>
                         </h1>
@@ -70,7 +70,7 @@ function Hero() {
                         </p>
 
                         <div className="flex flex-wrap items-center gap-3 mb-8">
-                            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-900 text-white text-xs font-bold tracking-wide">
+                            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-900 text-white text-xs font-semibold tracking-wide">
                                 Design Engineer · Founder · Solo Builder
                             </span>
                             <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-100 text-zinc-700 text-xs font-semibold">
@@ -82,7 +82,7 @@ function Hero() {
                             href={GITHUB_URL}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-900 hover:-translate-y-0.5 transition-all w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2"
+                            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-900 hover:-translate-y-0.5 transition-all w-fit"
                             aria-label="View Aulys Code on GitHub (opens in new tab)"
                         >
                             <Github strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" />
@@ -98,7 +98,7 @@ function Hero() {
                         className="relative"
                         aria-label="Editor preview showing an inline accessibility diagnostic"
                     >
-                        <div className="relative rounded-[1.5rem] border border-white/50 bg-zinc-900 overflow-hidden shadow-[0_20px_60px_rgb(0,0,0,0.18)]">
+                        <div className="relative rounded-3xl border border-white/50 bg-zinc-900 overflow-hidden shadow-[0_20px_60px_rgb(0,0,0,0.18)]">
                             <div className="flex items-center gap-2 px-4 py-3 border-b border-white/10 bg-zinc-900/80">
                                 <div className="flex gap-2" aria-hidden="true">
                                     <div className="w-3 h-3 rounded-full bg-zinc-300/60" />
@@ -118,17 +118,17 @@ function Hero() {
                                 <div className="text-zinc-500">)</div>
 
                                 <div className="mt-4 rounded-lg border border-zinc-900/30 bg-zinc-900/10 p-3">
-                                    <div className="text-[11px] font-bold uppercase tracking-widest text-zinc-500 mb-1">
+                                    <div className="text-xs font-semibold text-zinc-500 mb-1">
                                         WCAG 1.1.1 · Missing alt text
                                     </div>
                                     <div className="text-xs text-zinc-300 leading-relaxed">
                                         Images need an <span className="text-zinc-500">alt</span> attribute so screen readers can describe them.
                                     </div>
                                     <div className="mt-2 flex gap-2">
-                                        <span className="inline-flex items-center gap-1 rounded-md bg-zinc-900/20 border border-zinc-300/30 px-2 py-1 text-[11px] font-semibold text-zinc-200">
+                                        <span className="inline-flex items-center gap-1 rounded-md bg-zinc-900/20 border border-zinc-300/30 px-2 py-1 text-xs font-semibold text-zinc-200">
                                             <Wand2 strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" /> Quick Fix
                                         </span>
-                                        <span className="inline-flex items-center gap-1 rounded-md bg-white/5 border border-white/10 px-2 py-1 text-[11px] font-semibold text-zinc-300">
+                                        <span className="inline-flex items-center gap-1 rounded-md bg-white/5 border border-white/10 px-2 py-1 text-xs font-semibold text-zinc-300">
                                             <MessageSquare strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" /> Ask Aulys AI
                                         </span>
                                     </div>
@@ -165,10 +165,10 @@ function Section({
                     transition={{ duration: 0.5 }}
                 >
                     <div className="flex items-center gap-3 mb-4">
-                        <span className="font-mono text-xs font-bold text-zinc-600 tracking-widest">{index}</span>
-                        <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">{label}</span>
+                        <span className="font-mono text-xs font-semibold text-zinc-600 tracking-widest">{index}</span>
+                        <span className="text-xs font-semibold text-zinc-500">{label}</span>
                     </div>
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tighter text-zinc-900 mb-6 max-w-3xl">
+                    <h2 className="text-3xl md:text-4xl font-medium tracking-tighter text-zinc-900 mb-6 max-w-3xl">
                         {title}
                     </h2>
                     {children}
@@ -182,7 +182,7 @@ function Section({
 
 function Problem() {
     return (
-        <Section index="01" label="The Problem" title="Accessibility audits happen too late to matter.">
+        <Section index="01" label="The problem" title="Accessibility audits happen too late to matter.">
             <div className="grid md:grid-cols-2 gap-6 text-zinc-600 leading-relaxed font-medium">
                 <p>
                     The standard accessibility loop is broken by timing. A developer ships a feature, an
@@ -227,7 +227,7 @@ const FEATURES = [
 
 function Features() {
     return (
-        <Section index="02" label="What It Does" title="The signal, where the code is written.">
+        <Section index="02" label="What it does" title="The signal, where the code is written.">
             <div className="grid sm:grid-cols-2 gap-5">
                 {FEATURES.map((f) => (
                     <div
@@ -237,7 +237,7 @@ function Features() {
                         <div className="inline-flex p-2.5 rounded-xl bg-zinc-900/10 mb-4">
                             <f.icon className="w-5 h-5 text-zinc-600" aria-hidden="true" />
                         </div>
-                        <h3 className="text-lg font-bold text-zinc-900 mb-2 tracking-tight">{f.title}</h3>
+                        <h3 className="text-lg font-medium text-zinc-900 mb-2">{f.title}</h3>
                         <p className="text-sm text-zinc-600 leading-relaxed">{f.body}</p>
                     </div>
                 ))}
@@ -283,8 +283,8 @@ function Architecture() {
                         <div className="inline-flex p-2.5 rounded-xl bg-zinc-100 mb-4">
                             <l.icon className="w-5 h-5 text-zinc-700" aria-hidden="true" />
                         </div>
-                        <h3 className="text-base font-bold text-zinc-900 tracking-tight">{l.title}</h3>
-                        <div className="font-mono text-[11px] text-zinc-600 mb-3">{l.stack}</div>
+                        <h3 className="text-base font-medium text-zinc-900">{l.title}</h3>
+                        <div className="font-mono text-xs text-zinc-600 mb-3">{l.stack}</div>
                         <p className="text-sm text-zinc-600 leading-relaxed">{l.body}</p>
                     </div>
                 ))}
@@ -303,7 +303,7 @@ const PIPELINE = [
 
 function Ecosystem() {
     return (
-        <Section index="04" label="The Ecosystem" title="One engine, every stage you build.">
+        <Section index="04" label="The ecosystem" title="One engine, every stage you build.">
             <p className="text-zinc-600 leading-relaxed font-medium mb-8 max-w-3xl">
                 The VS Code extension was never the whole product — it&apos;s one surface of a shared
                 WCAG engine. The CLI now ships that same engine into CI (live on npm as{" "}
@@ -324,11 +324,11 @@ function Ecosystem() {
                             <div className="inline-flex p-2 rounded-lg bg-zinc-900/10">
                                 <p.icon className="w-4 h-4 text-zinc-600" aria-hidden="true" />
                             </div>
-                            <span className="font-mono text-[11px] font-bold uppercase tracking-widest text-zinc-600">
+                            <span className="font-mono text-xs font-semibold text-zinc-600">
                                 0{i + 1} · {p.stage}
                             </span>
                         </div>
-                        <h3 className="text-base font-bold text-zinc-900 tracking-tight">{p.surface}</h3>
+                        <h3 className="text-base font-medium text-zinc-900">{p.surface}</h3>
                         <p className="text-sm text-zinc-600 leading-relaxed mt-1">{p.note}</p>
                     </div>
                 ))}
@@ -357,7 +357,7 @@ function Quality() {
                 {QUALITY.map((q) => (
                     <div key={q.value} className="rounded-2xl border border-zinc-200 bg-white p-6">
                         <q.icon className="w-5 h-5 text-zinc-600 mb-3" aria-hidden="true" />
-                        <div className="text-xl font-black text-zinc-900 tracking-tight mb-1">{q.value}</div>
+                        <div className="text-xl font-semibold text-zinc-900 mb-1">{q.value}</div>
                         <p className="text-sm text-zinc-600 leading-relaxed">{q.label}</p>
                     </div>
                 ))}
@@ -389,7 +389,7 @@ function Reflection() {
                 href={GITHUB_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 mt-10 px-6 py-3 rounded-full bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-800 hover:-translate-y-0.5 transition-all w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2"
+                className="inline-flex items-center gap-2 mt-10 px-6 py-3 rounded-lg bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-800 hover:-translate-y-0.5 transition-all w-fit"
                 aria-label="Read the source on GitHub (opens in new tab)"
             >
                 <Github strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" />

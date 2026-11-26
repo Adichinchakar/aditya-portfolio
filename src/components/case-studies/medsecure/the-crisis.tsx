@@ -48,17 +48,17 @@ export function TheCrisis() {
                     viewport={{ once: true }}
                     className="mb-16"
                 >
-                    <p className="text-xs font-mono font-bold text-zinc-500 uppercase tracking-[0.2em] mb-4">
-                        01 — The Crisis
+                    <p className="text-xs font-mono font-semibold text-zinc-500 mb-4">
+                        01 — The crisis
                     </p>
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-6 max-w-2xl">
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-6 max-w-2xl">
                         India's Healthcare Data Is{" "}
                         <span className="text-zinc-500">Broken by Design.</span>
                     </h2>
                 </motion.div>
 
                 {/* Split Screen */}
-                <div className="grid lg:grid-cols-2 gap-8 mb-16">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
                     {/* Left — Problem Cards */}
                     <motion.div
                         initial={{ opacity: 0, x: -30 }}
@@ -68,8 +68,8 @@ export function TheCrisis() {
                     >
                         <div className="rounded-3xl bg-zinc-900 text-white p-8 relative overflow-hidden">
                             <div className="relative z-10">
-                                <h3 className="text-lg font-bold text-zinc-500 uppercase tracking-wide mb-2 text-sm">The Reality</h3>
-                                <p className="text-3xl font-black tracking-tighter leading-tight mb-4">
+                                <h3 className="text-lg font-medium text-zinc-500 mb-2 text-sm">The reality</h3>
+                                <p className="text-3xl font-semibold tracking-tighter leading-tight mb-4">
                                     A heart attack patient arrives at ER.
                                     <br />
                                     <span className="text-zinc-500">The doctor knows nothing about them.</span>
@@ -93,7 +93,7 @@ export function TheCrisis() {
                                     <problem.icon className={`w-5 h-5 ${problem.color}`} aria-hidden="true" />
                                 </div>
                                 <div>
-                                    <h3 className="font-bold text-zinc-900 mb-1">{problem.title}</h3>
+                                    <h3 className="font-medium text-zinc-900 mb-1">{problem.title}</h3>
                                     <p className="text-sm text-zinc-600 leading-relaxed">{problem.desc}</p>
                                 </div>
                             </motion.div>
@@ -111,7 +111,7 @@ export function TheCrisis() {
                         <div className="rounded-3xl bg-zinc-900 text-white p-8 text-center relative overflow-hidden">
                             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(239,68,68,0.08),transparent)]" aria-hidden="true" />
                             <div className="relative z-10">
-                                <div className="text-8xl font-black tracking-tighter mb-2">₹2.4L</div>
+                                <div className="text-8xl font-semibold tracking-tighter mb-2">₹2.4L</div>
                                 <div className="text-zinc-300 font-semibold text-lg mb-1">Crore Lost Annually</div>
                                 <div className="text-zinc-500 text-sm">to duplicate medical tests because records aren't shared between hospitals</div>
                             </div>
@@ -119,7 +119,7 @@ export function TheCrisis() {
 
                         {/* Consequence list */}
                         <div className="rounded-3xl bg-zinc-50 border border-zinc-100 p-8">
-                            <h3 className="font-black text-zinc-900 mb-6 text-lg">The Downstream Cost</h3>
+                            <h3 className="font-medium text-zinc-900 mb-6 text-lg">The Downstream Cost</h3>
                             <ul className="space-y-5" role="list">
                                 {CONSEQUENCES.map((c, i) => (
                                     <li key={i} className="flex gap-3 items-start">
@@ -143,12 +143,12 @@ export function TheCrisis() {
                 </div>
 
                 {/* The Insight Pivot */}
-                <div className="mt-8 bg-zinc-900 p-8 md:p-8 rounded-[2rem] border border-zinc-800 shadow-xl relative overflow-hidden">
+                <div className="mt-8 bg-zinc-900 p-8 md:p-8 rounded-3xl border border-zinc-800 shadow-xl relative overflow-hidden">
                     
                     <div className="flex flex-col md:flex-row gap-8 items-start relative z-10">
                         <div className="flex-1">
-                            <p className="text-xs font-bold text-zinc-500 uppercase tracking-widest mb-4">The Surface Problem</p>
-                            <h3 className="text-xl font-bold text-white mb-3">"We need a better EHR system for hospitals."</h3>
+                            <p className="text-xs font-semibold text-zinc-500 mb-4">The surface problem</p>
+                            <h3 className="text-xl font-medium text-white mb-3">"We need a better EHR system for hospitals."</h3>
                             <p className="text-zinc-500 leading-relaxed text-sm">
                                 The immediate instinct in digital health is to build another, better Electronic Health Record (EHR) system and convince hospitals to switch to it. But asking thousands of fragmented, competing hospitals to abandon their legacy systems and agree on a single standard is a losing battle.
                             </p>
@@ -169,9 +169,9 @@ export function TheCrisis() {
                         <div className="flex-1 bg-zinc-900/5 p-6 rounded-2xl border border-zinc-900/20">
                             <div className="flex items-center gap-3 mb-4">
                                 <Lightbulb strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-500" />
-                                <p className="text-xs font-bold text-zinc-500 uppercase tracking-widest">The Deep Insight</p>
+                                <p className="text-xs font-semibold text-zinc-500">The deep insight</p>
                             </div>
-                            <h3 className="text-xl font-bold text-white mb-3">Decentralize the record. Empower the patient.</h3>
+                            <h3 className="text-xl font-medium text-white mb-3">Decentralize the record. Empower the patient.</h3>
                             <p className="text-zinc-300 leading-relaxed text-sm">
                                 We realized the patient is the only entity present at every single medical event. Instead of forcing hospitals to integrate with each other, we give the patient a digital vault. <em>The patient</em> becomes the interoperability layer. MedSecure doesn't replace hospital systems; it bridges them through the user.
                             </p>

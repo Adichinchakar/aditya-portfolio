@@ -47,7 +47,7 @@ export function ComponentPlayground() {
                         initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-bold uppercase tracking-widest mb-6"
+                        className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-semibold uppercase tracking-widest mb-6"
                     >
                         <Maximize2 className="w-3.5 h-3.5" />
                         Interactive Playground
@@ -57,7 +57,7 @@ export function ComponentPlayground() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.05 }}
-                        className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4"
+                        className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-4"
                     >
                         Tweak the knobs.<br />
                         <span className="">
@@ -87,7 +87,7 @@ export function ComponentPlayground() {
 
                         {/* Theme */}
                         <div>
-                            <label className="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-3 block">
+                            <label className="text-xs font-semibold uppercase tracking-widest text-zinc-500 mb-3 block">
                                 Theme <span className="font-mono text-zinc-500 normal-case tracking-normal">--color-scheme</span>
                             </label>
                             <div className="flex gap-2 p-1 bg-white border border-zinc-200 rounded-xl">
@@ -111,7 +111,7 @@ export function ComponentPlayground() {
 
                         {/* Density */}
                         <div>
-                            <label className="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-3 block">
+                            <label className="text-xs font-semibold uppercase tracking-widest text-zinc-500 mb-3 block">
                                 Density <span className="font-mono text-zinc-500 normal-case tracking-normal">--space-scale</span>
                             </label>
                             <div className="flex gap-2 p-1 bg-white border border-zinc-200 rounded-xl">
@@ -133,7 +133,7 @@ export function ComponentPlayground() {
 
                         {/* Radius */}
                         <div>
-                            <label className="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-3 block">
+                            <label className="text-xs font-semibold uppercase tracking-widest text-zinc-500 mb-3 block">
                                 Border Radius <span className="font-mono text-zinc-500 normal-case tracking-normal">--radius</span>
                             </label>
                             <div className="grid grid-cols-4 gap-2">
@@ -154,7 +154,7 @@ export function ComponentPlayground() {
 
                         {/* Token readout */}
                         <div className="pt-2 border-t border-zinc-200">
-                            <div className="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-3">Active Token Set</div>
+                            <div className="text-xs font-semibold uppercase tracking-widest text-zinc-500 mb-3">Active Token Set</div>
                             <div className="space-y-2 font-mono text-xs">
                                 <div className="flex justify-between">
                                     <span className="text-zinc-500">color-scheme:</span>
@@ -196,7 +196,7 @@ export function ComponentPlayground() {
                                         <div className={`w-7 h-7 bg-purple-600 flex items-center justify-center ${radiusMap[radius]}`}>
                                             <Zap className="w-4 h-4 text-white" />
                                         </div>
-                                        <span className={`text-sm font-bold ${textPrimary}`}>Simplifai</span>
+                                        <span className={`text-sm font-semibold ${textPrimary}`}>Simplifai</span>
                                     </div>
                                     <div className="flex items-center gap-3">
                                         <Search className={`w-4 h-4 ${iconColor}`} />
@@ -218,8 +218,8 @@ export function ComponentPlayground() {
                                                 key={stat.label}
                                                 className={`${surfaceAlt} border ${border} ${radiusMap[radius]} ${isCompact ? "p-3" : "p-4"} text-center`}
                                             >
-                                                <div className={`text-base font-black ${textPrimary}`}>{stat.value}</div>
-                                                <div className={`text-[10px] ${textSecondary}`}>{stat.label}</div>
+                                                <div className={`text-base font-semibold ${textPrimary}`}>{stat.value}</div>
+                                                <div className={`text-[11px] ${textSecondary}`}>{stat.label}</div>
                                             </div>
                                         ))}
                                     </div>
@@ -227,7 +227,7 @@ export function ComponentPlayground() {
                                     {/* Card */}
                                     <div className={`${surfaceAlt} border ${border} ${radiusCardMap[radius]} ${isCompact ? "p-3" : "p-4"}`}>
                                         <div className="flex items-center justify-between mb-3">
-                                            <span className={`text-sm font-bold ${textPrimary}`}>Recent Flows</span>
+                                            <span className={`text-sm font-semibold ${textPrimary}`}>Recent Flows</span>
                                             <MoreVertical className={`w-4 h-4 ${iconColor}`} />
                                         </div>
                                         <div className={`space-y-${isCompact ? "2" : "3"}`}>
@@ -242,7 +242,7 @@ export function ComponentPlayground() {
                                                             <div className="h-full bg-purple-500 rounded-full" style={{ width: `${row.pct}%` }} />
                                                         </div>
                                                     </div>
-                                                    <span className={`text-[10px] font-bold px-2 py-0.5 ${radiusMap[radius]} ${row.status === "Active"
+                                                    <span className={`text-[11px] font-semibold px-2 py-0.5 ${radiusMap[radius]} ${row.status === "Active"
                                                         ? isDark ? "bg-emerald-900/30 text-emerald-400 border border-emerald-800" : "bg-emerald-50 text-emerald-700 border border-emerald-200"
                                                         : isDark ? "bg-zinc-800 text-zinc-500 border border-zinc-700" : "bg-zinc-100 text-zinc-500 border border-zinc-200"
                                                         }`}>{row.status}</span>
@@ -253,7 +253,7 @@ export function ComponentPlayground() {
 
                                     {/* Button row */}
                                     <div className="flex gap-3">
-                                        <button className={`flex-1 ${isCompact ? "py-2" : "py-2.5"} text-sm font-bold bg-purple-600 hover:bg-purple-700 text-white transition-colors ${radiusMap[radius]}`}>
+                                        <button className={`flex-1 ${isCompact ? "py-2" : "py-2.5"} text-sm font-semibold bg-purple-600 hover:bg-purple-700 text-white transition-colors ${radiusMap[radius]}`}>
                                             New Flow
                                         </button>
                                         <button className={`flex-1 ${isCompact ? "py-2" : "py-2.5"} text-sm font-semibold border ${border} ${textPrimary} transition-colors ${radiusMap[radius]} ${isDark ? "hover:bg-zinc-700" : "hover:bg-zinc-50"}`}>

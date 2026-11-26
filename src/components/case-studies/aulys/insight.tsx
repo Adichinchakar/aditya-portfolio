@@ -23,10 +23,10 @@ export function TheInsight() {
                     viewport={{ once: true }}
                     className="mb-12"
                 >
-                    <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">
-                        02 — The Insight
+                    <p className="text-xs font-mono font-semibold text-zinc-600 mb-4">
+                        02 — The insight
                     </p>
-                    <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-6">
+                    <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
                         Every Fix Meant Leaving Figma{" "}
                         <span className="text-zinc-600">Seven Times.</span>
                     </h2>
@@ -46,7 +46,7 @@ export function TheInsight() {
                     className="relative pl-6 border-l-4 border-zinc-900 mb-16"
                 >
                     <MessageSquareQuote strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-500 mb-3" />
-                    <blockquote className="text-2xl font-bold text-zinc-800 leading-snug max-w-2xl mb-3">
+                    <blockquote className="text-2xl font-semibold text-zinc-800 leading-snug max-w-2xl mb-3">
                         &ldquo;I check contrast in a separate tool, copy values back to Figma, and still miss things — it breaks my flow completely.&rdquo;
                     </blockquote>
                     <p className="text-sm text-zinc-600 font-semibold">— Recurring sentiment from early user conversations</p>
@@ -60,7 +60,7 @@ export function TheInsight() {
                     className="mb-16"
                 >
                     <div className="flex flex-wrap items-baseline justify-between gap-2 mb-6">
-                        <h3 className="text-lg font-bold text-zinc-900">The friction map I drew from those conversations</h3>
+                        <h3 className="text-lg font-medium text-zinc-900">The friction map I drew from those conversations</h3>
                         <p className="text-sm font-semibold text-zinc-600">7 steps · 3 tool-switches · every switch a dropout point</p>
                     </div>
 
@@ -71,11 +71,11 @@ export function TheInsight() {
                                 className={`relative p-4 rounded-2xl border ${item.switchPoint ? "bg-zinc-100 border-zinc-200" : "bg-white border-zinc-200"}`}
                             >
                                 <div className="flex items-center justify-between mb-2">
-                                    <span className={`text-[10px] font-mono font-bold ${item.switchPoint ? "text-zinc-600" : "text-zinc-500"}`}>
+                                    <span className={`text-xs font-mono font-semibold ${item.switchPoint ? "text-zinc-600" : "text-zinc-500"}`}>
                                         {String(i + 1).padStart(2, "0")}
                                     </span>
                                     {item.switchPoint && (
-                                        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-zinc-600 uppercase tracking-wider">
+                                        <span className="inline-flex items-center gap-1 text-xs font-semibold text-zinc-600">
                                             <ExternalLink strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" /> switch
                                         </span>
                                     )}
@@ -98,17 +98,17 @@ export function TheInsight() {
                 <div className="grid md:grid-cols-3 gap-4">
                     {[
                         {
-                            label: "Key Decision",
+                            label: "Key decision",
                             title: "Plugin-first, not a standalone app",
                             desc: "Embedding the scanner in Figma eliminated context switching — the #1 reason designers ignore accessibility tools."
                         },
                         {
-                            label: "Key Decision",
+                            label: "Key decision",
                             title: "Fix suggestions, not just reports",
                             desc: "Surfacing a problem without a fix creates frustration. Aulys provides AI-powered one-click remediation — but every suggestion is validated against the Polychrom contrast math before it surfaces, so the fix is provably WCAG-compliant, not an LLM guess."
                         },
                         {
-                            label: "Key Trade-off",
+                            label: "Key trade-off",
                             title: "Figma only, not multi-tool",
                             desc: "I deliberately scoped to Figma for v1 to achieve depth over breadth — full WCAG 2.2 coverage for one platform beats shallow coverage across many."
                         }
@@ -119,13 +119,13 @@ export function TheInsight() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.1 }}
-                            className="p-6 rounded-[1.5rem] bg-white border border-zinc-200 hover:border-zinc-200 hover:shadow-md transition-all"
+                            className="p-6 rounded-3xl bg-white border border-zinc-200 hover:border-zinc-200 hover:shadow-md transition-all"
                         >
                             <div className="flex items-center gap-2 mb-3">
                                 <Lightbulb strokeWidth={1.5} className="w-4 h-4 text-zinc-600" />
-                                <span className="text-xs font-bold text-zinc-600 uppercase tracking-widest">{item.label}</span>
+                                <span className="text-xs font-semibold text-zinc-600">{item.label}</span>
                             </div>
-                            <h3 className="text-base font-bold text-zinc-900 mb-2">{item.title}</h3>
+                            <h3 className="text-base font-medium text-zinc-900 mb-2">{item.title}</h3>
                             <p className="text-sm text-zinc-700 leading-relaxed">{item.desc}</p>
                         </motion.div>
                     ))}

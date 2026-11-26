@@ -36,10 +36,10 @@ export function ProblemContext() {
                     viewport={{ once: true }}
                     className="mb-12"
                 >
-                    <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">
-                        01 — Before State
+                    <p className="text-xs font-mono font-semibold text-zinc-600 mb-4">
+                        01 — Before state
                     </p>
-                    <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-6">
+                    <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
                         Five Teams, Five Different Buttons.
                     </h2>
                     <p className="text-xl text-zinc-700 leading-relaxed max-w-2xl">
@@ -61,9 +61,9 @@ export function ProblemContext() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.08 }}
-                            className="p-6 rounded-[1.5rem] bg-zinc-50 border border-zinc-100 text-center"
+                            className="p-6 rounded-3xl bg-zinc-50 border border-zinc-100 text-center"
                         >
-                            <p className="text-3xl font-black text-zinc-900 mb-1">{stat.value}</p>
+                            <p className="text-3xl font-semibold text-zinc-900 mb-1 tabular-nums">{stat.value}</p>
                             <p className="text-xs text-zinc-500 leading-snug">{stat.label}</p>
                         </motion.div>
                     ))}
@@ -75,11 +75,11 @@ export function ProblemContext() {
                         initial={{ opacity: 0, x: -20 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
-                        className="p-8 rounded-[2rem] bg-zinc-100/60 border border-zinc-200"
+                        className="p-8 rounded-3xl bg-zinc-100/60 border border-zinc-200"
                     >
                         <div className="flex items-center gap-3 mb-6">
                             <AlertTriangle strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
-                            <span className="text-sm font-bold text-zinc-600 uppercase tracking-widest">Before</span>
+                            <span className="text-sm font-semibold text-zinc-600">Before</span>
                         </div>
                         <ul className="space-y-3">
                             {beforePains.map((pain, i) => (
@@ -95,11 +95,11 @@ export function ProblemContext() {
                         initial={{ opacity: 0, x: 20 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
-                        className="p-8 rounded-[2rem] bg-zinc-100/60 border border-zinc-200"
+                        className="p-8 rounded-3xl bg-zinc-100/60 border border-zinc-200"
                     >
                         <div className="flex items-center gap-3 mb-6">
                             <CheckCircle strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
-                            <span className="text-sm font-bold text-zinc-600 uppercase tracking-widest">After</span>
+                            <span className="text-sm font-semibold text-zinc-600">After</span>
                         </div>
                         <ul className="space-y-3">
                             {afterGains.map((gain, i) => (

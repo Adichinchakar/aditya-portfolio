@@ -23,7 +23,7 @@ const glanceCards = [
         iconColor: "text-zinc-600",
         spotlight: "rgba(168, 85, 247, 0.10)",
         hoverBorder: "hover:border-zinc-300/50",
-        label: "My Role",
+        label: "My role",
         content: (
             <p className="text-lg font-semibold text-zinc-900 leading-snug">
                 Product Design & UX Lead — driving research, IA, interaction design, and usability testing to shape product strategy.
@@ -37,7 +37,7 @@ const glanceCards = [
         iconColor: "text-zinc-600",
         spotlight: "rgba(59, 130, 246, 0.10)",
         hoverBorder: "hover:border-zinc-300/50",
-        label: "Timeline & Scope",
+        label: "Timeline & scope",
         content: (
             <>
                 <p className="text-lg font-semibold text-zinc-900">2 Years</p>
@@ -58,7 +58,7 @@ const glanceCards = [
                 {["Figma", "Framer", "Maze (usability tests)", "Miro"].map((tool) => (
                     <span
                         key={tool}
-                        className="px-3 py-1.5 rounded-full bg-white/70 border border-zinc-200 text-xs font-semibold text-zinc-700 shadow-sm"
+                        className="px-3 py-1.5 rounded-lg bg-white/70 border border-zinc-200 text-xs font-semibold text-zinc-700 shadow-sm"
                     >
                         {tool}
                     </span>
@@ -123,8 +123,8 @@ export default function SimplifaiPage() {
                         viewport={{ once: true }}
                         className="mb-12"
                     >
-                        <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">03 — Design Leadership</p>
-                        <h2 className="text-4xl font-black tracking-tighter text-zinc-900 mb-6">Beyond the Screen</h2>
+                        <p className="text-xs font-mono font-semibold text-zinc-600 mb-4">03 — Design leadership</p>
+                        <h2 className="text-4xl font-medium tracking-tighter text-zinc-900 mb-6">Beyond the Screen</h2>
                         <p className="text-lg text-zinc-600 max-w-2xl">
                             As the only senior designer on the product team, I owned the design function end-to-end — not just the pixels.
                         </p>
@@ -166,10 +166,10 @@ export default function SimplifaiPage() {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                className="rounded-[1.5rem] border border-zinc-200 bg-zinc-50/50 p-8"
+                                className="rounded-3xl border border-zinc-200 bg-zinc-50/50 p-8"
                             >
-                                <div className={`text-xs font-black mb-4 ${item.color} uppercase tracking-widest`}>{item.num}</div>
-                                <h3 className="text-lg font-bold text-zinc-900 mb-3">{item.heading}</h3>
+                                <div className={`text-xs font-semibold mb-4 ${item.color}`}>{item.num}</div>
+                                <h3 className="text-lg font-medium text-zinc-900 mb-3">{item.heading}</h3>
                                 <p className="text-zinc-600 leading-relaxed text-sm">{item.body}</p>
                             </motion.div>
                         ))}
@@ -198,8 +198,8 @@ export default function SimplifaiPage() {
                         viewport={{ once: true }}
                         className="mb-12"
                     >
-                        <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">Reflections</p>
-                        <h2 className="text-4xl font-black tracking-tighter text-zinc-900">What Failed & What I'd Change</h2>
+                        <p className="text-xs font-mono font-semibold text-zinc-600 mb-4">Reflections</p>
+                        <h2 className="text-4xl font-medium tracking-tighter text-zinc-900">What Failed & What I'd Change</h2>
                     </motion.div>
 
                     <div className="space-y-6">
@@ -207,14 +207,14 @@ export default function SimplifaiPage() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="rounded-[1.5rem] border border-zinc-200 bg-zinc-50/50 p-8"
+                            className="rounded-3xl border border-zinc-200 bg-zinc-50/50 p-8"
                         >
                             <div className="flex items-start gap-4">
                                 <div className="w-10 h-10 rounded-2xl flex items-center justify-center shrink-0 bg-zinc-900/10">
                                     <AlertTriangle strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                                 </div>
                                 <div>
-                                    <h3 className="text-lg font-bold text-zinc-900 mb-3">What didn&apos;t work: the canvas-first architecture</h3>
+                                    <h3 className="text-lg font-medium text-zinc-900 mb-3">What didn&apos;t work: the canvas-first architecture</h3>
                                     <p className="text-zinc-600 leading-relaxed">
                                         V1 of the Flow Builder used an infinite canvas with free-form node placement — inspired by tools like FigJam. In usability testing, non-technical users found spatial freedom paralyzing: &ldquo;Where do I even start?&rdquo; We scrapped the canvas in sprint 4 and replaced it with a linear step-builder with smart defaults. Adoption in that cohort jumped 28% within 3 weeks of the switch.
                                     </p>
@@ -227,14 +227,14 @@ export default function SimplifaiPage() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.1 }}
-                            className="rounded-[1.5rem] border border-zinc-200 bg-zinc-50/50 p-8"
+                            className="rounded-3xl border border-zinc-200 bg-zinc-50/50 p-8"
                         >
                             <div className="flex items-start gap-4">
                                 <div className="w-10 h-10 rounded-2xl flex items-center justify-center shrink-0 bg-zinc-900/10">
                                     <Lightbulb strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                                 </div>
                                 <div>
-                                    <h3 className="text-lg font-bold text-zinc-900 mb-3">If I started over: involve engineers earlier in IA decisions</h3>
+                                    <h3 className="text-lg font-medium text-zinc-900 mb-3">If I started over: involve engineers earlier in IA decisions</h3>
                                     <p className="text-zinc-600 leading-relaxed">
                                         The information architecture for conditional branching (if/else logic in workflows) was designed entirely by me before any engineering input. When we handed it off, the nested-condition model required a significant backend refactor. I&apos;d run a technical feasibility session with the eng lead before finalising the IA for any logic-heavy feature. It would have saved 2 weeks of back-and-forth.
                                     </p>

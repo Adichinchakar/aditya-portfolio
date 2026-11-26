@@ -91,15 +91,15 @@ function ExperienceListCard({ exp }: { exp: typeof experiences[0] }) {
                     <span className="font-mono text-sm font-medium tracking-widest text-zinc-500">
                         {exp.index}
                     </span>
-                    <span className="font-mono text-xs font-medium uppercase tracking-[0.15em] text-zinc-500">
+                    <span className="font-mono text-xs font-medium text-zinc-500">
                         {exp.period}
                     </span>
                 </div>
 
-                <h3 className="text-2xl font-bold tracking-tight text-zinc-900 mb-1">
+                <h3 className="text-2xl font-medium text-zinc-900 mb-1">
                     {exp.company}
                 </h3>
-                <p className="text-zinc-500 text-sm font-medium uppercase tracking-[0.15em]">
+                <p className="text-zinc-500 text-sm font-medium">
                     {exp.role}
                 </p>
             </div>
@@ -111,7 +111,7 @@ function ExperienceListCard({ exp }: { exp: typeof experiences[0] }) {
             {/* Right Column: Impact & Description */}
             <div className="md:w-2/3 flex flex-col justify-center">
                 <div className="flex flex-col gap-1 mb-5">
-                    <span className="text-xl md:text-2xl font-bold text-zinc-900 tracking-tight">
+                    <span className="text-xl md:text-2xl font-semibold text-zinc-900">
                         {exp.metric}
                     </span>
                     <span className="text-zinc-500 text-sm font-medium">
@@ -126,19 +126,19 @@ function ExperienceListCard({ exp }: { exp: typeof experiences[0] }) {
                 {/* Metadata rows — scope, team, trade-off, partners */}
                 <div className="flex flex-col gap-2.5 mt-5 pt-5 border-t border-zinc-100">
                     <div className="flex items-start gap-3">
-                        <span className="text-xs font-semibold uppercase tracking-wider w-24 shrink-0 text-zinc-500 pt-0.5">Scope</span>
+                        <span className="text-xs font-semibold w-24 shrink-0 text-zinc-500 pt-0.5">Scope</span>
                         <span className="text-sm font-medium text-zinc-600 leading-snug">{exp.scope}</span>
                     </div>
                     <div className="flex items-start gap-3">
-                        <span className="text-xs font-semibold uppercase tracking-wider w-24 shrink-0 text-zinc-500 pt-0.5">Team</span>
+                        <span className="text-xs font-semibold w-24 shrink-0 text-zinc-500 pt-0.5">Team</span>
                         <span className="text-sm font-medium text-zinc-600 leading-snug">{exp.teamSize}</span>
                     </div>
                     <div className="flex items-start gap-3">
-                        <span className="text-xs font-semibold uppercase tracking-wider w-24 shrink-0 text-zinc-500 pt-0.5">Hardest call</span>
+                        <span className="text-xs font-semibold w-24 shrink-0 text-zinc-500 pt-0.5">Hardest call</span>
                         <span className="text-sm font-medium text-zinc-600 leading-snug">{exp.tradeoff}</span>
                     </div>
                     <div className="flex items-start gap-3">
-                        <span className="text-xs font-semibold uppercase tracking-wider w-24 shrink-0 text-zinc-500 pt-0.5">Partners</span>
+                        <span className="text-xs font-semibold w-24 shrink-0 text-zinc-500 pt-0.5">Partners</span>
                         <span className="text-sm font-medium text-zinc-600 leading-snug">{exp.crossFunctional}</span>
                     </div>
                 </div>
@@ -162,7 +162,7 @@ export function ExperienceGrid() {
                     initial={{ opacity: 0, y: 12 }}
                     animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
                     transition={{ duration: 0.5 }}
-                    className="text-xs font-mono font-medium uppercase tracking-[0.2em] text-zinc-500 mb-6"
+                    className="text-xs font-mono font-medium text-zinc-500 mb-6"
                 >
                     Experience
                 </motion.p>
@@ -170,7 +170,7 @@ export function ExperienceGrid() {
                     initial={{ opacity: 0, y: 16 }}
                     animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
                     transition={{ duration: 0.5, delay: 0.08, ease: "easeOut" }}
-                    className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-zinc-900 leading-[1.05]"
+                    className="text-4xl md:text-5xl font-medium tracking-[-0.03em] text-zinc-900 leading-[1.05]"
                 >
                     Owning surfaces end-to-end.
                 </motion.h2>

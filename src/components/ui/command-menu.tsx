@@ -78,11 +78,11 @@ export function CommandMenu() {
                             <div className="flex items-center border-b border-zinc-200/50 px-3">
                                 <Command.Input 
                                     placeholder="Type a command or search..." 
-                                    className="w-full px-2 py-4 text-base outline-none placeholder:text-zinc-400 bg-transparent text-zinc-800"
+                                    className="w-full px-2 py-4 text-base placeholder:text-zinc-500 bg-transparent text-zinc-800 rounded-lg focus-inset"
                                     autoFocus
                                 />
-                                <kbd className="hidden sm:inline-flex items-center gap-1 px-2 py-1 text-[10px] font-medium text-zinc-500 bg-zinc-100 rounded border border-zinc-200/60 font-sans pointer-events-none select-none h-6">
-                                    ESC
+                                <kbd className="hidden sm:inline-flex items-center justify-center h-6 min-w-6 px-1.5 rounded border border-b-2 border-zinc-300 bg-white font-mono text-xs text-zinc-600 pointer-events-none select-none">
+                                    Esc
                                 </kbd>
                             </div>
                             
@@ -198,13 +198,13 @@ export function CommandMenu() {
                                 </Command.Group>
                             </Command.List>
                             <div className="px-4 py-3 bg-zinc-50/50 border-t border-zinc-200/50 flex items-center justify-between">
-                                <span className="text-[10px] font-medium text-zinc-500 flex items-center gap-1.5">
-                                    <kbd className="px-1.5 py-0.5 rounded border border-zinc-200 bg-white font-sans shadow-sm">↑</kbd>
-                                    <kbd className="px-1.5 py-0.5 rounded border border-zinc-200 bg-white font-sans shadow-sm">↓</kbd>
+                                <span className="text-xs font-medium text-zinc-500 flex items-center gap-1.5">
+                                    <kbd className="inline-flex items-center justify-center h-6 min-w-6 px-1.5 rounded border border-b-2 border-zinc-300 bg-white font-mono text-xs text-zinc-600">↑</kbd>
+                                    <kbd className="inline-flex items-center justify-center h-6 min-w-6 px-1.5 rounded border border-b-2 border-zinc-300 bg-white font-mono text-xs text-zinc-600">↓</kbd>
                                     to navigate
                                 </span>
-                                <span className="text-[10px] font-medium text-zinc-500 flex items-center gap-1.5">
-                                    <kbd className="px-1.5 py-0.5 rounded border border-zinc-200 bg-white font-sans shadow-sm">↵</kbd>
+                                <span className="text-xs font-medium text-zinc-500 flex items-center gap-1.5">
+                                    <kbd className="inline-flex items-center justify-center h-6 min-w-6 px-1.5 rounded border border-b-2 border-zinc-300 bg-white font-mono text-xs text-zinc-600">↵</kbd>
                                     to select
                                 </span>
                             </div>

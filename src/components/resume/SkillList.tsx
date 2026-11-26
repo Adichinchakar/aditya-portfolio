@@ -16,12 +16,12 @@ export function SkillList({ category, items, index }: SkillListProps) {
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.4, delay: index * 0.1, ease: "easeOut" }}
         >
-            <p className="text-xs font-semibold uppercase tracking-widest text-zinc-500 mb-3">{category}</p>
+            <p className="text-xs font-semibold text-zinc-500 mb-3">{category}</p>
             <div className="flex flex-wrap gap-2">
                 {items.map((skill) => (
                     <span
                         key={skill}
-                        className="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-medium bg-zinc-100 text-zinc-700 hover:bg-zinc-200 transition-colors duration-150 border border-zinc-200"
+                        className="inline-flex items-center px-3 py-1.5 rounded-lg text-xs font-medium bg-zinc-100 text-zinc-700 hover:bg-zinc-200 transition-colors duration-150 border border-zinc-200"
                     >
                         {skill}
                     </span>

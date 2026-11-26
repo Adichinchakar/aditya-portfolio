@@ -8,12 +8,12 @@ export const metadata: Metadata = {
 
 export default function CompatibilityPage() {
   return (
-    <main className="min-h-screen pt-32 pb-24 px-6 md:px-12 bg-background flex flex-col items-center selection:bg-zinc-100">
+    <main className="min-h-screen pt-12 md:pt-20 pb-24 px-6 md:px-12 bg-background flex flex-col items-center selection:bg-zinc-100">
       <div className="max-w-4xl w-full flex flex-col gap-16">
         
         {/* Header Section */}
         <header className="flex flex-col items-center text-center gap-6">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-zinc-100 border border-zinc-200/60 text-xs font-semibold text-zinc-600">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-zinc-100 border border-zinc-200/60 text-xs font-semibold text-zinc-600">
             <span aria-label="Currently active" className="relative flex h-2 w-2">
               <span aria-hidden="true" className="animate-ping absolute inline-flex h-full w-full rounded-full bg-zinc-300 opacity-75" />
               <span aria-hidden="true" className="relative inline-flex rounded-full h-2 w-2 bg-zinc-900" />
@@ -21,7 +21,7 @@ export default function CompatibilityPage() {
             Live AI Experiment
           </div>
           
-          <h1 className="text-4xl md:text-5xl font-black tracking-tight text-zinc-900">
+          <h1 className="text-4xl md:text-5xl font-medium tracking-tight text-zinc-900">
             Evaluate My Profile
           </h1>
           

@@ -78,12 +78,12 @@ export function CaseStudyTldr({
                     transition={{ duration: 0.5 }}
                     onMouseMove={handleMouseMove}
                     className={cn(
-                        "group relative overflow-hidden rounded-[2rem] border p-8 sm:p-10 transition-all duration-500",
+                        "group relative overflow-hidden rounded-3xl border p-8 sm:p-10 transition-all duration-500",
                         t.card
                     )}
                 >
                     <motion.div
-                        className="pointer-events-none absolute -inset-px rounded-[2rem] opacity-0 transition duration-500 group-hover:opacity-100"
+                        className="pointer-events-none absolute -inset-px rounded-3xl opacity-0 transition duration-500 group-hover:opacity-100"
                         style={{
                             background: useMotionTemplate`radial-gradient(500px circle at ${mouseX}px ${mouseY}px, ${spotlight}, transparent 80%)`,
                         }}
@@ -91,12 +91,12 @@ export function CaseStudyTldr({
 
                     <div className="relative z-10">
                         <div className="flex flex-wrap items-center gap-3">
-                            <span className={cn("text-xs font-mono font-bold uppercase tracking-[0.2em]", t.label)}>
+                            <span className={cn("text-xs font-mono font-semibold", t.label)}>
                                 The short version
                             </span>
                             {badge && (
                                 <span className={cn(
-                                    "px-2 py-0.5 rounded-full border text-[11px] font-bold uppercase tracking-wider",
+                                    "px-2 py-0.5 rounded-full border text-xs font-semibold",
                                     dark
                                         ? "border-zinc-300/40 bg-zinc-300/10 text-zinc-500"
                                         : "border-zinc-300 bg-zinc-100 text-zinc-900"
@@ -113,7 +113,7 @@ export function CaseStudyTldr({
                         <div className={cn("mt-8 grid grid-cols-1 sm:grid-cols-3 gap-6 border-t pt-8", t.divider)}>
                             {stats.map((stat) => (
                                 <div key={stat.label}>
-                                    <div className={cn("text-3xl font-bold tracking-tight", t.accent)}>
+                                    <div className={cn("text-3xl font-semibold tracking-tight", t.accent)}>
                                         {stat.value}
                                     </div>
                                     <div className={cn("mt-1 text-sm", t.statLabel)}>{stat.label}</div>

@@ -31,8 +31,8 @@ export function Contact() {
                     className="rounded-3xl bg-white border border-zinc-200 p-6 sm:p-8 md:p-14 flex flex-col items-center text-center gap-7"
                 >
                     {/* Heading */}
-                    <TextReveal tag="h2" className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-[-0.03em] text-zinc-900 leading-[1.05]">
-                        Hiring a senior designer who ships?
+                    <TextReveal tag="h2" className="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-[-0.03em] text-zinc-900 leading-[1.05]">
+                        Working on accessibility or design systems?
                     </TextReveal>
 
                     {/* Sub text */}
@@ -43,7 +43,7 @@ export function Contact() {
                         viewport={{ once: true }}
                         className="text-base md:text-lg text-zinc-500 max-w-xl leading-relaxed"
                     >
-                        Open to conversations about Lead, Staff, and Founding Designer roles — remote-friendly worldwide. If you&apos;re building something ambitious and care about craft, I&apos;d love to talk.
+                        If you work on accessibility, design systems or AI tooling and want to compare notes, I&apos;d like to hear from you.
                     </motion.p>
 
                     {/* CTA Button */}
@@ -55,7 +55,7 @@ export function Contact() {
                     >
                         <Button
                             size="lg"
-                            className="rounded-full text-lg px-8 py-4 md:text-xl md:px-10 md:py-6 h-auto"
+                            className="rounded-lg text-lg px-8 py-4 md:text-xl md:px-10 md:py-6 h-auto"
                             onClick={() => setIsContactSheetOpen(true)}
                         >
                             Get in touch
@@ -77,7 +77,7 @@ export function Contact() {
                         <button
                             onClick={handleCopy}
                             aria-label={copied ? "Email address copied" : "Copy email address to clipboard"}
-                            className="group flex items-center gap-3 px-5 py-2.5 rounded-full bg-white border border-zinc-200 text-sm font-medium text-zinc-700 hover:border-zinc-300 transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
+                            className="group flex items-center gap-3 px-5 py-2.5 rounded-lg bg-white border border-zinc-200 text-sm font-medium text-zinc-700 hover:border-zinc-300 transition-colors duration-300"
                         >
                             <span>{EMAIL}</span>
                             <span className="w-5 h-5 flex items-center justify-center text-zinc-500 group-hover:text-zinc-800 transition-colors" aria-hidden="true">

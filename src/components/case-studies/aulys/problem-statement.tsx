@@ -13,17 +13,17 @@ export function ProblemStatement() {
                     className="mb-16"
                 >
                     {/* Chapter label */}
-                    <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">
+                    <p className="text-xs font-mono font-semibold text-zinc-600 mb-4">
                         01 — Problem
                     </p>
-                    <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-6">
+                    <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
                         The Accessibility Crisis
                     </h2>
                     {/* Stat callout */}
                     <div className="inline-flex items-center gap-3 px-4 py-3 rounded-xl bg-zinc-100 border border-zinc-200 mb-6">
-                        <span className="text-2xl font-black text-zinc-900">96.3%</span>
+                        <span className="text-2xl font-semibold text-zinc-900">96.3%</span>
                         <span className="text-sm text-zinc-600 font-medium leading-snug max-w-xs">
-                            of the top 1 million websites fail basic WCAG compliance — <span className="font-bold">WebAIM 2024</span>
+                            of the top 1 million websites fail basic WCAG compliance — <span className="font-semibold">WebAIM 2024</span>
                         </span>
                     </div>
                     <p className="text-xl text-zinc-700 leading-relaxed max-w-2xl mb-6">
@@ -32,15 +32,15 @@ export function ProblemStatement() {
                     {/* Business stakes */}
                     <div className="flex flex-wrap gap-3">
                         <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-zinc-100 border border-zinc-200">
-                            <span className="text-lg font-black text-zinc-600">$250K+</span>
+                            <span className="text-lg font-semibold text-zinc-600">$250K+</span>
                             <span className="text-xs text-zinc-600 font-semibold leading-snug">avg. ADA lawsuit settlement<br />per incident</span>
                         </div>
                         <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-zinc-100 border border-zinc-200">
-                            <span className="text-lg font-black text-zinc-600">6×</span>
+                            <span className="text-lg font-semibold text-zinc-600">6×</span>
                             <span className="text-xs text-zinc-600 font-semibold leading-snug">costlier to fix post-launch<br />vs. at design stage</span>
                         </div>
                         <div className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-zinc-100 border border-zinc-200">
-                            <span className="text-lg font-black text-zinc-600">4,600+</span>
+                            <span className="text-lg font-semibold text-zinc-600">4,600+</span>
                             <span className="text-xs text-zinc-600 font-semibold leading-snug">ADA digital accessibility<br />lawsuits filed in 2023</span>
                         </div>
                     </div>
@@ -79,12 +79,12 @@ export function ProblemStatement() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.1 }}
-                            className="p-8 rounded-[2rem] bg-zinc-50 border border-zinc-100 hover:border-zinc-200 transition-colors"
+                            className="p-8 rounded-3xl bg-zinc-50 border border-zinc-100 hover:border-zinc-200 transition-colors"
                         >
                             <div className={`w-12 h-12 rounded-2xl flex items-center justify-center mb-6 ${item.bg}`}>
                                 <item.icon className={`w-6 h-6 ${item.color}`} />
                             </div>
-                            <h3 className="text-xl font-bold text-zinc-900 mb-3">{item.title}</h3>
+                            <h3 className="text-xl font-medium text-zinc-900 mb-3">{item.title}</h3>
                             <p className="text-zinc-600 leading-relaxed font-medium text-sm">
                                 {item.desc}
                             </p>

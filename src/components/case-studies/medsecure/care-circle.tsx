@@ -84,16 +84,16 @@ function MemberCard({ member, onToggle }: { member: FamilyMember; onToggle: (mem
             {/* Card Header */}
             <button
                 onClick={() => setExpanded(e => !e)}
-                className="w-full flex items-center justify-between p-5 text-left hover:bg-zinc-50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#005EB8] focus-visible:ring-inset"
+                className="w-full flex items-center justify-between p-5 text-left hover:bg-zinc-50 transition-colors focus-inset"
                 aria-expanded={expanded}
                 aria-controls={`permissions-${member.id}`}
             >
                 <div className="flex items-center gap-4">
-                    <div className={`w-11 h-11 rounded-xl ${member.avatarBg} flex items-center justify-center text-white font-black text-base shadow`}>
+                    <div className={`w-11 h-11 rounded-xl ${member.avatarBg} flex items-center justify-center text-white font-semibold text-base shadow`}>
                         {member.avatar}
                     </div>
                     <div>
-                        <div className="font-bold text-zinc-900 text-sm">{member.name}</div>
+                        <div className="font-semibold text-zinc-900 text-sm">{member.name}</div>
                         <div className="text-xs text-zinc-500">{member.relation}</div>
                     </div>
                 </div>
@@ -147,7 +147,7 @@ function MemberCard({ member, onToggle }: { member: FamilyMember; onToggle: (mem
                                             aria-checked={enabled}
                                             aria-label={`Toggle ${perm.label} for ${member.name}`}
                                             onClick={() => onToggle(member.id, perm.id)}
-                                            className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#005EB8] focus-visible:ring-offset-2 ${enabled ? "bg-[#005EB8]" : "bg-zinc-200"
+                                            className={`relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors ${enabled ? "bg-[#005EB8]" : "bg-zinc-200"
                                                 }`}
                                         >
                                             <span
@@ -184,17 +184,17 @@ export function CareCircle() {
     return (
         <section className="py-24 md:py-32 px-6 bg-white">
             <div className="container mx-auto max-w-6xl">
-                <div className="grid lg:grid-cols-2 gap-16 items-start">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
                     {/* Left — Section intro */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                     >
-                        <p className="text-xs font-mono font-bold text-[#005EB8] uppercase tracking-[0.2em] mb-4">
+                        <p className="text-xs font-mono font-semibold text-[#005EB8] uppercase tracking-[0.2em] mb-4">
                             03 — Key Feature
                         </p>
-                        <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-6">
+                        <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-6">
                             Family Consent Management
                         </h2>
                         <p className="text-xl text-zinc-600 leading-relaxed mb-8">
@@ -212,7 +212,7 @@ export function CareCircle() {
                                         <item.icon className="w-5 h-5 text-[#005EB8]" aria-hidden="true" />
                                     </div>
                                     <div>
-                                        <div className="font-bold text-zinc-900 text-sm">{item.title}</div>
+                                        <div className="font-semibold text-zinc-900 text-sm">{item.title}</div>
                                         <div className="text-sm text-zinc-600 mt-0.5">{item.desc}</div>
                                     </div>
                                 </div>
@@ -222,8 +222,8 @@ export function CareCircle() {
 
                     {/* Right — Interactive Component */}
                     <motion.div
-                        initial={{ opacity: 0, x: 30 }}
-                        whileInView={{ opacity: 1, x: 0 }}
+                        initial={{ opacity: 0, y: 16 }}
+                        whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.15 }}
                     >
@@ -233,7 +233,7 @@ export function CareCircle() {
                             <div className="p-6 border-b border-zinc-200 bg-white">
                                 <div className="flex items-center justify-between">
                                     <div>
-                                        <h3 className="font-black text-zinc-900 text-base">Care Circle</h3>
+                                        <h3 className="font-medium text-zinc-900 text-base">Care Circle</h3>
                                         <p className="text-xs text-zinc-500 mt-0.5">{activeCount} of {members.length} members with access</p>
                                     </div>
                                     <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200">

@@ -45,8 +45,8 @@ export function SystemPreview() {
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
             >
-                <p className="text-xs font-mono font-bold text-blue-600 uppercase tracking-[0.2em] mb-3">Color Tokens</p>
-                <div className="bg-white rounded-2xl border border-zinc-200 p-5 shadow-sm">
+                <p className="text-xs font-mono font-semibold text-blue-600 uppercase tracking-[0.2em] mb-3">Color Tokens</p>
+                <div className="bg-white rounded-xl border border-zinc-200 p-5 shadow-sm">
                     <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
                         {tokenColors.map((t) => (
                             <div key={t.name} className="flex items-center gap-3">
@@ -55,9 +55,9 @@ export function SystemPreview() {
                                     style={{ background: t.hex, border: t.hex === "#F4F4F5" ? "1px solid #e4e4e7" : "none" }}
                                 />
                                 <div className="min-w-0">
-                                    <div className="text-xs font-bold text-zinc-800">{t.label}</div>
-                                    <div className="text-[10px] font-mono text-zinc-500 truncate">{t.name.split(".").slice(1).join(".")}</div>
-                                    <div className="text-[10px] font-mono text-zinc-500">{t.hex}</div>
+                                    <div className="text-xs font-semibold text-zinc-800">{t.label}</div>
+                                    <div className="text-[11px] font-mono text-zinc-500 truncate">{t.name.split(".").slice(1).join(".")}</div>
+                                    <div className="text-[11px] font-mono text-zinc-500">{t.hex}</div>
                                 </div>
                             </div>
                         ))}
@@ -75,9 +75,9 @@ export function SystemPreview() {
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.5, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             >
-                <p className="text-xs font-mono font-bold text-blue-600 uppercase tracking-[0.2em] mb-3">Type Scale</p>
-                <div className="bg-white rounded-2xl border border-zinc-200 shadow-sm overflow-hidden">
-                    <div className="grid grid-cols-4 text-[10px] font-bold text-zinc-500 uppercase tracking-wider border-b border-zinc-100 px-5 py-2.5">
+                <p className="text-xs font-mono font-semibold text-blue-600 uppercase tracking-[0.2em] mb-3">Type Scale</p>
+                <div className="bg-white rounded-xl border border-zinc-200 shadow-sm overflow-hidden">
+                    <div className="grid grid-cols-4 text-[11px] font-semibold text-zinc-500 uppercase tracking-wider border-b border-zinc-100 px-5 py-2.5">
                         <div>Style</div>
                         <div>Size / REM</div>
                         <div>Weight</div>
@@ -89,8 +89,8 @@ export function SystemPreview() {
                             className={`grid grid-cols-4 items-center px-5 py-2.5 ${i % 2 === 0 ? "bg-white" : "bg-zinc-50/50"}`}
                         >
                             <div className="text-xs font-semibold text-zinc-700">{t.name}</div>
-                            <div className="text-[10px] font-mono text-zinc-500">{t.size}</div>
-                            <div className="text-[10px] font-mono text-zinc-500">{t.weight} / {t.line}</div>
+                            <div className="text-[11px] font-mono text-zinc-500">{t.size}</div>
+                            <div className="text-[11px] font-mono text-zinc-500">{t.weight} / {t.line}</div>
                             <div
                                 className="text-zinc-800 font-sans"
                                 style={{
@@ -113,11 +113,11 @@ export function SystemPreview() {
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.5, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
             >
-                <p className="text-xs font-mono font-bold text-blue-600 uppercase tracking-[0.2em] mb-3">Components</p>
-                <div className="bg-white rounded-2xl border border-zinc-200 p-5 shadow-sm space-y-6">
+                <p className="text-xs font-mono font-semibold text-blue-600 uppercase tracking-[0.2em] mb-3">Components</p>
+                <div className="bg-white rounded-xl border border-zinc-200 p-5 shadow-sm space-y-6">
                     {/* Buttons */}
                     <div>
-                        <div className="text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3">Button — 4 Variants</div>
+                        <div className="text-xs font-semibold text-zinc-500 uppercase tracking-wider mb-3">Button — 4 Variants</div>
                         <div className="flex flex-wrap gap-2">
                             {buttonVariants.map((b) => (
                                 <button
@@ -137,11 +137,11 @@ export function SystemPreview() {
 
                     {/* Inputs */}
                     <div>
-                        <div className="text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3">Input — 4 States</div>
+                        <div className="text-xs font-semibold text-zinc-500 uppercase tracking-wider mb-3">Input — 4 States</div>
                         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
                             {inputStates.map((s) => (
                                 <div key={s.label}>
-                                    <div className="text-[10px] text-zinc-500 mb-1">{s.label}</div>
+                                    <div className="text-[11px] text-zinc-500 mb-1">{s.label}</div>
                                     <div
                                         className="rounded-lg px-3 py-2 text-xs"
                                         style={{
@@ -154,7 +154,7 @@ export function SystemPreview() {
                                         {s.placeholder}
                                     </div>
                                     {s.tag === "error" && (
-                                        <div className="text-[9px] text-red-600 mt-0.5">This field is required</div>
+                                        <div className="text-[11px] text-red-600 mt-0.5">This field is required</div>
                                     )}
                                 </div>
                             ))}
@@ -163,7 +163,7 @@ export function SystemPreview() {
 
                     {/* Badges */}
                     <div>
-                        <div className="text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3">Badge — Status Variants</div>
+                        <div className="text-xs font-semibold text-zinc-500 uppercase tracking-wider mb-3">Badge — Status Variants</div>
                         <div className="flex flex-wrap gap-2">
                             {[
                                 { label: "Active", bg: "#D1FAE5", text: "#065F46" },
@@ -174,7 +174,7 @@ export function SystemPreview() {
                             ].map((badge) => (
                                 <span
                                     key={badge.label}
-                                    className="text-[10px] font-bold px-2.5 py-1 rounded-full"
+                                    className="text-[11px] font-semibold px-2.5 py-1 rounded-full"
                                     style={{ background: badge.bg, color: badge.text }}
                                 >
                                     {badge.label}

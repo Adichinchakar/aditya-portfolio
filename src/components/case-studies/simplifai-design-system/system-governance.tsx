@@ -63,8 +63,8 @@ function MetricCard({ icon: Icon, color, bg, border, value, label, sub, delay }:
             <div className={cn("w-10 h-10 rounded-xl flex items-center justify-center mb-4 border", bg, border)}>
                 <Icon className={cn("w-5 h-5", color)} />
             </div>
-            <div className={cn("text-3xl font-black tracking-tighter mb-1", color)}>{value}</div>
-            <div className="text-sm font-bold text-zinc-800 mb-2">{label}</div>
+            <div className={cn("text-3xl font-semibold tracking-tighter mb-1", color)}>{value}</div>
+            <div className="text-sm font-semibold text-zinc-800 mb-2">{label}</div>
             <p className="text-xs text-zinc-500 leading-relaxed">{sub}</p>
             {/* Hover accent bar */}
             <div className={cn("absolute bottom-0 left-0 right-0 h-0.5 rounded-b-2xl group-hover:opacity-100 opacity-0 transition-opacity", bg.replace("bg-", "bg-").replace("50", "400"))} />
@@ -83,17 +83,17 @@ export function SystemGovernance() {
                         initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-600 text-xs font-bold uppercase tracking-widest mb-6"
+                        className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-zinc-100 border border-zinc-200 text-zinc-600 text-xs font-semibold mb-6"
                     >
                         <Award strokeWidth={1.5} className="w-4 h-4" />
-                        Governance & Impact
+                        Governance & impact
                     </motion.div>
                     <motion.h2
                         initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.05 }}
-                        className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-5"
+                        className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-5"
                     >
                         A system is only as good<br />
                         <span className="">
@@ -130,7 +130,7 @@ export function SystemGovernance() {
                             <GitMerge strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                         </div>
                         <div>
-                            <h3 className="text-xl font-black text-zinc-900">The "Sync" Workflow</h3>
+                            <h3 className="text-xl font-medium text-zinc-900">The "Sync" Workflow</h3>
                             <p className="text-sm text-zinc-500 mt-0.5">Bidirectional Figma ↔ React handoff, automated end-to-end</p>
                         </div>
                     </div>
@@ -151,7 +151,7 @@ export function SystemGovernance() {
                                         <Check strokeWidth={1.5} className="w-4 h-4 text-white" />
                                     </div>
                                     <div>
-                                        <div className="text-sm font-bold text-zinc-800">{step.label}</div>
+                                        <div className="text-sm font-semibold text-zinc-800">{step.label}</div>
                                         <div className="text-xs text-zinc-500 mt-0.5">{step.detail}</div>
                                     </div>
                                 </motion.div>
@@ -178,7 +178,7 @@ export function SystemGovernance() {
                                         <path d="M20 12C20 14.21 18.21 16 16 16C13.79 16 12 14.21 12 12C12 9.79 13.79 8 16 8C18.21 8 20 9.79 20 12Z" fill="#1ABCFE" />
                                     </svg>
                                 </div>
-                                <span className="text-xs font-bold text-zinc-500">Figma</span>
+                                <span className="text-xs font-semibold text-zinc-500">Figma</span>
                             </div>
 
                             {/* Animated wire */}
@@ -198,7 +198,7 @@ export function SystemGovernance() {
                                         <path fillRule="evenodd" clipRule="evenodd" d="M12 2C10.5 2 9.2 3.2 8.5 5.1c-.8-.2-1.5-.3-2.3-.3C4.2 4.8 2 6.2 2 9c0 1.9 1.1 3.5 2.8 4.5C4 14.7 3.8 16 3.8 17.2 3.8 20 5.6 22 8.2 22c1.2 0 2.4-.5 3.4-1.4.9.3 1.8.4 2.6.4 2.3 0 4.8-1.2 4.8-4.5 0-1.2-.3-2.3-.7-3.3C19.8 12 21 10.5 21 9c0-2.8-2.2-4.2-4.2-4.2-.5 0-1 .1-1.5.2C14.6 3.2 13.4 2 12 2Zm0 2c.8 0 1.5.8 2 2.2C13.4 6 12.7 6 12 6c-.8 0-1.5 0-2.1.1.5-1.4 1.3-2.1 2.1-2.1ZM7.4 7.8C7.9 7.7 8.5 7.7 9 7.6c.6 0 1.3-.1 2-.1.6 0 1.3 0 1.9.1.6 0 1.2.1 1.7.2.4.1.7.2 1 .3 1.1.4 1.7 1 1.7 2 0 1-.6 1.7-1.7 2.1-.3.1-.6.2-1 .3-.5.1-1.1.1-1.7.2H12c-.6 0-1.2 0-1.9-.1-.6 0-1.2-.1-1.7-.2-.4-.1-.7-.2-1-.3C6.3 11.7 5.8 11 5.8 10s.5-1.7 1.6-2.2ZM5.8 15c0-.8.1-1.6.3-2.4.5.1 1 .2 1.5.3.6.1 1.2.2 1.9.3.7 0 1.3.1 2 .1h1.1c.6 0 1.1 0 1.7-.1.5 0 1-.1 1.5-.3.4-.1.7-.2 1.1-.3.2.7.3 1.4.3 2.1 0 2-.9 2.5-2.2 2.5-.6 0-1.3-.2-1.8-.4.1-.3.2-.6.2-.9 0-1.4-1.1-2.5-2.5-2.5S9.8 15.1 9.8 16.5c0 .3.1.6.2.9-.5.2-1 .4-1.6.4-1.7 0-2.6-.7-2.6-2.8Z" />
                                     </svg>
                                 </div>
-                                <span className="text-xs font-bold text-zinc-500">React</span>
+                                <span className="text-xs font-semibold text-zinc-500">React</span>
                             </div>
                         </div>
                     </div>
@@ -217,8 +217,8 @@ export function SystemGovernance() {
                                 viewport={{ once: true }}
                                 transition={{ delay: 0.2 + i * 0.1 }}
                             >
-                                <div className="text-xl font-black text-zinc-900">{stat.value}</div>
-                                <div className="text-xs font-bold text-zinc-500 mt-1">{stat.label}</div>
+                                <div className="text-xl font-semibold text-zinc-900">{stat.value}</div>
+                                <div className="text-xs font-semibold text-zinc-500 mt-1">{stat.label}</div>
                                 <div className="text-xs text-zinc-500 mt-0.5">{stat.desc}</div>
                             </motion.div>
                         ))}

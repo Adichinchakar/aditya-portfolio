@@ -16,10 +16,10 @@ export function Impact() {
                     viewport={{ once: true }}
                     className="mb-16"
                 >
-                    <p className="text-xs font-mono font-bold text-[#005EB8] uppercase tracking-[0.2em] mb-4">
+                    <p className="text-xs font-mono font-semibold text-[#005EB8] mb-4">
                         05 — Impact
                     </p>
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-6">
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-6">
                         Projected Impact
                     </h2>
                     <p className="text-xl text-zinc-600 max-w-2xl leading-relaxed">
@@ -36,14 +36,14 @@ export function Impact() {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="md:col-span-2 bg-zinc-900 text-white rounded-[2rem] p-8 relative overflow-hidden"
+                        className="md:col-span-2 bg-zinc-900 text-white rounded-3xl p-8 relative overflow-hidden"
                     >
                         <div className="relative z-10">
                             <TrendingDown strokeWidth={1.5} className="w-10 h-10 text-zinc-500 mb-8" aria-hidden="true" />
-                            <div className="text-8xl font-black tracking-tighter text-zinc-500 mb-2">
+                            <div className="text-8xl font-semibold tracking-tighter text-zinc-500 mb-2">
                                 &lt;60s
                             </div>
-                            <h3 className="text-2xl font-bold mb-3">From bedside to full medical history</h3>
+                            <h3 className="text-2xl font-medium mb-3">From bedside to full medical history</h3>
                             <p className="text-zinc-500 max-w-md leading-relaxed">
                                 That&apos;s the design target: complete medication history and allergy records at the point of care, offline if the network is down. Whether it moves adverse drug events at scale is the hypothesis this concept exists to test — I have no deployment data, and error-reduction figures modelled on other countries&apos; health systems wouldn&apos;t transfer cleanly to India&apos;s.
                             </p>
@@ -55,10 +55,10 @@ export function Impact() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.1 }}
-                        className="bg-[#005EB8] text-white rounded-[2rem] p-8 flex flex-col justify-center"
+                        className="bg-[#005EB8] text-white rounded-3xl p-8 flex flex-col justify-center"
                     >
                         <IndianRupee strokeWidth={1.5} className="w-8 h-8 text-zinc-200 mb-6" aria-hidden="true" />
-                        <div className="text-5xl font-black mb-2 tracking-tighter">
+                        <div className="text-5xl font-semibold mb-2 tracking-tighter">
                             One record
                         </div>
                         <p className="text-zinc-200 font-medium">The cost line this targets: repeat diagnostics ordered because the last hospital&apos;s results are unreachable. Patients pay for the same test twice.</p>
@@ -70,10 +70,10 @@ export function Impact() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.2 }}
-                        className="bg-zinc-100 border border-zinc-200 rounded-[2rem] p-8 flex flex-col justify-center"
+                        className="bg-zinc-100 border border-zinc-200 rounded-3xl p-8 flex flex-col justify-center"
                     >
                         <ShieldCheck strokeWidth={1.5} className="w-8 h-8 text-zinc-600 mb-6" aria-hidden="true" />
-                        <div className="text-5xl font-black text-zinc-900 mb-2 tracking-tight">0</div>
+                        <div className="text-5xl font-semibold text-zinc-900 mb-2 tracking-tight">0</div>
                         <p className="text-zinc-900 font-medium text-sm">Public-facing endpoints in the architecture. A permissioned Hyperledger design keeps records off any public network by default.</p>
                     </motion.div>
 
@@ -83,10 +83,10 @@ export function Impact() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.3 }}
-                        className="bg-zinc-100 border border-zinc-200 rounded-[2rem] p-8 flex flex-col justify-center"
+                        className="bg-zinc-100 border border-zinc-200 rounded-3xl p-8 flex flex-col justify-center"
                     >
                         <Users strokeWidth={1.5} className="w-8 h-8 text-zinc-600 mb-6" aria-hidden="true" />
-                        <div className="text-5xl font-black text-zinc-900 mb-2 tracking-tight">
+                        <div className="text-5xl font-semibold text-zinc-900 mb-2 tracking-tight">
                             100%
                         </div>
                         <p className="text-zinc-900 font-medium text-sm">Remote onboarding by design — zero in-person enrollment required, ABHA ID only.</p>
@@ -98,10 +98,10 @@ export function Impact() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.35 }}
-                        className="md:col-span-1 bg-white border border-zinc-200 rounded-[2rem] p-8 flex flex-col justify-center"
+                        className="md:col-span-1 bg-white border border-zinc-200 rounded-3xl p-8 flex flex-col justify-center"
                     >
                         <BarChart3 strokeWidth={1.5} className="w-8 h-8 text-zinc-500 mb-6" aria-hidden="true" />
-                        <div className="text-5xl font-black text-zinc-900 mb-2 tracking-tight">8</div>
+                        <div className="text-5xl font-semibold text-zinc-900 mb-2 tracking-tight">8</div>
                         <p className="text-zinc-600 font-medium text-sm">Indian languages supported — Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, and English.</p>
                     </motion.div>
 
@@ -111,27 +111,27 @@ export function Impact() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.37 }}
-                        className="md:col-span-3 bg-zinc-900 text-white rounded-[2rem] p-8 relative overflow-hidden"
+                        className="md:col-span-3 bg-zinc-900 text-white rounded-3xl p-8 relative overflow-hidden"
                     >
                         <div className="relative z-10">
                             <div className="flex items-center gap-3 mb-6">
                                 <div className="w-10 h-10 rounded-2xl bg-zinc-900/20 flex items-center justify-center">
                                     <AlertTriangle strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-500" aria-hidden="true" />
                                 </div>
-                                <span className="text-xs font-mono font-bold text-zinc-500 uppercase tracking-widest">Design Failure → Fix</span>
+                                <span className="text-xs font-mono font-semibold text-zinc-500">Design failure → fix</span>
                             </div>
-                            <h3 className="text-2xl font-bold text-white mb-4">V1 enrollment tripped up rural users. Here&apos;s what I missed.</h3>
+                            <h3 className="text-2xl font-medium text-white mb-4">V1 enrollment tripped up rural users. Here&apos;s what I missed.</h3>
                             <p className="text-zinc-300 leading-relaxed mb-6 max-w-3xl">
                                 The initial ABHA enrollment flow assumed reliable OTP delivery via SMS. In prototype testing with representative rural users, a large share couldn&apos;t complete first-attempt enrollment on low-bandwidth networks — SMS delay killed the flow. The design had over-indexed on the technical architecture and under-indexed on last-mile connectivity.
                             </p>
                             <div className="flex flex-wrap gap-6 items-center">
                                 <div>
-                                    <p className="text-3xl font-black text-zinc-500">High</p>
+                                    <p className="text-3xl font-semibold text-zinc-500">High</p>
                                     <p className="text-xs text-zinc-500 font-semibold mt-1">V1 enrollment failure<br />(rural, low-bandwidth networks)</p>
                                 </div>
-                                <div className="text-zinc-600 text-2xl font-black">→</div>
+                                <div className="text-zinc-600 text-2xl font-semibold">→</div>
                                 <div>
-                                    <p className="text-3xl font-black text-zinc-500">Minimal</p>
+                                    <p className="text-3xl font-semibold text-zinc-500">Minimal</p>
                                     <p className="text-xs text-zinc-500 font-semibold mt-1">V2 failure after adding<br />QR-scan fallback via PHC kiosks</p>
                                 </div>
                                 <div className="flex-1 min-w-[200px]">
@@ -149,16 +149,16 @@ export function Impact() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.4 }}
-                        className="md:col-span-3 bg-white border border-zinc-200 rounded-[2rem] p-8"
+                        className="md:col-span-3 bg-white border border-zinc-200 rounded-3xl p-8"
                     >
                         <Award strokeWidth={1.5} className="w-8 h-8 text-zinc-500 mb-6" aria-hidden="true" />
-                        <h3 className="text-2xl font-bold text-zinc-900 mb-4">What&apos;s Next: National Scale</h3>
+                        <h3 className="text-2xl font-medium text-zinc-900 mb-4">What&apos;s Next: National Scale</h3>
                         <p className="text-lg text-zinc-600 leading-relaxed mb-6 max-w-3xl">
                             Prototype testing confirmed the core thesis — but surfaced an unexpected insight: rural PHC workers were the primary adoption bottleneck, not patients. Phase 2 focuses on a <strong>PHC Companion App</strong> — an ultra-lightweight offline tool for frontline health workers to onboard and manage village-level records.
                         </p>
                         <div className="flex flex-wrap gap-3">
                             {["PHC Companion App", "SMS-based OTP Fallback", "State Health Ministry API", "ABHA Deeplink Integration", "Voice Search in Hindi"].map(tag => (
-                                <span key={tag} className="px-3 py-1.5 rounded-full bg-zinc-50 border border-zinc-200 text-sm font-semibold text-zinc-700 shadow-sm">
+                                <span key={tag} className="px-3 py-1.5 rounded-lg bg-zinc-50 border border-zinc-200 text-sm font-semibold text-zinc-700 shadow-sm">
                                     {tag}
                                 </span>
                             ))}

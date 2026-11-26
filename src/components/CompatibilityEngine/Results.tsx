@@ -29,11 +29,11 @@ function getVerdict(score: number): {
   dotColor: string;
   Icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
 } {
-  if (score >= 85) return { label: 'Exceptional Fit', action: 'Recommend for interview', ringColor: '#10b981', badgeBg: 'bg-emerald-100 border-emerald-200', badgeText: 'text-emerald-800', dotColor: 'bg-emerald-500', Icon: CheckCircle2 };
-  if (score >= 70) return { label: 'Strong Fit', action: 'Recommend for interview', ringColor: '#10b981', badgeBg: 'bg-emerald-100 border-emerald-200', badgeText: 'text-emerald-800', dotColor: 'bg-emerald-500', Icon: TrendingUp };
-  if (score >= 55) return { label: 'Solid Prospect', action: 'Consider for screening call', ringColor: '#f59e0b', badgeBg: 'bg-amber-100 border-amber-200', badgeText: 'text-amber-800', dotColor: 'bg-amber-500', Icon: TrendingUp };
-  if (score >= 40) return { label: 'Partial Fit', action: 'Review gaps before proceeding', ringColor: '#f97316', badgeBg: 'bg-orange-100 border-orange-200', badgeText: 'text-orange-800', dotColor: 'bg-orange-500', Icon: AlertTriangle };
-  return { label: 'Weak Alignment', action: 'Significant gaps present', ringColor: '#f43f5e', badgeBg: 'bg-rose-100 border-rose-200', badgeText: 'text-rose-800', dotColor: 'bg-rose-500', Icon: X };
+  if (score >= 85) return { label: 'Exceptional fit', action: 'Recommend for interview', ringColor: '#10b981', badgeBg: 'bg-emerald-100 border-emerald-200', badgeText: 'text-emerald-800', dotColor: 'bg-emerald-500', Icon: CheckCircle2 };
+  if (score >= 70) return { label: 'Strong fit', action: 'Recommend for interview', ringColor: '#10b981', badgeBg: 'bg-emerald-100 border-emerald-200', badgeText: 'text-emerald-800', dotColor: 'bg-emerald-500', Icon: TrendingUp };
+  if (score >= 55) return { label: 'Solid prospect', action: 'Consider for screening call', ringColor: '#f59e0b', badgeBg: 'bg-amber-100 border-amber-200', badgeText: 'text-amber-800', dotColor: 'bg-amber-500', Icon: TrendingUp };
+  if (score >= 40) return { label: 'Partial fit', action: 'Review gaps before proceeding', ringColor: '#f97316', badgeBg: 'bg-orange-100 border-orange-200', badgeText: 'text-orange-800', dotColor: 'bg-orange-500', Icon: AlertTriangle };
+  return { label: 'Weak alignment', action: 'Significant gaps present', ringColor: '#f43f5e', badgeBg: 'bg-rose-100 border-rose-200', badgeText: 'text-rose-800', dotColor: 'bg-rose-500', Icon: X };
 }
 
 function CollapsibleList({
@@ -54,15 +54,15 @@ function CollapsibleList({
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="bg-white rounded-[2rem] border border-zinc-200/60 shadow-[0_4px_20px_-8px_rgb(0,0,0,0.06)] overflow-hidden">
+    <div className="bg-white rounded-3xl border border-zinc-200/60 shadow-[0_4px_20px_-8px_rgb(0,0,0,0.06)] overflow-hidden">
       <button
         onClick={() => setIsOpen(v => !v)}
         aria-expanded={isOpen}
         className="w-full flex items-center gap-3 px-7 py-5 hover:bg-zinc-50/60 transition-colors duration-200 text-left"
       >
         <div className={`w-1.5 h-5 rounded-full flex-shrink-0 ${accentClass}`} aria-hidden="true" />
-        <span className="text-xs font-bold text-zinc-600 uppercase tracking-widest flex-1">{title}</span>
-        <span className={`text-xs font-bold font-mono px-2.5 py-0.5 rounded-full border ${badgeClass}`}>
+        <span className="text-xs font-semibold text-zinc-600 flex-1">{title}</span>
+        <span className={`text-xs font-semibold font-mono px-2.5 py-0.5 rounded-lg border ${badgeClass}`}>
           {items.length}
         </span>
         {!isOpen && (
@@ -123,7 +123,7 @@ export function Results({ result }: ResultsProps) {
     >
 
       {/* ── Score + Verdict Hero ── */}
-      <m.div variants={itemVariants} className="bg-white rounded-[2rem] border border-zinc-200/60 shadow-[0_8px_40px_-12px_rgb(0,0,0,0.07)] overflow-hidden">
+      <m.div variants={itemVariants} className="bg-white rounded-3xl border border-zinc-200/60 shadow-[0_8px_40px_-12px_rgb(0,0,0,0.07)] overflow-hidden">
         <div className="flex flex-col sm:flex-row items-stretch">
 
           {/* Score ring */}
@@ -143,11 +143,11 @@ export function Results({ result }: ResultsProps) {
                 />
               </svg>
               <div className="absolute inset-0 flex flex-col items-center justify-center" aria-hidden="true">
-                <span className="text-4xl font-black tracking-tighter text-zinc-900 leading-none">{result.match_score}</span>
-                <span className="text-xs font-bold text-zinc-500 mt-0.5">/ 100</span>
+                <span className="text-4xl font-semibold tracking-tighter text-zinc-900 leading-none">{result.match_score}</span>
+                <span className="text-xs font-semibold text-zinc-500 mt-0.5">/ 100</span>
               </div>
             </div>
-            <span className={`mt-3 text-[10px] font-mono font-bold uppercase tracking-widest px-2.5 py-1 rounded-full border ${verdict.badgeBg} ${verdict.badgeText}`}>
+            <span className={`mt-3 text-xs font-mono font-semibold px-2.5 py-1 rounded-lg border ${verdict.badgeBg} ${verdict.badgeText}`}>
               {verdict.label}
             </span>
           </div>
@@ -157,8 +157,8 @@ export function Results({ result }: ResultsProps) {
             <div className="flex items-start gap-3">
               <div className={`mt-1 w-2 h-2 rounded-full flex-shrink-0 ${verdict.dotColor}`} aria-hidden="true" />
               <div>
-                <div className="text-[10px] font-mono font-bold uppercase tracking-widest text-zinc-500 mb-1">Recruiter Action</div>
-                <div className="text-xl font-black text-zinc-900 tracking-tight">{verdict.action}</div>
+                <div className="text-xs font-mono font-semibold text-zinc-500 mb-1">Recruiter action</div>
+                <div className="text-xl font-semibold text-zinc-900">{verdict.action}</div>
               </div>
             </div>
 
@@ -166,16 +166,16 @@ export function Results({ result }: ResultsProps) {
 
             <div className="grid grid-cols-3 gap-3">
               <div>
-                <span className="text-[9px] font-mono font-bold uppercase tracking-widest text-zinc-500 block mb-1">Strengths</span>
-                <span className="text-2xl font-black text-emerald-600">{result.strengths.length}</span>
+                <span className="text-xs font-mono font-semibold text-zinc-500 block mb-1">Strengths</span>
+                <span className="text-2xl font-semibold text-emerald-600">{result.strengths.length}</span>
               </div>
               <div>
-                <span className="text-[9px] font-mono font-bold uppercase tracking-widest text-zinc-500 block mb-1">Gaps</span>
-                <span className="text-2xl font-black text-rose-500">{result.gaps.length}</span>
+                <span className="text-xs font-mono font-semibold text-zinc-500 block mb-1">Gaps</span>
+                <span className="text-2xl font-semibold text-rose-500">{result.gaps.length}</span>
               </div>
               <div>
-                <span className="text-[9px] font-mono font-bold uppercase tracking-widest text-zinc-500 block mb-1">Score band</span>
-                <span className="text-2xl font-black text-zinc-700">
+                <span className="text-xs font-mono font-semibold text-zinc-500 block mb-1">Score band</span>
+                <span className="text-2xl font-semibold text-zinc-700">
                   {result.match_score >= 70 ? 'High' : result.match_score >= 50 ? 'Med' : 'Low'}
                 </span>
               </div>
@@ -194,14 +194,14 @@ export function Results({ result }: ResultsProps) {
       </m.div>
 
       {/* ── AI Synthesis ── */}
-      <m.div variants={itemVariants} className="bg-white rounded-[2rem] border border-zinc-200/60 shadow-[0_4px_20px_-8px_rgb(0,0,0,0.06)] p-8">
+      <m.div variants={itemVariants} className="bg-white rounded-3xl border border-zinc-200/60 shadow-[0_4px_20px_-8px_rgb(0,0,0,0.06)] p-8">
         <div className="flex items-center gap-2.5 mb-4">
           <div className="w-7 h-7 rounded-full bg-indigo-50 flex items-center justify-center flex-shrink-0">
             <Sparkles strokeWidth={1.5} aria-hidden="true" className="w-4 h-4 text-indigo-500" />
           </div>
           <div>
-            <h4 className="text-sm font-bold text-zinc-900 tracking-tight leading-none">AI Synthesis</h4>
-            <p className="text-[10px] text-zinc-500 font-mono mt-0.5">Agent A + B consensus</p>
+            <h4 className="text-sm font-medium text-zinc-900 leading-none">AI Synthesis</h4>
+            <p className="text-xs text-zinc-500 font-mono mt-0.5">Agent A + B consensus</p>
           </div>
         </div>
         <p className="text-sm text-zinc-600 leading-relaxed">{result.justification}</p>
@@ -210,7 +210,7 @@ export function Results({ result }: ResultsProps) {
       {/* ── Collapsible Strengths ── */}
       <m.div variants={itemVariants}>
         <CollapsibleList
-          title="Key Strengths"
+          title="Key strengths"
           items={result.strengths}
           accentClass="bg-emerald-500"
           iconClass="bg-emerald-50 border border-emerald-100 group-hover:bg-emerald-100"
@@ -222,7 +222,7 @@ export function Results({ result }: ResultsProps) {
       {/* ── Collapsible Gaps ── */}
       <m.div variants={itemVariants}>
         <CollapsibleList
-          title="Identified Gaps"
+          title="Identified gaps"
           items={result.gaps}
           accentClass="bg-rose-500"
           iconClass="bg-rose-50 border border-rose-100 group-hover:bg-rose-100"
@@ -235,7 +235,7 @@ export function Results({ result }: ResultsProps) {
       {isHighMatch && (
         <m.div
           variants={itemVariants}
-          className="relative overflow-hidden bg-zinc-950 rounded-[2rem] border border-zinc-800 p-8 sm:p-8"
+          className="relative overflow-hidden bg-zinc-950 rounded-3xl border border-zinc-800 p-8 sm:p-8"
         >
 
           <div className="relative flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
@@ -246,13 +246,13 @@ export function Results({ result }: ResultsProps) {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
                 </span>
-                <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-emerald-400">
+                <span className="text-xs font-mono font-semibold text-emerald-400">
                   {result.match_score}% · {verdict.label}
                 </span>
               </div>
 
               {/* Headline */}
-              <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight leading-tight mb-3">
+              <h3 className="text-2xl sm:text-3xl font-medium text-white tracking-tight leading-tight mb-3">
                 {result.match_score >= 85
                   ? "Exceptional alignment. Here's what you're actually getting."
                   : "Strong signal here — let me make the case directly."}
@@ -290,7 +290,7 @@ export function Results({ result }: ResultsProps) {
             <div className="flex flex-row lg:flex-col gap-3 flex-shrink-0 w-full lg:w-auto">
               <a
                 href={`mailto:adityaachinchakar@gmail.com?subject=Let's Talk — [Role Name] at [Company]&body=Hi Aditya,%0A%0AYour compatibility score came back at ${result.match_score}% for a role we have open.%0A%0AWe're hiring for [Role] at [Company]. I'd love to set up a conversation.%0A%0A[Your name]`}
-                className="flex-1 lg:flex-none inline-flex items-center justify-center gap-2 px-7 py-4 bg-white text-zinc-900 font-bold rounded-xl hover:bg-zinc-100 transition-colors shadow-sm text-sm"
+                className="flex-1 lg:flex-none inline-flex items-center justify-center gap-2 px-7 py-4 bg-white text-zinc-900 font-semibold rounded-xl hover:bg-zinc-100 transition-colors shadow-sm text-sm"
               >
                 <Mail strokeWidth={1.5} aria-hidden="true" className="w-4 h-4" />
                 Email Aditya
@@ -314,17 +314,17 @@ export function Results({ result }: ResultsProps) {
       {isMidMatch && (
         <m.div
           variants={itemVariants}
-          className="bg-white rounded-[2rem] border border-zinc-200/60 shadow-[0_4px_20px_-8px_rgb(0,0,0,0.06)] p-8"
+          className="bg-white rounded-3xl border border-zinc-200/60 shadow-[0_4px_20px_-8px_rgb(0,0,0,0.06)] p-8"
         >
           <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-6">
             <div className="flex-1 max-w-xl">
               <div className="flex items-center gap-2 mb-3">
                 <div className="w-2 h-2 rounded-full bg-amber-400" aria-hidden="true" />
-                <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-amber-600">
+                <span className="text-xs font-mono font-semibold text-amber-600">
                   {result.match_score}% · {verdict.label}
                 </span>
               </div>
-              <h3 className="text-xl font-black text-zinc-900 tracking-tight mb-2">
+              <h3 className="text-xl font-medium text-zinc-900 mb-2">
                 Real gaps — and I can address each one directly.
               </h3>
               <p className="text-sm text-zinc-500 leading-relaxed mb-5">
@@ -346,7 +346,7 @@ export function Results({ result }: ResultsProps) {
             <div className="flex flex-row sm:flex-col gap-3 flex-shrink-0 w-full sm:w-auto">
               <a
                 href={`mailto:adityaachinchakar@gmail.com?subject=Compatibility Check — [Role] at [Company]&body=Hi Aditya,%0A%0AI ran the compatibility check and got ${result.match_score}%. I'd like to discuss if there's a fit.%0A%0A[Your name + company]`}
-                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-zinc-900 text-white font-bold rounded-xl hover:bg-zinc-800 transition-colors text-sm"
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-zinc-900 text-white font-semibold rounded-xl hover:bg-zinc-800 transition-colors text-sm"
               >
                 <Mail strokeWidth={1.5} aria-hidden="true" className="w-4 h-4" />
                 Let's Talk Gaps

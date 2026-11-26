@@ -10,16 +10,16 @@ export default function WorkIndex() {
     const explorations = PROJECTS.filter((p) => p.conceptual);
 
     return (
-        <div className="min-h-screen bg-zinc-50 pt-32 pb-24 relative overflow-hidden">
+        <div className="min-h-screen bg-zinc-50 pt-12 md:pt-20 pb-24 relative overflow-hidden">
             {/* Ambient glow orbs */}
 
-            <div className="container mx-auto px-6 max-w-6xl relative z-10">
+            <div className="container mx-auto px-6 relative z-10">
                 {/* Header */}
                 <div className="flex justify-between items-end border-b border-zinc-200/60 pb-8 mb-12">
-                    <TextReveal tag="h1" className="text-4xl md:text-5xl font-black tracking-tighter">
+                    <TextReveal tag="h1" className="text-4xl md:text-5xl font-semibold tracking-tighter">
                         Selected Work
                     </TextReveal>
-                    <span className="font-mono text-zinc-600 font-bold hidden sm:block tracking-widest text-sm">
+                    <span className="font-mono text-zinc-600 font-semibold hidden sm:block tracking-widest text-sm">
                         (0{shipped.length})
                     </span>
                 </div>
@@ -28,25 +28,29 @@ export default function WorkIndex() {
                     initial={{ opacity: 0, y: 16 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.05 }}
-                    className="text-lg text-zinc-600 leading-relaxed font-medium mb-12 max-w-2xl"
+                    className="text-lg text-zinc-600 mb-12 max-w-[65ch]"
                 >
                     Shipped work, accessibility first: two products I built and released myself, then the enterprise AI and design-system engagements behind them.
                 </motion.p>
 
-                <div className="flex flex-col gap-8">
-                    {shipped.map((project, index) => (
-                        <ProjectCard key={project.slug} project={project} index={index} />
-                    ))}
+                {/* Aulys leads as a full row; the rest alternate pairs and one wide row */}
+                <div className="grid md:grid-cols-2 gap-8">
+                    {shipped.map((project, index) => {
+                        const row = index === 0 || index === 3;
+                        return (
+                            <ProjectCard key={project.slug} project={project} index={index} stack={!row} className={row ? "md:col-span-2" : undefined} />
+                        );
+                    })}
                 </div>
 
                 {/* Explorations — self-initiated concept work */}
                 <div className="mt-24">
                     <div className="border-b border-zinc-200/60 pb-6 mb-4">
-                        <h2 className="text-2xl md:text-3xl font-black tracking-tighter text-zinc-900">
+                        <h2 className="text-2xl md:text-3xl font-medium tracking-tighter text-zinc-900">
                             Explorations
                         </h2>
                     </div>
-                    <p className="text-base text-zinc-600 leading-relaxed font-medium mb-10 max-w-2xl">
+                    <p className="text-base text-zinc-600 mb-10 max-w-[65ch]">
                         Self-initiated concept work — strategy and interaction studies, not shipped products.
                     </p>
                     <div className="flex flex-col gap-8">

@@ -9,9 +9,9 @@ export default function AiMatchEnginePage() {
     return (
         <div className="min-h-screen bg-zinc-50 pb-32">
             
-            <div className="pt-32 pb-16">
+            <div className="pt-12 md:pt-20 pb-16">
                 <div className="container mx-auto px-6 max-w-5xl">
-                    <h1 className="text-5xl md:text-6xl font-black tracking-tight mb-6">AI Match Engine</h1>
+                    <h1 className="text-5xl md:text-6xl font-medium tracking-tight mb-6">AI Match Engine</h1>
                 </div>
             </div>
 
@@ -39,7 +39,7 @@ export default function AiMatchEnginePage() {
                     viewport={{ once: true, margin: "-100px" }}
                     className="mb-32"
                 >
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6 text-zinc-900">
+                    <h2 className="text-3xl md:text-4xl font-medium tracking-tight mb-6 text-zinc-900">
                         The matching problem
                     </h2>
                     <div className="prose prose-zinc prose-lg max-w-3xl">
@@ -59,7 +59,7 @@ export default function AiMatchEnginePage() {
                     viewport={{ once: true, margin: "-100px" }}
                     className="mb-32"
                 >
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6 text-zinc-900">
+                    <h2 className="text-3xl md:text-4xl font-medium tracking-tight mb-6 text-zinc-900">
                         The "Agent Console" Pattern
                     </h2>
                     <div className="prose prose-zinc prose-lg max-w-3xl mb-12">
@@ -71,7 +71,7 @@ export default function AiMatchEnginePage() {
                         </p>
                     </div>
                     
-                    <div className="w-full relative mt-16 p-8 bg-zinc-900/5 border border-zinc-200/60 rounded-[3rem] shadow-[inset_0_2px_20px_rgba(0,0,0,0.02)]">
+                    <div className="w-full relative mt-16 p-8 bg-zinc-900/5 border border-zinc-200/60 rounded-3xl shadow-[inset_0_2px_20px_rgba(0,0,0,0.02)]">
                         <EngineUI />
                     </div>
                 </motion.section>
@@ -83,7 +83,7 @@ export default function AiMatchEnginePage() {
                     viewport={{ once: true, margin: "-100px" }}
                     className="mb-32"
                 >
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6 text-zinc-900">
+                    <h2 className="text-3xl md:text-4xl font-medium tracking-tight mb-6 text-zinc-900">
                         Dual-Agent Architecture
                     </h2>
                     <div className="prose prose-zinc prose-lg max-w-3xl mb-12">
@@ -95,22 +95,22 @@ export default function AiMatchEnginePage() {
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                         <div className="col-span-1 md:col-span-2 bg-zinc-100/50 border border-zinc-200 p-8 rounded-3xl">
                             <BrainCircuit strokeWidth={1.5} className="w-8 h-8 text-zinc-600 mb-4" />
-                            <h3 className="text-xl font-bold text-zinc-900 mb-2">The Analyzer</h3>
+                            <h3 className="text-xl font-medium text-zinc-900 mb-2">The Analyzer</h3>
                             <p className="text-zinc-600">Parses the JD against my experience and drafts an initial compatibility score, strengths, and gaps.</p>
                         </div>
                         <div className="col-span-1 bg-zinc-100/50 border border-zinc-200 p-8 rounded-3xl">
                             <Target strokeWidth={1.5} className="w-8 h-8 text-zinc-600 mb-4" />
-                            <h3 className="text-xl font-bold text-zinc-900 mb-2">The Critic</h3>
+                            <h3 className="text-xl font-medium text-zinc-900 mb-2">The Critic</h3>
                             <p className="text-zinc-600">A secondary LLM prompt designed exclusively to find flaws in the Analyzer's logic.</p>
                         </div>
                         <div className="col-span-1 bg-zinc-100/50 border border-zinc-200 p-8 rounded-3xl">
                             <Zap strokeWidth={1.5} className="w-8 h-8 text-zinc-600 mb-4" />
-                            <h3 className="text-xl font-bold text-zinc-900 mb-2">Server-Sent Events</h3>
+                            <h3 className="text-xl font-medium text-zinc-900 mb-2">Server-Sent Events</h3>
                             <p className="text-zinc-600">The route returns a ReadableStream as text/event-stream, so each agent step reaches the UI as it happens instead of after the whole run.</p>
                         </div>
                         <div className="col-span-1 md:col-span-2 bg-zinc-100/50 border border-zinc-200 p-8 rounded-3xl">
                             <Database strokeWidth={1.5} className="w-8 h-8 text-zinc-600 mb-4" />
-                            <h3 className="text-xl font-bold text-zinc-900 mb-2">Supabase Analytics</h3>
+                            <h3 className="text-xl font-medium text-zinc-900 mb-2">Supabase Analytics</h3>
                             <p className="text-zinc-600">Every analyzed JD is stored securely in PostgreSQL to help me track inbound demand.</p>
                         </div>
                     </div>
@@ -123,7 +123,7 @@ export default function AiMatchEnginePage() {
                     viewport={{ once: true, margin: "-100px" }}
                     className="mb-32"
                 >
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6 text-zinc-900">
+                    <h2 className="text-3xl md:text-4xl font-medium tracking-tight mb-6 text-zinc-900">
                         Where it breaks
                     </h2>
                     <div className="prose prose-zinc prose-lg max-w-3xl mb-12">
@@ -148,7 +148,7 @@ export default function AiMatchEnginePage() {
                     <div className="bg-zinc-900 rounded-3xl p-8 text-center relative overflow-hidden border border-zinc-800">
                         
                         <Bot strokeWidth={1.5} className="w-12 h-12 text-zinc-500 mx-auto mb-6 relative z-10" />
-                        <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-6 text-white relative z-10">
+                        <h2 className="text-3xl md:text-4xl font-medium tracking-tight mb-6 text-white relative z-10">
                             What it actually does
                         </h2>
                         <p className="text-xl text-zinc-500 max-w-2xl mx-auto mb-10 relative z-10">

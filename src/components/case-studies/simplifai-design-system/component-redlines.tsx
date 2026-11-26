@@ -15,11 +15,11 @@ export function ComponentRedlines() {
 
                 {/* Header */}
                 <div className="max-w-3xl space-y-5">
-                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-50 border border-violet-200 text-violet-700 text-xs font-bold uppercase tracking-widest">
+                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-50 border border-violet-200 text-violet-700 text-xs font-semibold uppercase tracking-widest">
                         <Ruler className="w-3.5 h-3.5" />
                         Redlines & Specs
                     </div>
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900">
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900">
                         Designed to spec.<br />
                         <span className="">Built to precision.</span>
                     </h2>
@@ -109,7 +109,7 @@ export function ComponentRedlines() {
                                     <ShieldCheck className="w-6 h-6" />
                                 </div>
                                 <div className="space-y-1">
-                                    <h4 className="text-emerald-700 font-bold">WCAG 2.2 AAA Compliant</h4>
+                                    <h4 className="text-emerald-700 font-medium">WCAG 2.2 AAA Compliant</h4>
                                     <p className="text-sm text-emerald-700 leading-relaxed">
                                         Automated checks ensure <span className="font-semibold">4.5:1 contrast</span> and
                                         <span className="font-semibold"> 44px touch targets</span> on all interactive elements.
@@ -125,8 +125,8 @@ export function ComponentRedlines() {
                                     <Zap className="w-6 h-6" />
                                 </div>
                                 <div className="space-y-1">
-                                    <h4 className="text-purple-700 font-bold">Development Velocity</h4>
-                                    <div className="text-3xl font-bold text-zinc-900">28 <span className="text-lg font-normal text-purple-700">components</span></div>
+                                    <h4 className="text-purple-700 font-medium">Development Velocity</h4>
+                                    <div className="text-3xl font-semibold text-zinc-900">28 <span className="text-lg font-normal text-purple-700">components</span></div>
                                     <p className="text-sm text-purple-600">
                                         Assembled from tokens instead of rebuilt per team. Builds got faster; I never instrumented it properly, so there is no number here.
                                     </p>
@@ -166,7 +166,7 @@ function MockAINode({ isInspectMode, onHover }: { isInspectMode: boolean, onHove
                         <p className="text-xs text-zinc-500">v2.1.0 • Stable</p>
                     </div>
                 </div>
-                <div className="px-2 py-1 bg-emerald-500/10 text-emerald-400 text-[10px] uppercase tracking-wider font-bold rounded border border-emerald-500/20">
+                <div className="px-2 py-1 bg-emerald-500/10 text-emerald-400 text-[11px] uppercase tracking-wider font-semibold rounded border border-emerald-500/20">
                     Active
                 </div>
             </div>
@@ -176,7 +176,7 @@ function MockAINode({ isInspectMode, onHover }: { isInspectMode: boolean, onHove
                 onMouseEnter={(e) => { e.stopPropagation(); onHover("body"); }}
                 onMouseLeave={(e) => { e.stopPropagation(); onHover("container"); }}
             >
-                {isInspectMode && <div className="absolute left-6 top-6 bottom-6 w-[1px] bg-pink-500/50"><span className="absolute left-1 top-1/2 -translate-y-1/2 bg-pink-500 text-[10px] text-zinc-900 px-1">24px</span></div>}
+                {isInspectMode && <div className="absolute left-6 top-6 bottom-6 w-[1px] bg-pink-500/50"><span className="absolute left-1 top-1/2 -translate-y-1/2 bg-pink-500 text-[11px] text-zinc-900 px-1">24px</span></div>}
                 {isInspectMode && <div className="absolute right-6 top-6 bottom-6 w-[1px] bg-pink-500/50"></div>}
 
                 <div className="flex gap-2 relative">
@@ -234,19 +234,19 @@ function RedlineOverlay({ type, value, className }: { type: string, value: strin
             {type === 'padding' && (
                 <>
                     <div className="absolute inset-0 border border-blue-500/30 bg-blue-500/5" />
-                    <span className="absolute top-1 left-1 bg-blue-500 text-[9px] text-zinc-900 px-1 rounded-sm">{value}</span>
+                    <span className="absolute top-1 left-1 bg-blue-500 text-[11px] text-zinc-900 px-1 rounded-sm">{value}</span>
                 </>
             )}
             {type === 'size' && (
                 <div className="absolute -right-2 top-1/2 -translate-y-1/2 translate-x-full pl-2 flex items-center">
-                    <span className="bg-pink-500 text-[10px] text-zinc-900 px-1.5 py-0.5 rounded">{value}</span>
+                    <span className="bg-pink-500 text-[11px] text-zinc-900 px-1.5 py-0.5 rounded">{value}</span>
                     <div className="w-2 h-[1px] bg-pink-500 absolute left-0" />
                 </div>
             )}
             {type === 'target' && (
                 <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 translate-y-full pt-1 flex flex-col items-center">
                     <div className="h-2 w-[1px] bg-red-500" />
-                    <span className="bg-red-500 text-[10px] text-zinc-900 px-1.5 py-0.5 rounded whitespace-nowrap">{value}</span>
+                    <span className="bg-red-500 text-[11px] text-zinc-900 px-1.5 py-0.5 rounded whitespace-nowrap">{value}</span>
                 </div>
             )}
         </motion.div>
@@ -301,7 +301,7 @@ function TokenSpecs({ id }: { id: string }) {
             key={id}
             className="space-y-4"
         >
-            <h3 className="font-semibold text-zinc-900 border-b border-zinc-200 pb-2">{data.name}</h3>
+            <h3 className="font-medium text-zinc-900 border-b border-zinc-200 pb-2">{data.name}</h3>
             <ul className="space-y-3">
                 {data.tokens.map((t: any, i: number) => (
                     <li key={i} className="flex justify-between items-center text-sm">

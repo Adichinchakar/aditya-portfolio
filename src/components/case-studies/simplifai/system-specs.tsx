@@ -50,7 +50,7 @@ export function SystemSpecs() {
                         initial={{ opacity: 0, y: 12 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-600 text-sm font-semibold mb-6"
+                        className="inline-flex items-center gap-2 px-4 py-1.5 rounded-lg bg-zinc-100 border border-zinc-200 text-zinc-600 text-sm font-semibold mb-6"
                     >
                         <Settings strokeWidth={1.5} className="w-4 h-4" />
                         System Specs
@@ -61,7 +61,7 @@ export function SystemSpecs() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.05 }}
-                        className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4 max-w-3xl leading-[1.08]"
+                        className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-4 max-w-3xl leading-[1.08]"
                     >
                         Engineered,{" "}
                         <span className="text-zinc-600">not just designed</span>
@@ -99,7 +99,7 @@ export function SystemSpecs() {
                                 <stat.icon className={`w-4 h-4 ${stat.color}`} />
                             </div>
                             <div>
-                                <div className={`text-3xl font-black mb-0.5 ${stat.color}`}>{stat.value}</div>
+                                <div className={`text-3xl font-semibold mb-0.5 ${stat.color}`}>{stat.value}</div>
                                 <div className="text-xs text-zinc-600 font-medium">{stat.label}</div>
                             </div>
                         </motion.div>
@@ -142,8 +142,8 @@ export function SystemSpecs() {
                                                 style={{ backgroundColor: token.swatch }}
                                             />
                                         ) : (
-                                            <span className="w-4 h-4 rounded border border-zinc-200 bg-zinc-100 shrink-0 flex items-center justify-center">
-                                                <span className="text-[7px] font-bold text-zinc-600">{token.type[0]}</span>
+                                            <span className="w-5 h-5 rounded border border-zinc-200 bg-zinc-100 shrink-0 flex items-center justify-center">
+                                                <span className="text-[11px] leading-none font-semibold text-zinc-600">{token.type[0]}</span>
                                             </span>
                                         )}
                                         <span className="font-mono text-xs text-zinc-600 font-semibold">{token.name}</span>
@@ -162,7 +162,7 @@ export function SystemSpecs() {
                         transition={{ delay: 0.15 }}
                         className="rounded-2xl border border-zinc-200 bg-zinc-50 p-8 flex flex-col gap-6 shadow-[0_4px_20px_rgb(0,0,0,0.04)]"
                     >
-                        <p className="text-xs uppercase tracking-widest text-zinc-600 font-bold">Component Annotation</p>
+                        <p className="text-xs text-zinc-600 font-semibold">Component annotation</p>
 
                         {/* The annotated button */}
                         <div className="relative flex justify-center items-center py-12 rounded-xl bg-white border border-zinc-200">
@@ -176,7 +176,7 @@ export function SystemSpecs() {
                             <div className="relative z-10 flex flex-col items-center gap-4">
                                 {/* Top annotation — radius */}
                                 <div className="flex flex-col items-center">
-                                    <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold text-zinc-600 shadow-sm">
+                                    <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-lg text-xs font-mono font-semibold text-zinc-600 shadow-sm">
                                         border-radius: var(--radius-md)
                                     </div>
                                     <div className="h-6 w-px border-l border-dashed border-zinc-300 mt-1" />
@@ -186,7 +186,7 @@ export function SystemSpecs() {
                                 <div className="relative flex items-center gap-0">
                                     {/* Left callout */}
                                     <div className="flex items-center mr-3 absolute right-full">
-                                        <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold text-zinc-600 shadow-sm whitespace-nowrap">
+                                        <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-lg text-xs font-mono font-semibold text-zinc-600 shadow-sm whitespace-nowrap">
                                             :focus-visible ring
                                         </div>
                                         <div className="w-6 h-px border-t border-dashed border-zinc-300" />
@@ -203,7 +203,7 @@ export function SystemSpecs() {
                                     {/* Right callout */}
                                     <div className="flex items-center ml-3 absolute left-full">
                                         <div className="w-6 h-px border-t border-dashed border-zinc-300" />
-                                        <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold text-zinc-600 shadow-sm flex items-center gap-1.5 whitespace-nowrap">
+                                        <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-lg text-xs font-mono font-semibold text-zinc-600 shadow-sm flex items-center gap-1.5 whitespace-nowrap">
                                             <span className="w-2.5 h-2.5 rounded-full bg-zinc-900 shrink-0" />
                                             var(--color-primary)
                                         </div>
@@ -213,7 +213,7 @@ export function SystemSpecs() {
                                 {/* Bottom annotation — WCAG */}
                                 <div className="flex flex-col items-center">
                                     <div className="h-6 w-px border-l border-dashed border-zinc-300 mb-1" />
-                                    <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold text-zinc-900 shadow-sm flex items-center gap-1.5">
+                                    <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-lg text-xs font-mono font-semibold text-zinc-900 shadow-sm flex items-center gap-1.5">
                                         <span className="w-2 h-2 rounded-full bg-zinc-900 animate-pulse" />
                                         WCAG 2.2 AA — 7.2:1 contrast
                                     </div>
@@ -230,7 +230,7 @@ export function SystemSpecs() {
                             ].map((s) => (
                                 <div key={s.label} className="rounded-xl bg-white border border-zinc-200 p-3 text-center">
                                     <div className="text-xs text-zinc-600 font-medium mb-1">{s.label}</div>
-                                    <div className="font-mono text-xs font-bold text-zinc-800">{s.value}</div>
+                                    <div className="font-mono text-xs font-semibold text-zinc-800">{s.value}</div>
                                 </div>
                             ))}
                         </div>
@@ -252,7 +252,7 @@ export function SystemSpecs() {
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.07 }}
-                            className={`flex items-center gap-2 px-4 py-2.5 rounded-full border text-sm font-semibold ${badge.bg} ${badge.color}`}
+                            className={`flex items-center gap-2 px-4 py-2.5 rounded-lg border text-sm font-semibold ${badge.bg} ${badge.color}`}
                         >
                             <badge.icon className="w-4 h-4" />
                             {badge.label}

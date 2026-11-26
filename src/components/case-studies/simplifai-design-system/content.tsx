@@ -23,7 +23,7 @@ const summaryItems = [
         iconColor: "text-zinc-600",
         spotlight: "rgba(99, 102, 241, 0.10)",
         hoverBorder: "hover:border-zinc-300/50",
-        label: "My Role",
+        label: "My role",
         content: (
             <p className="text-lg font-semibold text-zinc-900 leading-snug">
                 Design Systems Lead — created the token architecture, built Figma libraries, and guided React component implementation.
@@ -37,7 +37,7 @@ const summaryItems = [
         iconColor: "text-zinc-600",
         spotlight: "rgba(16, 185, 129, 0.10)",
         hoverBorder: "hover:border-zinc-300/50",
-        label: "Timeline & Scope",
+        label: "Timeline & scope",
         content: (
             <>
                 <p className="text-lg font-semibold text-zinc-900">8 Months</p>
@@ -58,7 +58,7 @@ const summaryItems = [
                 {["Figma", "Storybook", "React", "Tailwind CSS", "Design Tokens"].map((tool) => (
                     <span
                         key={tool}
-                        className="px-3 py-1.5 rounded-full bg-white/70 border border-zinc-200 text-xs font-semibold text-zinc-700 shadow-sm"
+                        className="px-3 py-1.5 rounded-lg bg-white/70 border border-zinc-200 text-xs font-semibold text-zinc-700 shadow-sm"
                     >
                         {tool}
                     </span>
@@ -93,8 +93,8 @@ export default function SimplifaiDesignSystemPage() {
             <ProblemContext />
             <section className="py-24 md:py-32 px-6 bg-zinc-50">
                 <div className="container mx-auto max-w-4xl">
-                    <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">02 — System Anatomy</p>
-                    <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-zinc-900 mb-3">The Design System</h2>
+                    <p className="text-xs font-mono font-semibold text-zinc-600 mb-4">02 — System anatomy</p>
+                    <h2 className="text-3xl md:text-4xl font-medium tracking-tight text-zinc-900 mb-3">The Design System</h2>
                     <p className="text-lg text-zinc-500 mb-12 max-w-2xl">Color tokens, type scale, and components — from a single Figma library that eliminated 3 separate design files and 5 teams working in silos.</p>
                     <SystemPreview />
                 </div>

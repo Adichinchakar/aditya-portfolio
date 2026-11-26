@@ -55,7 +55,7 @@ export function JourneyMap() {
                         initial={{ opacity: 0, scale: 0.9 }}
                         whileInView={{ opacity: 1, scale: 1 }}
                         viewport={{ once: true }}
-                        className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-600 text-sm font-semibold mb-6 shadow-sm"
+                        className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-zinc-100 border border-zinc-200 text-zinc-600 text-sm font-semibold mb-6 shadow-sm"
                     >
                         The "Messy Middle"
                     </motion.div>
@@ -64,7 +64,7 @@ export function JourneyMap() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.1 }}
-                        className="text-4xl md:text-5xl font-black text-zinc-900 tracking-tight"
+                        className="text-4xl md:text-5xl font-medium text-zinc-900 tracking-tight"
                     >
                         Fixing the Care Continuum.
                     </motion.h2>
@@ -86,7 +86,7 @@ export function JourneyMap() {
 
                         <div className="flex flex-col md:flex-row gap-8 relative z-10">
                             <div className="md:w-48 shrink-0 flex items-center md:justify-end md:pr-8 md:border-r-2 border-zinc-200">
-                                <h3 className="text-2xl font-black text-zinc-500 tracking-tight">Before</h3>
+                                <h3 className="text-2xl font-medium text-zinc-500">Before</h3>
                             </div>
 
                             <div className="grid md:grid-cols-3 gap-6 flex-1">
@@ -102,7 +102,7 @@ export function JourneyMap() {
                                         <div className={`w-10 h-10 rounded-xl flex items-center justify-center mb-4 border ${step.color}`}>
                                             <step.icon className="w-5 h-5" />
                                         </div>
-                                        <h4 className="text-zinc-900 font-bold mb-2">{step.title}</h4>
+                                        <h4 className="text-zinc-900 font-medium mb-2">{step.title}</h4>
                                         <p className="text-sm text-zinc-500 font-medium leading-relaxed">{step.desc}</p>
 
                                         {i < OLD_JOURNEY.length - 1 && (
@@ -120,7 +120,7 @@ export function JourneyMap() {
 
                         <div className="flex flex-col md:flex-row gap-8 relative z-10">
                             <div className="md:w-48 shrink-0 flex items-center md:justify-end md:pr-8 md:border-r-2 border-zinc-200">
-                                <h3 className="text-2xl font-black text-zinc-600 tracking-tight">MedSecure</h3>
+                                <h3 className="text-2xl font-medium text-zinc-600">MedSecure</h3>
                             </div>
 
                             <div className="grid md:grid-cols-3 gap-6 flex-1">
@@ -139,7 +139,7 @@ export function JourneyMap() {
                                         <div className={`w-10 h-10 rounded-xl flex items-center justify-center mb-4 border ${step.color}`}>
                                             <step.icon className="w-5 h-5" />
                                         </div>
-                                        <h4 className="text-zinc-900 font-bold mb-2">{step.title}</h4>
+                                        <h4 className="text-zinc-900 font-medium mb-2">{step.title}</h4>
                                         <p className="text-sm text-zinc-500 font-medium leading-relaxed">{step.desc}</p>
 
                                         {i < NEW_JOURNEY.length - 1 && (

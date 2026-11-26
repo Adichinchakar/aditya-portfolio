@@ -80,7 +80,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
   };
 
   return (
-    <div className="w-full bg-white rounded-[2rem] border border-zinc-200/60 shadow-[0_8px_40px_-12px_rgb(0,0,0,0.07)] overflow-hidden">
+    <div className="w-full bg-white rounded-3xl border border-zinc-200/60 shadow-[0_8px_40px_-12px_rgb(0,0,0,0.07)] overflow-hidden">
 
       {/* Header */}
       <div className="flex items-center justify-between px-7 pt-6 pb-5">
@@ -90,8 +90,8 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
             <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-indigo-500" />
           </div>
           <div>
-            <h3 className="text-sm font-bold text-zinc-900">AI Analysis in Progress</h3>
-            <p className="text-[10px] font-mono text-zinc-500 mt-0.5">Multi-agent · NVIDIA NIM Orchestrator</p>
+            <h3 className="text-sm font-medium text-zinc-900">AI Analysis in Progress</h3>
+            <p className="text-xs font-mono text-zinc-500 mt-0.5">Multi-agent · NVIDIA NIM Orchestrator</p>
           </div>
         </div>
         <div className="flex items-center gap-3">
@@ -102,7 +102,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
           {onAbort && (
             <button
               onClick={onAbort}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-100 hover:bg-rose-50 border border-zinc-200 hover:border-rose-200 text-zinc-500 hover:text-rose-500 transition-all duration-200 text-[10px] font-mono font-bold uppercase tracking-wider"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-100 hover:bg-rose-50 border border-zinc-200 hover:border-rose-200 text-zinc-500 hover:text-rose-500 transition-all duration-200 text-xs font-mono font-semibold"
               aria-label="Stop analysis"
             >
               <Square strokeWidth={1.5} aria-hidden="true" className="w-4 h-4 fill-current" />
@@ -124,7 +124,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
                   <div className={`w-full h-[3px] rounded-full transition-all duration-700 ${
                     isDone ? 'bg-indigo-500' : isActive ? 'bg-indigo-400/60 animate-pulse' : 'bg-zinc-200'
                   }`} />
-                  <span className={`text-[9px] font-mono font-bold uppercase tracking-wider text-center whitespace-nowrap transition-colors duration-300 ${
+                  <span className={`text-xs font-mono font-semibold text-center whitespace-nowrap transition-colors duration-300 ${
                     isDone ? 'text-indigo-500' : isActive ? 'text-zinc-700' : 'text-zinc-500'
                   }`}>
                     {stage}
@@ -154,7 +154,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
           <div className="flex items-center justify-between mb-2.5">
             <div className="flex items-center gap-2">
               <Terminal strokeWidth={1.5} aria-hidden="true" className={`w-3.5 h-3.5 ${agents.a.state === 'active' ? 'text-indigo-500' : 'text-zinc-500'}`} />
-              <span className={`text-[10px] font-mono font-bold uppercase tracking-wider ${agents.a.state === 'active' ? 'text-indigo-700' : 'text-zinc-500'}`}>
+              <span className={`text-xs font-mono font-semibold ${agents.a.state === 'active' ? 'text-indigo-700' : 'text-zinc-500'}`}>
                 Agent A · Analyzer
               </span>
             </div>
@@ -168,16 +168,16 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
               <CheckCircle strokeWidth={1.5} aria-label="Agent A complete" className="w-4 h-4 text-emerald-500" />
             )}
           </div>
-          <p className="text-[11px] text-zinc-500 leading-snug line-clamp-2">
+          <p className="text-xs text-zinc-500 leading-snug line-clamp-2">
             {agents.a.lastMsg}
           </p>
           <div className="mt-2.5 flex items-center justify-between">
-            <div className={`text-[9px] font-mono font-bold uppercase tracking-wider ${
+            <div className={`text-xs font-mono font-semibold ${
               agents.a.state === 'active' ? 'text-indigo-500' : agents.a.state === 'done' ? 'text-emerald-500' : 'text-zinc-500'
             }`}>
               {agents.a.label}
             </div>
-            <div className={`text-[8px] font-mono font-bold uppercase tracking-wider px-1.5 py-0.5 rounded-sm ${
+            <div className={`text-xs font-mono font-semibold px-1.5 py-0.5 rounded-sm ${
               agents.a.state === 'done' ? 'bg-emerald-100/50 text-emerald-600' : 'bg-zinc-100 text-zinc-500'
             }`}>
               {agents.a.state === 'active' ? 'Running' : agents.a.state === 'done' ? 'Done' : 'Idle'}
@@ -196,7 +196,7 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
           <div className="flex items-center justify-between mb-2.5">
             <div className="flex items-center gap-2">
               <Cpu strokeWidth={1.5} aria-hidden="true" className={`w-3.5 h-3.5 ${agents.b.state === 'active' ? 'text-violet-500' : 'text-zinc-500'}`} />
-              <span className={`text-[10px] font-mono font-bold uppercase tracking-wider ${agents.b.state === 'active' ? 'text-violet-700' : 'text-zinc-500'}`}>
+              <span className={`text-xs font-mono font-semibold ${agents.b.state === 'active' ? 'text-violet-700' : 'text-zinc-500'}`}>
                 Agent B · Critic
               </span>
             </div>
@@ -210,16 +210,16 @@ export function AgentConsole({ logs, onAbort }: AgentConsoleProps) {
               <CheckCircle strokeWidth={1.5} aria-label="Agent B complete" className="w-4 h-4 text-emerald-500" />
             )}
           </div>
-          <p className="text-[11px] text-zinc-500 leading-snug line-clamp-2">
+          <p className="text-xs text-zinc-500 leading-snug line-clamp-2">
             {agents.b.lastMsg}
           </p>
           <div className="mt-2.5 flex items-center justify-between">
-            <div className={`text-[9px] font-mono font-bold uppercase tracking-wider ${
+            <div className={`text-xs font-mono font-semibold ${
               agents.b.state === 'active' ? 'text-violet-500' : agents.b.state === 'done' ? 'text-emerald-500' : 'text-zinc-500'
             }`}>
               {agents.b.label}
             </div>
-            <div className={`text-[8px] font-mono font-bold uppercase tracking-wider px-1.5 py-0.5 rounded-sm ${
+            <div className={`text-xs font-mono font-semibold px-1.5 py-0.5 rounded-sm ${
               agents.b.state === 'active' ? 'bg-rose-100/50 text-rose-600' : 'bg-zinc-100 text-zinc-500'
             }`}>
               {agents.b.state === 'active' ? 'Reviewing' : agents.b.state === 'done' ? 'Done' : 'Idle'}

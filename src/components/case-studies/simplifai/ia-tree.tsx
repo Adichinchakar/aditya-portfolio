@@ -113,7 +113,7 @@ export function IATree() {
                     viewport={{ once: true }}
                     className="flex items-center gap-2 mb-6"
                 >
-                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-zinc-100 border border-zinc-200 text-zinc-600 text-sm font-bold uppercase tracking-widest">
+                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-lg bg-zinc-100 border border-zinc-200 text-zinc-600 text-sm font-semibold">
                         <Layers strokeWidth={1.5} className="w-4 h-4" />
                         Chapter 2 — Structure
                     </div>
@@ -124,7 +124,7 @@ export function IATree() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: 0.05 }}
-                    className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4 max-w-3xl leading-[1.08]"
+                    className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-4 max-w-3xl leading-[1.08]"
                 >
                     Turning 6 scattered tools{" "}
                     <span className="">
@@ -150,7 +150,7 @@ export function IATree() {
                             <button
                                 key={v}
                                 onClick={() => setView(v)}
-                                className={`px-5 py-2 rounded-lg text-sm font-bold transition-all duration-300 ${view === v
+                                className={`px-5 py-2 rounded-lg text-sm font-semibold transition-all duration-300 ${view === v
                                     ? "bg-white text-zinc-900 shadow-sm border border-zinc-200"
                                     : "text-zinc-600 hover:text-zinc-800"
                                     }`}
@@ -161,14 +161,14 @@ export function IATree() {
                     </div>
 
                     <div className="flex items-center gap-3 flex-wrap">
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-100 border border-zinc-200">
-                            <span className="text-zinc-900 font-black text-sm">68%</span>
+                        <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-zinc-100 border border-zinc-200">
+                            <span className="text-zinc-900 font-semibold text-sm">68%</span>
                             <span className="text-zinc-900 text-xs font-medium">fewer navigation steps</span>
                         </div>
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-100 border border-zinc-200">
-                            <span className="text-zinc-900 font-black text-sm">6 apps</span>
+                        <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-zinc-100 border border-zinc-200">
+                            <span className="text-zinc-900 font-semibold text-sm">6 apps</span>
                             <ArrowRight strokeWidth={1.5} className="w-4 h-4 text-zinc-600" />
-                            <span className="text-zinc-900 font-black text-sm">1 dashboard</span>
+                            <span className="text-zinc-900 font-semibold text-sm">1 dashboard</span>
                         </div>
                     </div>
                 </div>
@@ -186,7 +186,7 @@ export function IATree() {
                             transition={{ duration: 0.3 }}
                             className="rounded-3xl border border-zinc-200 bg-zinc-100/60 p-8"
                         >
-                            <p className="text-xs uppercase tracking-widest text-zinc-500 font-bold mb-6">
+                            <p className="text-xs text-zinc-500 font-semibold mb-6">
                                 User&apos;s old workflow — 6 disconnected tools, zero unified view
                             </p>
 
@@ -204,8 +204,8 @@ export function IATree() {
                                             <tool.icon className={`w-4 h-4 ${tool.color}`} />
                                         </div>
                                         <div className="min-w-0">
-                                            <div className={`text-xs font-bold ${tool.color} truncate`}>{tool.label}</div>
-                                            <div className="text-[10px] text-zinc-600 font-mono mt-1 flex items-center gap-1">
+                                            <div className={`text-xs font-semibold ${tool.color} truncate`}>{tool.label}</div>
+                                            <div className="text-xs text-zinc-600 font-mono mt-1 flex items-center gap-1">
                                                 <AlertCircle strokeWidth={1.5} className="w-4 h-4 text-zinc-500 shrink-0" />
                                                 manually {tool.arrow}
                                             </div>
@@ -217,8 +217,8 @@ export function IATree() {
                             <div className="p-4 rounded-2xl bg-zinc-100 border border-zinc-200 flex items-start gap-3">
                                 <AlertCircle strokeWidth={1.5} className="w-4 h-4 text-zinc-600 shrink-0 mt-0.5" />
                                 <p className="text-sm text-zinc-900 font-medium">
-                                    <span className="font-bold">Result:</span> No single source of truth.
-                                    Users spent an average of <span className="font-bold">3.2 hours/day</span> context-switching between tools — zero visibility into workflow status.
+                                    <span className="font-semibold">Result:</span> No single source of truth.
+                                    Users spent an average of <span className="font-semibold">3.2 hours/day</span> context-switching between tools — zero visibility into workflow status.
                                 </p>
                             </div>
                         </motion.div>
@@ -240,17 +240,17 @@ export function IATree() {
                         >
                             {/* Hint */}
                             <div className="flex items-center gap-2 mb-8">
-                                <p className="text-xs uppercase tracking-widest text-zinc-600 font-bold">
-                                    Redesigned IA — Simplifai Dashboard
+                                <p className="text-xs text-zinc-600 font-semibold">
+                                    Redesigned IA — Simplifai dashboard
                                 </p>
-                                <div className="ml-auto flex items-center gap-1.5 text-[11px] text-zinc-600 font-medium">
+                                <div className="ml-auto flex items-center gap-1.5 text-xs text-zinc-600 font-medium">
                                     <MousePointer2 strokeWidth={1.5} className="w-4 h-4" />
                                     Click a section to explore
                                 </div>
                             </div>
 
                             {/* Root Tree Wrapper for Mobile Scroll */}
-                            <div className="overflow-x-auto -mx-8 px-8 md:mx-0 md:px-0 pb-4">
+                            <div className="overflow-x-auto -mx-8 px-8 md:px-2 md:-mx-2 pt-2 pb-4">
                                 <div className="min-w-[650px] md:min-w-0">
                                     {/* Root */}
                                     <div className="flex flex-col items-center">
@@ -258,7 +258,7 @@ export function IATree() {
                                             initial={{ opacity: 0, scale: 0.9 }}
                                             animate={{ opacity: 1, scale: 1 }}
                                             transition={{ type: "spring", stiffness: 300, damping: 22 }}
-                                            className="flex items-center gap-3 px-6 py-3 rounded-2xl bg-zinc-900 text-white font-bold text-sm shadow-lg border border-zinc-700"
+                                            className="flex items-center gap-3 px-6 py-3 rounded-2xl bg-zinc-900 text-white font-semibold text-sm shadow-lg border border-zinc-700"
                                         >
                                             <div className="w-7 h-7 rounded-lg bg-zinc-900 flex items-center justify-center">
                                                 <Zap strokeWidth={1.5} className="w-4 h-4 text-white" />
@@ -303,7 +303,7 @@ export function IATree() {
                                                                 <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${isOpen ? `bg-white` : "bg-zinc-50 border border-zinc-200"}`}>
                                                                     <node.icon className={`w-5 h-5 ${isOpen ? node.color : "text-zinc-600"}`} />
                                                                 </div>
-                                                                <span className={`text-xs font-bold ${isOpen ? node.color : "text-zinc-600"}`}>
+                                                                <span className={`text-xs font-semibold ${isOpen ? node.color : "text-zinc-600"}`}>
                                                                     {node.label}
                                                                 </span>
                                                                 <ChevronDown strokeWidth={1.5}
@@ -339,8 +339,8 @@ export function IATree() {
                                                                                         <child.icon className={`w-3 h-3 ${node.color}`} />
                                                                                     </div>
                                                                                     <div className="min-w-0">
-                                                                                        <div className={`text-[11px] font-bold ${node.color} truncate`}>{child.label}</div>
-                                                                                        <div className="text-[10px] text-zinc-600 mt-0.5 truncate">{child.detail}</div>
+                                                                                        <div className={`text-xs font-semibold ${node.color} truncate`}>{child.label}</div>
+                                                                                        <div className="text-xs text-zinc-600 mt-0.5 truncate">{child.detail}</div>
                                                                                     </div>
                                                                                 </motion.div>
                                                                             ))}
@@ -365,12 +365,12 @@ export function IATree() {
                                 className="mt-8 p-4 rounded-2xl bg-zinc-100 border border-zinc-200 flex items-start gap-3"
                             >
                                 <div className="w-5 h-5 rounded-full bg-zinc-900 flex items-center justify-center mt-0.5 shrink-0">
-                                    <span className="text-white text-[10px] font-black">✓</span>
+                                    <span className="text-white text-xs font-semibold">✓</span>
                                 </div>
                                 <p className="text-sm text-zinc-900 font-medium">
-                                    <span className="font-bold">Result:</span> Everything a user needs is accessible within{" "}
-                                    <span className="font-bold">2 clicks</span> from the dashboard.
-                                    Zero context switching. <span className="font-bold">68% fewer navigation steps</span> measured in usability testing.
+                                    <span className="font-semibold">Result:</span> Everything a user needs is accessible within{" "}
+                                    <span className="font-semibold">2 clicks</span> from the dashboard.
+                                    Zero context switching. <span className="font-semibold">68% fewer navigation steps</span> measured in usability testing.
                                 </p>
                             </motion.div>
                         </motion.div>

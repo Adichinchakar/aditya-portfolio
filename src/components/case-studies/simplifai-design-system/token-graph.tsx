@@ -32,7 +32,7 @@ const primitives: Primitive[] = [
     { id: "c-brand", label: "purple-600", raw: "#7C3AED", type: "color", preview: "#7C3AED" },
     { id: "c-surface", label: "zinc-50", raw: "#FAFAFA", type: "color", preview: "#FAFAFA" },
     { id: "c-text", label: "zinc-900", raw: "#18181B", type: "color", preview: "#18181B" },
-    { id: "t-heading", label: "font-black", raw: "900", type: "type", preview: "" },
+    { id: "t-heading", label: "font-semibold", raw: "900", type: "type", preview: "" },
     { id: "t-body", label: "text-sm", raw: "14px", type: "type", preview: "" },
     { id: "s-gap", label: "space-4", raw: "16px", type: "space", preview: "" },
     { id: "s-radius", label: "rounded-lg", raw: "8px", type: "space", preview: "" },
@@ -90,17 +90,17 @@ export function TokenGraph() {
                         initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-50 border border-purple-200 text-purple-700 text-xs font-bold uppercase tracking-widest mb-6"
+                        className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-purple-50 border border-purple-200 text-purple-700 text-xs font-semibold mb-6"
                     >
                         <Palette className="w-3.5 h-3.5" />
-                        Token Architecture
+                        Token architecture
                     </motion.div>
                     <motion.h2
                         initial={{ opacity: 0, y: 10 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.05 }}
-                        className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4"
+                        className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-4"
                     >
                         One change.<br />
                         <span className="">
@@ -129,7 +129,7 @@ export function TokenGraph() {
 
                         {/* Column 1: Primitives */}
                         <div>
-                            <div className="text-[10px] font-bold uppercase tracking-widest text-zinc-500 mb-5 text-center">Primitive Tokens</div>
+                            <div className="text-xs font-semibold text-zinc-500 mb-5 text-center">Primitive tokens</div>
                             <div className="space-y-3">
                                 {primitives.map((p) => {
                                     const lit = !isHighlighting || litPrimitives.has(p.id);
@@ -153,7 +153,7 @@ export function TokenGraph() {
                                             </div>
                                             <div className="overflow-hidden">
                                                 <div className="text-xs font-mono font-semibold text-zinc-700 truncate">{p.label}</div>
-                                                <div className="text-[10px] text-zinc-500 truncate">{p.raw}</div>
+                                                <div className="text-xs text-zinc-500 truncate">{p.raw}</div>
                                             </div>
                                         </button>
                                     );
@@ -168,7 +168,7 @@ export function TokenGraph() {
 
                         {/* Column 2: Semantic tokens */}
                         <div>
-                            <div className="text-[10px] font-bold uppercase tracking-widest text-purple-600 mb-5 text-center">Semantic Tokens</div>
+                            <div className="text-xs font-semibold text-purple-600 mb-5 text-center">Semantic tokens</div>
                             <div className="space-y-3">
                                 {semantics.map((s) => {
                                     const lit = !isHighlighting || litSemantics.has(s.id);
@@ -185,7 +185,7 @@ export function TokenGraph() {
                                             </div>
                                             <div className="overflow-hidden">
                                                 <div className={`text-xs font-mono font-semibold truncate ${lit ? "text-purple-700" : "text-zinc-500"}`}>{s.label}</div>
-                                                <div className="text-[10px] text-zinc-500 truncate">{s.alias}</div>
+                                                <div className="text-xs text-zinc-500 truncate">{s.alias}</div>
                                             </div>
                                         </div>
                                     );
@@ -200,7 +200,7 @@ export function TokenGraph() {
 
                         {/* Column 3: Components */}
                         <div>
-                            <div className="text-[10px] font-bold uppercase tracking-widest text-blue-700 mb-5 text-center">Components</div>
+                            <div className="text-xs font-semibold text-blue-700 mb-5 text-center">Components</div>
                             <div className="space-y-3">
                                 {components.map((c) => {
                                     const isActive = activeComponent === c.id;
@@ -220,7 +220,7 @@ export function TokenGraph() {
                                                 }`}
                                         >
                                             <span>{c.id}</span>
-                                            <span className="text-[10px] font-mono font-normal text-zinc-500">{c.uses.length} tokens</span>
+                                            <span className="text-xs font-mono font-normal text-zinc-500">{c.uses.length} tokens</span>
                                         </button>
                                     );
                                 })}

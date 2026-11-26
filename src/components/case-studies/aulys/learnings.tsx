@@ -12,10 +12,10 @@ export function Learnings() {
                     viewport={{ once: true }}
                     className="mb-16"
                 >
-                    <p className="text-xs font-mono font-bold text-zinc-600 uppercase tracking-[0.2em] mb-4">
+                    <p className="text-xs font-mono font-semibold text-zinc-600 mb-4">
                         06 — Reflection
                     </p>
-                    <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-6">
+                    <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
                         What I&apos;d Do Differently
                     </h2>
                     <p className="text-xl text-zinc-700 leading-relaxed max-w-2xl">
@@ -29,7 +29,7 @@ export function Learnings() {
                             icon: BookOpen,
                             color: "text-zinc-600",
                             bg: "bg-zinc-900/10",
-                            label: "Design Constraint",
+                            label: "Design constraint",
                             heading: "Figma plugin API shapes every interaction decision",
                             body: "The plugin runtime has no background threads — every scan must complete synchronously within a 60fps canvas budget. This ruled out streaming results, forced a batch-scan model, and made the progressive reveal of violations (grouped, not streamed) a technical necessity, not just a UX preference."
                         },
@@ -56,13 +56,13 @@ export function Learnings() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.1 }}
-                            className="p-8 rounded-[2rem] bg-zinc-50 border border-zinc-100 hover:border-zinc-200 transition-colors"
+                            className="p-8 rounded-3xl bg-zinc-50 border border-zinc-100 hover:border-zinc-200 transition-colors"
                         >
                             <div className={`w-12 h-12 rounded-2xl flex items-center justify-center mb-5 ${item.bg}`}>
                                 <item.icon className={`w-6 h-6 ${item.color}`} />
                             </div>
-                            <span className={`text-xs font-bold uppercase tracking-widest ${item.color} mb-2 block`}>{item.label}</span>
-                            <h3 className="text-base font-bold text-zinc-900 mb-3 leading-snug">{item.heading}</h3>
+                            <span className={`text-xs font-semibold ${item.color} mb-2 block`}>{item.label}</span>
+                            <h3 className="text-base font-medium text-zinc-900 mb-3 leading-snug">{item.heading}</h3>
                             <p className="text-zinc-700 text-sm leading-relaxed">{item.body}</p>
                         </motion.div>
                     ))}
@@ -73,9 +73,9 @@ export function Learnings() {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="p-8 rounded-[2rem] bg-zinc-900 text-white"
+                    className="p-8 rounded-3xl bg-zinc-900 text-white"
                 >
-                    <p className="text-xl font-bold max-w-2xl leading-relaxed mb-4">
+                    <p className="text-xl font-semibold max-w-2xl leading-relaxed mb-4">
                         Aulys is still evolving. The CI/CD platform is in active development — and with 30 beta designers giving live feedback, it&apos;s going in the right direction.
                     </p>
                     <p className="text-sm text-zinc-500 max-w-2xl leading-relaxed mb-4">

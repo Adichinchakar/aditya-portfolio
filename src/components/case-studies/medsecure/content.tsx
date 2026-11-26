@@ -28,7 +28,7 @@ const summaryItems = [
         iconColor: "text-zinc-600",
         spotlight: "rgba(59, 130, 246, 0.10)",
         hoverBorder: "hover:border-zinc-300/50",
-        label: "My Role",
+        label: "My role",
         content: (
             <p className="text-lg font-semibold text-zinc-900 leading-snug">
                 Lead Product Designer — shaped the patient-provider UX, offline architecture, and ABDM integration.
@@ -42,7 +42,7 @@ const summaryItems = [
         iconColor: "text-zinc-600",
         spotlight: "rgba(16, 185, 129, 0.10)",
         hoverBorder: "hover:border-zinc-300/50",
-        label: "Timeline & Scope",
+        label: "Timeline & scope",
         content: (
             <>
                 <p className="text-lg font-semibold text-zinc-900">12 Weeks</p>
@@ -63,7 +63,7 @@ const summaryItems = [
                 {["Figma", "React Native", "Blockchain", "ABDM Guidelines"].map((tool) => (
                     <span
                         key={tool}
-                        className="px-3 py-1.5 rounded-full bg-white/70 border border-zinc-200 text-xs font-semibold text-zinc-700 shadow-sm"
+                        className="px-3 py-1.5 rounded-lg bg-white/70 border border-zinc-200 text-xs font-semibold text-zinc-700 shadow-sm"
                     >
                         {tool}
                     </span>
@@ -157,8 +157,8 @@ export default function MedSecurePage() {
                         viewport={{ once: true }}
                         className="mb-12"
                     >
-                        <p className="text-xs font-mono font-bold text-[#005EB8] uppercase tracking-[0.2em] mb-4">10 — Reflections</p>
-                        <h2 className="text-4xl font-black tracking-tighter text-zinc-900">What Failed & What I'd Change</h2>
+                        <p className="text-xs font-mono font-semibold text-[#005EB8] mb-4">10 — Reflections</p>
+                        <h2 className="text-4xl font-medium tracking-tighter text-zinc-900">What Failed & What I'd Change</h2>
                     </motion.div>
 
                     <div className="space-y-6">
@@ -169,14 +169,14 @@ export default function MedSecurePage() {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: i * 0.1 }}
-                                className="rounded-[1.5rem] border border-zinc-200 bg-zinc-50/50 p-8"
+                                className="rounded-3xl border border-zinc-200 bg-zinc-50/50 p-8"
                             >
                                 <div className="flex items-start gap-4">
                                     <div className={`w-10 h-10 rounded-2xl flex items-center justify-center shrink-0 ${item.iconBg}`}>
                                         <item.icon className={`w-5 h-5 ${item.iconColor}`} />
                                     </div>
                                     <div>
-                                        <h3 className="text-lg font-bold text-zinc-900 mb-3">{item.heading}</h3>
+                                        <h3 className="text-lg font-medium text-zinc-900 mb-3">{item.heading}</h3>
                                         <p className="text-zinc-600 leading-relaxed">{item.body}</p>
                                     </div>
                                 </div>

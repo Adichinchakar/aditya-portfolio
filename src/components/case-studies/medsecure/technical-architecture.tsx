@@ -62,10 +62,10 @@ export function TechnicalArchitecture() {
                     viewport={{ once: true }}
                     className="mb-16"
                 >
-                    <p className="text-xs font-mono font-bold text-zinc-900 uppercase tracking-[0.2em] mb-4">
-                        04 — Technical Architecture
+                    <p className="text-xs font-mono font-semibold text-zinc-900 mb-4">
+                        04 — Technical architecture
                     </p>
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-white mb-6">
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-white mb-6">
                         How MedSecure Works
                     </h2>
                     <p className="text-xl text-zinc-500 max-w-2xl leading-relaxed">
@@ -85,8 +85,8 @@ export function TechnicalArchitecture() {
                                     transition={{ delay: i * 0.1 }}
                                     className="flex-1 min-w-[180px] p-5 text-center"
                                 >
-                                    <div className="text-4xl font-black text-zinc-900/40 mb-2 tracking-tighter">{s.step}</div>
-                                    <div className="font-bold text-white text-sm mb-1">{s.label}</div>
+                                    <div className="text-4xl font-semibold text-zinc-900/40 mb-2 tracking-tighter">{s.step}</div>
+                                    <div className="font-semibold text-white text-sm mb-1">{s.label}</div>
                                     <div className="text-xs text-zinc-500 font-medium">{s.sub}</div>
                                 </motion.div>
                                 {i < FLOW_STEPS.length - 1 && (
@@ -113,8 +113,8 @@ export function TechnicalArchitecture() {
                                 <item.icon className={`w-6 h-6 ${item.color}`} aria-hidden="true" />
                             </div>
                             <div>
-                                <div className="text-xs font-mono font-bold uppercase tracking-widest text-zinc-500 mb-1">{item.layer}</div>
-                                <div className="text-lg font-black text-white mb-2">{item.technology}</div>
+                                <div className="text-xs font-mono font-semibold text-zinc-500 mb-1">{item.layer}</div>
+                                <div className="text-lg font-semibold text-white mb-2">{item.technology}</div>
                                 <p className="text-sm text-zinc-500 leading-relaxed">{item.rationale}</p>
                             </div>
                         </motion.div>

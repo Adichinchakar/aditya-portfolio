@@ -13,10 +13,10 @@ export function DesignArtifacts() {
                     viewport={{ once: true }}
                     className="mb-12"
                 >
-                    <p className="text-xs font-mono font-bold text-[#005EB8] uppercase tracking-[0.2em] mb-4">
+                    <p className="text-xs font-mono font-semibold text-[#005EB8] mb-4">
                         04.5 — Mobile UI
                     </p>
-                    <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-zinc-900 mb-6">
+                    <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
                         Designing for Bharat
                     </h2>
                     <p className="text-xl text-zinc-700 leading-relaxed max-w-2xl">

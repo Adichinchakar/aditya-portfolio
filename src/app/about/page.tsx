@@ -74,14 +74,10 @@ export default function AboutPage() {
         <div className="bg-zinc-50 min-h-screen">
             {/* Hero */}
             <section className="container mx-auto max-w-4xl px-6 pt-20 pb-16">
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-zinc-200 text-xs font-bold text-zinc-500 uppercase tracking-widest mb-8">
-                    <span className="w-1.5 h-1.5 rounded-full bg-zinc-900 animate-pulse" />
-                    Open to opportunities
-                </div>
 
-                <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter text-zinc-900 mb-4 leading-[1.08]">
+                <h1 className="text-4xl sm:text-5xl md:text-6xl font-medium tracking-tighter text-zinc-900 mb-4 leading-[1.08]">
                     I design things<br />
-                    <span className="text-zinc-500 font-bold">that actually ship.</span>
+                    <span className="text-zinc-500 font-semibold">that actually ship.</span>
                 </h1>
                 <p className="text-sm font-mono text-zinc-500 mb-8 tracking-wide">Nine years. Three 0→1 products. One live plugin with 30 beta users.</p>
 
@@ -100,20 +96,19 @@ export default function AboutPage() {
 
                 <p className="text-base text-zinc-500 max-w-3xl leading-relaxed mb-10">
                     I don&apos;t wait for engineering to validate an idea — I prototype it, test it, and arrive at the meeting with data.
-                    Based in Pune, India. Open to <strong className="text-zinc-700">Founding Designer</strong>, <strong className="text-zinc-700">Staff Designer</strong>,{" "}
-                    <strong className="text-zinc-700">Lead Designer</strong>, and <strong className="text-zinc-700">Product Manager</strong> roles.
+                    Based in Pune, India.
                 </p>
 
                 <div className="flex flex-wrap gap-3">
                     <Link
                         href="/work"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-900 text-white text-sm font-semibold hover:bg-zinc-700 transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-zinc-900 text-white text-sm font-semibold hover:bg-zinc-700 transition-colors"
                     >
                         View Case Studies
                     </Link>
                     <Link
                         href="/resume"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
                     >
                         View Resume <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </Link>
@@ -121,7 +116,7 @@ export default function AboutPage() {
                         href="https://linkedin.com/in/adityachinchakar"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
                     >
                         LinkedIn <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </Link>
@@ -130,16 +125,16 @@ export default function AboutPage() {
 
             {/* Skills */}
             <section className="container mx-auto max-w-4xl px-6 py-16 border-t border-zinc-200" aria-labelledby="skills-heading">
-                <h2 id="skills-heading" className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500 mb-6">
+                <h2 id="skills-heading" className="text-xs font-medium text-zinc-500 mb-6">
                     Expertise
                 </h2>
                 <div className="grid sm:grid-cols-2 gap-6">
                     {skills.map((group) => (
                         <div key={group.category} className="bg-white rounded-2xl border border-zinc-100 p-6">
-                            <h3 className="text-sm font-bold text-zinc-900 mb-4">{group.category}</h3>
+                            <h3 className="text-sm font-medium text-zinc-900 mb-4">{group.category}</h3>
                             <div className="flex flex-wrap gap-2">
                                 {group.items.map((skill) => (
-                                    <span key={skill} className="px-3 py-1 rounded-full bg-zinc-50 border border-zinc-100 text-xs text-zinc-600 font-medium">
+                                    <span key={skill} className="px-3 py-1 rounded-lg bg-zinc-50 border border-zinc-100 text-xs text-zinc-600 font-medium">
                                         {skill}
                                     </span>
                                 ))}
@@ -151,7 +146,7 @@ export default function AboutPage() {
 
             {/* Career Timeline */}
             <section className="container mx-auto max-w-4xl px-6 py-16 border-t border-zinc-200" aria-labelledby="experience-heading">
-                <h2 id="experience-heading" className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500 mb-6">
+                <h2 id="experience-heading" className="text-xs font-medium text-zinc-500 mb-6">
                     Career
                 </h2>
                 <div className="relative pl-6">
@@ -163,11 +158,11 @@ export default function AboutPage() {
                             <div key={item.company} className="relative">
                                 <div className={`absolute -left-[25px] top-1 w-3 h-3 rounded-full border-2 border-white ${item.dot}`} />
                                 <div className="flex flex-wrap items-center gap-2 mb-2">
-                                    <h3 className="text-base font-bold text-zinc-900">{item.company}</h3>
-                                    <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${item.color}`}>{item.type}</span>
+                                    <h3 className="text-base font-medium text-zinc-900">{item.company}</h3>
+                                    <span className={`text-xs font-semibold px-2 py-0.5 rounded-full border ${item.color}`}>{item.type}</span>
                                     <span className="text-xs text-zinc-500 font-mono ml-auto">{item.period}</span>
                                 </div>
-                                <p className="text-sm font-semibold text-zinc-500 mb-2 uppercase tracking-wider">{item.role}</p>
+                                <p className="text-sm font-semibold text-zinc-500 mb-2">{item.role}</p>
                                 <p className="text-sm text-zinc-600 leading-relaxed">{item.description}</p>
                             </div>
                         ))}
@@ -177,7 +172,7 @@ export default function AboutPage() {
 
             {/* What I'm like to work with */}
             <section className="container mx-auto max-w-4xl px-6 py-16 border-t border-zinc-200" aria-labelledby="working-with-heading">
-                <h2 id="working-with-heading" className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500 mb-6">
+                <h2 id="working-with-heading" className="text-xs font-medium text-zinc-500 mb-6">
                     What I&apos;m like to work with
                 </h2>
                 <div className="grid sm:grid-cols-3 gap-6">
@@ -196,7 +191,7 @@ export default function AboutPage() {
                         },
                     ].map((v) => (
                         <div key={v.title} className="bg-white rounded-2xl border border-zinc-100 p-6">
-                            <h3 className="text-sm font-bold text-zinc-900 mb-2">{v.title}</h3>
+                            <h3 className="text-sm font-medium text-zinc-900 mb-2">{v.title}</h3>
                             <p className="text-sm text-zinc-500 leading-relaxed">{v.desc}</p>
                         </div>
                     ))}
@@ -205,7 +200,7 @@ export default function AboutPage() {
 
             {/* How I work */}
             <section className="container mx-auto max-w-4xl px-6 py-16 border-t border-zinc-200" aria-labelledby="values-heading">
-                <h2 id="values-heading" className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500 mb-6">
+                <h2 id="values-heading" className="text-xs font-medium text-zinc-500 mb-6">
                     How I work
                 </h2>
                 <div className="grid sm:grid-cols-3 gap-6">
@@ -224,7 +219,7 @@ export default function AboutPage() {
                         },
                     ].map((v) => (
                         <div key={v.title} className="bg-white rounded-2xl border border-zinc-100 p-6">
-                            <h3 className="text-sm font-bold text-zinc-900 mb-2">{v.title}</h3>
+                            <h3 className="text-sm font-medium text-zinc-900 mb-2">{v.title}</h3>
                             <p className="text-sm text-zinc-500 leading-relaxed">{v.desc}</p>
                         </div>
                     ))}
@@ -235,12 +230,12 @@ export default function AboutPage() {
             <section className="container mx-auto max-w-4xl px-6 py-16 border-t border-zinc-200">
                 <div className="bg-zinc-900 rounded-3xl p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
                     <div>
-                        <h2 className="text-xl font-bold text-white mb-2">Want to work together?</h2>
-                        <p className="text-zinc-500 text-sm">Open to full-time roles, consulting, and advisory. Let&apos;s talk.</p>
+                        <h2 className="text-xl font-medium text-white mb-2">Get in touch</h2>
+                        <p className="text-zinc-500 text-sm">Email is the quickest way to reach me.</p>
                     </div>
                     <a
                         href="mailto:adichinchakar@gmail.com"
-                        className="flex-shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-zinc-900 text-sm font-bold hover:bg-zinc-100 transition-colors"
+                        className="flex-shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white text-zinc-900 text-sm font-semibold hover:bg-zinc-100 transition-colors"
                     >
                         adichinchakar@gmail.com <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </a>

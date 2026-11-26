@@ -61,7 +61,7 @@ export function About() {
                     initial={{ opacity: 0, y: 12 }}
                     animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
                     transition={{ duration: 0.5 }}
-                    className="text-xs font-mono font-medium uppercase tracking-[0.2em] text-zinc-500 mb-16"
+                    className="text-xs font-mono font-medium text-zinc-500 mb-16"
                 >
                     Philosophy
                 </motion.p>
@@ -75,7 +75,7 @@ export function About() {
                             transition={{ duration: 0.5, ease: "easeOut" }}
                             className="w-full flex-1 flex flex-col justify-center"
                         >
-                            <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-zinc-900 mb-6 leading-[1.05]">
+                            <h2 className="text-4xl md:text-5xl font-medium tracking-[-0.03em] text-zinc-900 mb-6 leading-[1.05]">
                                 Why I build.
                             </h2>
                             <div className="space-y-6 text-lg text-zinc-600 leading-relaxed">
@@ -95,14 +95,14 @@ export function About() {
                                 >
                                     <button
                                         onClick={() => setIsContactSheetOpen(true)}
-                                        className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3 rounded-full bg-zinc-900 text-white text-sm font-medium hover:bg-zinc-800 transition-colors"
+                                        className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3 rounded-lg bg-zinc-900 text-white text-sm font-medium hover:bg-zinc-800 transition-colors"
                                     >
                                         Let&apos;s talk
                                         <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" />
                                     </button>
                                     <Link
                                         href="/resume"
-                                        className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3 rounded-full bg-white text-zinc-900 text-sm font-medium hover:border-zinc-300 border border-zinc-200 transition-colors"
+                                        className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3 rounded-lg bg-white text-zinc-900 text-sm font-medium hover:border-zinc-300 border border-zinc-200 transition-colors"
                                     >
                                         View resume
                                         <ArrowUpRight strokeWidth={1.5} className="w-4 h-4 text-zinc-500" aria-hidden="true" />
@@ -125,9 +125,9 @@ export function About() {
                                     animate={isInView ? "visible" : "hidden"}
                                     className="rounded-2xl bg-white border border-zinc-200 p-6 flex flex-col justify-center transition-colors duration-300 hover:border-zinc-300 min-h-[130px]"
                                 >
-                                    <span className="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-900"><AnimatedCounter value={stat.value} isInView={isInView} /></span>
+                                    <span className="text-3xl sm:text-4xl font-semibold tracking-tight text-zinc-900"><AnimatedCounter value={stat.value} isInView={isInView} /></span>
                                     <span className="text-xs font-semibold text-zinc-800 mt-1.5 leading-snug">{stat.label}</span>
-                                    <span className="text-[10px] text-zinc-500 font-medium mt-1 leading-relaxed">{stat.sub}</span>
+                                    <span className="text-xs text-zinc-500 font-medium mt-1 leading-relaxed">{stat.sub}</span>
                                 </motion.div>
                             ))}
                         </div>
@@ -140,11 +140,11 @@ export function About() {
                             animate={isInView ? "visible" : "hidden"}
                             className="rounded-2xl bg-white border border-zinc-200 p-6 flex flex-col gap-4"
                         >
-                            <span className="text-xs font-mono font-medium uppercase tracking-[0.2em] text-zinc-500">Currently</span>
+                            <span className="text-xs font-mono font-medium text-zinc-500">Currently</span>
                             <div className="flex flex-col divide-y divide-zinc-100">
                                 {currently.map((item) => (
                                     <div key={item.label} className="flex items-baseline gap-4 py-2.5 first:pt-0 last:pb-0">
-                                        <span className="text-xs font-semibold uppercase tracking-wider text-zinc-500 w-20 shrink-0">{item.label}</span>
+                                        <span className="text-xs font-semibold text-zinc-500 w-20 shrink-0">{item.label}</span>
                                         {item.href ? (
                                             <Link href={item.href} className="text-sm font-medium text-zinc-900 hover:text-accent-strong transition-colors inline-flex items-center gap-1">
                                                 {item.value}

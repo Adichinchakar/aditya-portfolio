@@ -60,10 +60,10 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                     >
                         {/* Header */}
                         <div className="flex items-center justify-between p-6 border-b border-zinc-100 sticky top-0 bg-white z-10">
-                            <h2 className="text-xl font-bold tracking-tight text-zinc-900">Let's Talk</h2>
+                            <h2 className="text-xl font-medium text-zinc-900">Let's Talk</h2>
                             <button
                                 onClick={onClose}
-                                className="p-2 rounded-full hover:bg-zinc-100 text-zinc-500 hover:text-zinc-900 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
+                                className="p-2 rounded-full hover:bg-zinc-100 text-zinc-500 hover:text-zinc-900 transition-colors"
                                 aria-label="Close contact panel"
                             >
                                 <X strokeWidth={1.5} className="w-4.5 h-4.5" aria-hidden="true" />
@@ -86,20 +86,20 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                                             <Calendar strokeWidth={1.5} className="w-4.5 h-4.5 text-blue-600" />
                                         </div>
                                         <div>
-                                            <h3 className="text-lg font-bold text-zinc-900 mb-1 flex items-center gap-2">
+                                            <h3 className="text-lg font-medium text-zinc-900 mb-1 flex items-center gap-2">
                                                 Book a Meeting
                                                 <ExternalLink strokeWidth={1.5} className="w-4 h-4 text-zinc-500 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
                                             </h3>
                                             <p className="text-sm text-zinc-500 font-medium mb-4">
-                                                Grab 30 minutes on my calendar to discuss a role, project, or just jam on design systems.
+                                                Grab 30 minutes on my calendar to talk through a project or jam on design systems.
                                             </p>
                                             <a
                                                 href="https://cal.com/aditya-chinchakar-dl7rkm"
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="inline-flex items-center gap-2 text-sm font-bold text-blue-600 hover:text-blue-700"
+                                                className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-accent-strong"
                                             >
-                                                View Availability <ArrowRight strokeWidth={1.5} className="w-4 h-4" />
+                                                Book a time <ArrowRight strokeWidth={1.5} className="w-4 h-4" />
                                             </a>
                                         </div>
                                     </div>
@@ -112,7 +112,7 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                                             <Mail strokeWidth={1.5} className="w-4.5 h-4.5 text-purple-600" />
                                         </div>
                                         <div>
-                                            <h3 className="text-lg font-bold text-zinc-900 mb-1 flex items-center gap-2">
+                                            <h3 className="text-lg font-medium text-zinc-900 mb-1 flex items-center gap-2">
                                                 Send an Email
                                                 <ExternalLink strokeWidth={1.5} className="w-4 h-4 text-zinc-500 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
                                             </h3>
@@ -124,19 +124,13 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                                                 onClick={() => {
                                                     import("@/lib/analytics").then(m => m.trackEvent("click_email", { source: "contact_sheet" }));
                                                 }}
-                                                className="inline-flex items-center gap-2 text-sm font-bold text-purple-600 hover:text-purple-700"
+                                                className="inline-flex items-center gap-2 text-sm font-semibold text-purple-600 hover:text-purple-700"
                                             >
                                                 adichinchakar@gmail.com <ArrowRight strokeWidth={1.5} className="w-4 h-4" />
                                             </a>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-
-                            <div className="pt-8 border-t border-zinc-100">
-                                <p className="text-xs font-semibold text-zinc-500 text-center uppercase tracking-widest">
-                                    Targeting roles in AI & Fintech
-                                </p>
                             </div>
                         </div>
                     </motion.div>

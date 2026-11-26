@@ -41,18 +41,18 @@ export function Dropzone({ onSubmit, isLoading }: DropzoneProps) {
   };
 
   return (
-    <div className="w-full bg-white rounded-[2rem] border border-zinc-200/60 shadow-[0_8px_40px_-12px_rgb(0,0,0,0.07)] overflow-hidden">
+    <div className="w-full bg-white rounded-3xl border border-zinc-200/60 shadow-[0_8px_40px_-12px_rgb(0,0,0,0.07)] overflow-hidden">
       <div className="w-full p-8 sm:p-10 relative">
 
 
         <form onSubmit={handleSubmit} className="relative z-10 space-y-5">
           <div className="flex items-center justify-between">
-            <h3 className="text-xl font-bold text-zinc-900 flex items-center gap-2">
+            <h3 className="text-xl font-medium text-zinc-900 flex items-center gap-2">
               <CornerDownRight strokeWidth={1.5} aria-hidden="true" className="w-4.5 h-4.5 text-indigo-500" />
               Input Job Description
             </h3>
-            <span className="text-xs font-mono font-bold text-zinc-500 bg-zinc-100 px-3 py-1 rounded-full uppercase tracking-wider">
-              TXT / Paste Supported
+            <span className="text-xs font-mono font-semibold text-zinc-500 bg-zinc-100 px-3 py-1 rounded-lg">
+              TXT / paste supported
             </span>
           </div>
 
@@ -68,7 +68,7 @@ export function Dropzone({ onSubmit, isLoading }: DropzoneProps) {
             onDrop={handleDrop}
           >
             <textarea
-              className="w-full h-52 p-6 bg-transparent text-zinc-800 placeholder:text-zinc-500 resize-none outline-none focus:ring-0 font-mono text-sm leading-relaxed"
+              className="w-full h-52 p-6 bg-transparent text-zinc-800 placeholder:text-zinc-500 resize-none font-mono text-sm leading-relaxed focus-inset"
               placeholder="Paste the full job description here...&#10;&#10;e.g. 'We are looking for a Senior Product Designer to lead our enterprise SaaS platform...'"
               value={text}
               onChange={(e) => setText(e.target.value)}
@@ -84,7 +84,7 @@ export function Dropzone({ onSubmit, isLoading }: DropzoneProps) {
                   className="absolute inset-0 bg-white flex flex-col items-center justify-center text-indigo-600 border-2 border-dashed border-indigo-300 rounded-2xl"
                 >
                   <UploadCloud strokeWidth={1.5} aria-hidden="true" className="w-10 h-10 mb-3 animate-bounce" />
-                  <p className="font-bold text-base">Drop JD file here</p>
+                  <p className="font-semibold text-base">Drop JD file here</p>
                   <p className="text-sm text-indigo-400 mt-1">Plain text files only</p>
                 </m.div>
               )}
@@ -108,7 +108,7 @@ export function Dropzone({ onSubmit, isLoading }: DropzoneProps) {
               type="submit"
               disabled={isLoading || !text.trim()}
               aria-busy={isLoading}
-              className="px-7 py-3.5 bg-indigo-600 text-white font-bold rounded-xl disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-2 transition-all hover:bg-indigo-700 hover:shadow-[0_8px_20px_-4px_rgba(99,102,241,0.4)] shadow-sm text-sm"
+              className="px-7 py-3.5 bg-indigo-600 text-white font-semibold rounded-xl disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-2 transition-all hover:bg-indigo-700 hover:shadow-[0_8px_20px_-4px_rgba(99,102,241,0.4)] shadow-sm text-sm"
             >
               {isLoading ? (
                 <>

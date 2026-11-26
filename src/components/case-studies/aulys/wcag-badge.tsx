@@ -33,12 +33,12 @@ export function WcagBadge() {
                         <div className="inline-flex items-center gap-3 px-5 py-3 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 mb-6">
                             <ShieldCheck className="w-6 h-6 text-emerald-400 flex-shrink-0" aria-hidden="true" />
                             <div>
-                                <p className="text-emerald-200 font-black text-sm tracking-wide uppercase">WCAG 2.1 AA Compliant</p>
+                                <p className="text-emerald-200 font-semibold text-sm tracking-wide uppercase">WCAG 2.1 AA Compliant</p>
                                 <p className="text-emerald-300 text-xs font-medium">Verified via axe-core automated testing</p>
                             </div>
                         </div>
 
-                        <h2 className="text-2xl md:text-3xl font-bold text-white mb-6 tracking-tight">
+                        <h2 className="text-2xl md:text-3xl font-medium text-white mb-6 tracking-tight">
                             We build accessible tools.{" "}
                             <span className="text-emerald-400">This portfolio proves it.</span>
                         </h2>
@@ -51,7 +51,7 @@ export function WcagBadge() {
                             href="https://www.w3.org/WAI/WCAG21/quickref/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 text-sm text-emerald-400 font-semibold hover:text-emerald-300 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-900 rounded-md"
+                            className="inline-flex items-center gap-2 text-sm text-emerald-400 font-semibold hover:text-emerald-300 transition-colors rounded-md"
                             aria-label="WCAG 2.1 Guidelines reference (opens in new tab)"
                         >
                             WCAG 2.1 Guidelines
@@ -88,7 +88,7 @@ export function WcagBadge() {
                                             <span className="text-zinc-500 text-xs ml-1.5">{criterion.id}</span>
                                         </div>
                                     </div>
-                                    <span className={`text-xs font-bold px-2 py-0.5 rounded-md ${criterion.level === "AA"
+                                    <span className={`text-xs font-semibold px-2 py-0.5 rounded-md ${criterion.level === "AA"
                                             ? "bg-blue-500/20 text-blue-200 border border-blue-500/30"
                                             : "bg-zinc-700 text-zinc-300"
                                         }`}>
@@ -102,7 +102,7 @@ export function WcagBadge() {
                             <span className="text-xs text-zinc-500 font-medium">
                                 Tested with axe-core + Playwright
                             </span>
-                            <span className="text-xs font-bold text-emerald-300 bg-emerald-400/10 border border-emerald-400/20 px-2 py-1 rounded-full">
+                            <span className="text-xs font-semibold text-emerald-300 bg-emerald-400/10 border border-emerald-400/20 px-2 py-1 rounded-full">
                                 ✓ 0 violations
                             </span>
                         </div>

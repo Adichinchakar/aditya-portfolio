@@ -1,38 +1,12 @@
-"use client";
-
-import React, { useState } from "react";
-import { motion, MotionConfig } from "@/lib/motion";
 import { ChevronRight, ArrowUpRight } from "lucide-react";
-import { ContactSheet } from "@/components/ui/contact-sheet";
 import Link from "next/link";
 
-// ─── Proof strip — outcomes first, each links to its receipt ─────────────────
-
-const PROOF_STATS = [
-    {
-        value: "96.3%",
-        label: "of the top 1M sites fail WCAG — WebAIM 2024. Aulys is my answer to it",
-        href: "/work/aulys",
-    },
-    {
-        value: "2",
-        label: "accessibility products shipped solo — a Figma plugin and a VS Code extension",
-        href: "/work/aulys-code",
-    },
-    {
-        value: "73%",
-        label: "adoption lift after redesigning Simplifai's workflow engine",
-        href: "/work/simplifai",
-    },
-];
-
 // ─── Hero ─────────────────────────────────────────────────────────────────────
+// Plain statement, no stat strip: numbers live in the case studies beside their methods.
+// The empty right half is reserved for the proof-mark annotations (R2, INSPIRATION_PLAN.md §C).
 
 export function Hero() {
-    const [isContactSheetOpen, setIsContactSheetOpen] = useState(false);
-
     return (
-        <MotionConfig reducedMotion="user">
         <section
             className="relative min-h-[calc(100svh-5rem)] flex flex-col justify-center pt-12 md:pt-16 pb-16 md:pb-20 overflow-hidden selection:bg-zinc-200 bg-background"
         >
@@ -41,37 +15,18 @@ export function Hero() {
 
                 <div className="flex flex-col items-start gap-6 w-full">
 
-                    {/* H1 — calm, authoritative positioning */}
-                    <motion.h1
-                        initial={{ opacity: 0, y: 16 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.5, delay: 0.08, ease: "easeOut" }}
-                        className="text-4xl sm:text-5xl font-medium tracking-tight text-zinc-900 max-w-[42rem]"
-                    >
-                        I design enterprise AI products —{" "}
-                        <span className="text-zinc-500">and build the accessibility tooling they ship with.</span>
-                    </motion.h1>
+                    {/* Static on purpose: the hero holds the LCP element, and a JS-gated fade kept it at opacity 0 until hydration. */}
+                    <h1 className="text-3xl sm:text-5xl font-medium tracking-tight text-zinc-900 max-w-[42rem]">
+                        I design enterprise AI products at Infosys, and build tools that catch accessibility problems before they ship.
+                    </h1>
 
-                    {/* Subline — identity + receipts in one breath */}
-                    <motion.p
-                        initial={{ opacity: 0, y: 12 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.5, delay: 0.16, ease: "easeOut" }}
-                        className="text-base sm:text-lg text-zinc-600 max-w-[38rem]"
-                    >
-                        Senior Product Designer · 9 years across EdTech, HealthTech and
-                        enterprise SaaS, specialising in accessibility. I built Aulys, a
-                        WCAG 2.2 Figma plugin, and Aulys Code, a VS Code extension that
-                        flags violations as you type — both shipped solo.
-                    </motion.p>
+                    <p className="text-base sm:text-lg text-zinc-600 max-w-[38rem]">
+                        Senior product designer, nine years across EdTech, HealthTech and
+                        enterprise SaaS. I designed and built Aulys, a WCAG 2.2 plugin for
+                        Figma, and Aulys Code, a VS Code extension that flags problems as you type.
+                    </p>
 
-                    {/* CTAs — 1 primary and 1 secondary */}
-                    <motion.div
-                        initial={{ opacity: 0, y: 10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.5, delay: 0.24, ease: "easeOut" }}
-                        className="flex flex-wrap items-center gap-3 pt-1"
-                    >
+                    <div className="flex flex-wrap items-center gap-3 pt-1">
                         <Link
                             href="/work"
                             className="px-6 py-3 rounded-lg bg-zinc-900 text-white font-medium text-sm flex items-center gap-2 hover:bg-zinc-800 active:scale-[0.98] transition-colors shadow-sm group"
@@ -79,50 +34,19 @@ export function Hero() {
                             See the work
                             <ChevronRight strokeWidth={1.5} className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                         </Link>
-                        <button
-                            onClick={() => setIsContactSheetOpen(true)}
+                        <a
+                            href="https://www.figma.com/community/plugin/1571488947872228693"
+                            target="_blank"
+                            rel="noopener noreferrer"
                             className="px-6 py-3 rounded-lg bg-white text-zinc-900 font-medium text-sm flex items-center gap-2 border border-zinc-200 shadow-sm hover:bg-zinc-50 hover:border-zinc-300 active:scale-[0.98] transition-colors"
                         >
-                            Let&apos;s talk
-                        </button>
-                    </motion.div>
-
-                    {/* Proof strip — data receipts with tabular figures */}
-                    <motion.div
-                        initial={{ opacity: 0, y: 12 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.5, delay: 0.34, ease: "easeOut" }}
-                        className="w-full pt-8"
-                    >
-                        <ul className="flex flex-col sm:flex-row w-full divide-y sm:divide-y-0 sm:divide-x divide-zinc-200 rounded-xl border border-zinc-200 bg-white list-none overflow-hidden">
-                            {PROOF_STATS.map((stat) => (
-                                <li key={stat.href} className="flex-1">
-                                    <Link
-                                        href={stat.href}
-                                        className="group flex h-full flex-col justify-center gap-1.5 px-5 py-4 hover:bg-zinc-50/70 transition-colors focus-visible:bg-zinc-50/80 focus-inset"
-                                    >
-                                        <div className="flex items-center justify-between w-full">
-                                            <span className="text-3xl font-semibold tracking-tight text-zinc-900 leading-none tabular-nums">
-                                                {stat.value}
-                                            </span>
-                                            <ArrowUpRight strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-hover:text-zinc-700 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" aria-hidden="true" />
-                                        </div>
-                                        <span className="text-sm text-zinc-500 leading-snug">
-                                            {stat.label}
-                                        </span>
-                                    </Link>
-                                </li>
-                            ))}
-                        </ul>
-                    </motion.div>
+                            Try Aulys in Figma
+                            <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" />
+                            <span className="sr-only">(opens in a new tab)</span>
+                        </a>
+                    </div>
                 </div>
             </div>
-
-            <ContactSheet
-                isOpen={isContactSheetOpen}
-                onClose={() => setIsContactSheetOpen(false)}
-            />
         </section>
-        </MotionConfig>
     );
 }

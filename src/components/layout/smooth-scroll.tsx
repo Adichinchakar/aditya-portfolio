@@ -14,10 +14,11 @@ export function SmoothScroll({ children }: { children: React.ReactNode }) {
     return (
         <LazyMotion features={domAnimation} strict>
             <MotionConfig reducedMotion="user">
-                <ReactLenis root options={{ lerp: 0.1, duration: 1.5, smoothWheel: true }}>
-                    {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
-                    {children as any}
-                </ReactLenis>
+                {/* Sibling, not wrapper: an ssr:false wrapper bailed the whole site out to client-side
+                    rendering (empty server HTML, LCP gated on hydration). Root mode attaches to window
+                    and nothing reads Lenis context, so children don't need to sit inside it. */}
+                <ReactLenis root options={{ lerp: 0.1, duration: 1.5, smoothWheel: true }} />
+                {children}
             </MotionConfig>
         </LazyMotion>
     );

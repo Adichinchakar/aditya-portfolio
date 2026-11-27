@@ -1,9 +1,10 @@
 import { ChevronRight, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
+import { HeroMarks } from "./hero-marks";
 
 // ─── Hero ─────────────────────────────────────────────────────────────────────
 // Plain statement, no stat strip: numbers live in the case studies beside their methods.
-// The empty right half is reserved for the proof-mark annotations (R2, INSPIRATION_PLAN.md §C).
+// The right half holds the proof-mark margin notes (HeroMarks, R2, INSPIRATION_PLAN.md §C).
 
 export function Hero() {
     return (
@@ -45,6 +46,8 @@ export function Hero() {
                             <span className="sr-only">(opens in a new tab)</span>
                         </a>
                     </div>
+
+                    <HeroMarks />
                 </div>
             </div>
         </section>

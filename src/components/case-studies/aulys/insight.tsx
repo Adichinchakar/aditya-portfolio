@@ -104,7 +104,7 @@ export function TheInsight() {
                         },
                         {
                             label: "Key decision",
-                            title: "Fix suggestions, not just reports",
+                            title: "Fix suggestions alongside reports",
                             desc: "Surfacing a problem without a fix creates frustration. Aulys provides AI-powered one-click remediation — but every suggestion is validated against the Polychrom contrast math before it surfaces, so the fix is provably WCAG-compliant, not an LLM guess."
                         },
                         {

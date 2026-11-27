@@ -90,7 +90,7 @@ export function BentoImpact() {
                         <TrendingUp strokeWidth={1.5} className="w-8 h-8 text-zinc-600 mb-6" aria-hidden="true" />
                         <h3 className="text-2xl font-medium text-zinc-900 mb-4">What&apos;s Next: CI/CD Platform</h3>
                         <p className="text-lg text-zinc-700 leading-relaxed mb-6">
-                            Beta feedback made one thing clear: teams want accessibility baked into their <strong>deployment pipeline</strong>, not just the design stage. The Phase 2 SaaS platform — currently ~50% built — will integrate Playwright and axe-core to scan live deployments and block non-compliant builds automatically.
+                            Beta feedback made one thing clear: teams want accessibility baked into their <strong>deployment pipeline</strong> as well as the design stage. The Phase 2 SaaS platform, about half built, will integrate Playwright and axe-core to scan live deployments and block non-compliant builds automatically.
                         </p>
                         <div className="flex flex-wrap gap-2">
                             {["GPT-4 Remediation", "Playwright Matrix Testing", "CI/CD Pipeline Blocking", "Enterprise Dashboards"].map(tag => (

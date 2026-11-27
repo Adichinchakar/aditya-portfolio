@@ -64,7 +64,7 @@ export function SystemSpecs() {
                         className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-4 max-w-3xl leading-[1.08]"
                     >
                         Engineered,{" "}
-                        <span className="text-zinc-600">not just designed</span>
+                        <span className="text-zinc-600">as well as designed</span>
                     </motion.h2>
 
                     <motion.p

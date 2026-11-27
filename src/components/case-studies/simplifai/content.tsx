@@ -80,7 +80,7 @@ export default function SimplifaiPage() {
             <CaseStudyTldr
                 hook="When an automation fails at 2am, who does the ops manager call — and what do they even look at? I redesigned Simplifai so the answer stopped being 'a developer.'"
                 stats={[
-                    { value: "73%", label: "workflow completion rate" },
+                    { value: "73%", label: "adoption within one quarter (product analytics)" },
                     { value: "$1.2M", label: "pipeline, sales-attributed" },
                     { value: "8", label: "enterprise clients interviewed" },
                 ]}
@@ -102,7 +102,7 @@ export default function SimplifaiPage() {
                 internal="Manager frustration: 'Why do I need a developer to do something I could explain in one sentence?'"
                 action="Open Flow Builder. Drag one node onto the canvas. Connect it."
                 reward="The automation runs. But the time saved varies every run — a simple rule saves minutes; a complex chain saves days. Outcome is never identical."
-                investment="Built workflows encode the team's business logic. The more workflows exist, the harder it is to leave — they become institutional memory, not just software."
+                investment="Built workflows encode the team's business logic. The more workflows exist, the harder it is to leave — they become institutional memory as much as software."
             />
 
             {/* At a Glance */}
@@ -126,7 +126,7 @@ export default function SimplifaiPage() {
                         <p className="text-xs font-mono font-semibold text-zinc-600 mb-4">03 — Design leadership</p>
                         <h2 className="text-4xl font-medium tracking-tighter text-zinc-900 mb-6">Beyond the Screen</h2>
                         <p className="text-lg text-zinc-600 max-w-2xl">
-                            As the only senior designer on the product team, I owned the design function end-to-end — not just the pixels.
+                            As the only senior designer on the product team, I owned the design function end to end, from research to the shipped UI.
                         </p>
                     </motion.div>
 

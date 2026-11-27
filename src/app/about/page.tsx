@@ -76,26 +76,25 @@ export default function AboutPage() {
             <section className="container mx-auto max-w-4xl px-6 pt-20 pb-16">
 
                 <h1 className="text-4xl sm:text-5xl md:text-6xl font-medium tracking-tighter text-zinc-900 mb-4 leading-[1.08]">
-                    I design things<br />
-                    <span className="text-zinc-500 font-semibold">that actually ship.</span>
+                    About me
                 </h1>
-                <p className="text-sm font-mono text-zinc-500 mb-8 tracking-wide">Nine years. Three 0→1 products. One live plugin with 30 beta users.</p>
+                <p className="text-sm font-mono text-zinc-500 mb-8 tracking-wide">Nine years. Two accessibility tools built solo. One live plugin with 30 beta users.</p>
 
                 <p className="text-lg md:text-xl text-zinc-600 max-w-3xl leading-relaxed mb-6">
-                    I&apos;m <strong className="text-zinc-900">Aditya Chinchakar</strong> — Senior Product Designer and founder of{" "}
+                    I&apos;m <strong className="text-zinc-900">Aditya Chinchakar</strong>, a senior product designer at Infosys,
+                    building GenAI tooling for education. Before that I was at Simplifai. On my own time I build{" "}
                     <Link href="https://aulys-app.vercel.app" target="_blank" rel="noopener noreferrer" className="text-zinc-600 font-semibold hover:underline">
                         Aulys
                     </Link>
-                    , a WCAG 2.2 accessibility plugin I conceived, designed, and coded solo. Previously at Infosys and Simplifai.
-                    Currently a Senior Product Designer at Infosys, building GenAI tooling for education. My specialism is accessibility — not as a review step, but as something I build tooling for.
+                    , a WCAG 2.2 accessibility plugin I conceived, designed and coded solo. My specialism is accessibility, as something I build tooling for rather than a review step.
                 </p>
 
                 <p className="text-base text-zinc-500 max-w-3xl leading-relaxed mb-6">
-                    I got into design because I was bad at accepting &ldquo;that&apos;s just how it is.&rdquo; A broken hospital registration form making a sick person type their name four times. An enterprise dashboard where the search bar didn&apos;t work on the most important page. Things that were obviously wrong and obviously fixable. That&apos;s still what drives me — finding what&apos;s broken and fixing it properly, not just making it prettier.
+                    I got into design because I was bad at accepting &ldquo;that&apos;s just how it is.&rdquo; A broken hospital registration form making a sick person type their name four times. An enterprise dashboard where the search bar didn&apos;t work on the most important page. Things that were obviously wrong and obviously fixable. That&apos;s still what drives me: finding what&apos;s broken and fixing it properly, rather than making it prettier.
                 </p>
 
                 <p className="text-base text-zinc-500 max-w-3xl leading-relaxed mb-10">
-                    I don&apos;t wait for engineering to validate an idea — I prototype it, test it, and arrive at the meeting with data.
+                    I don&apos;t wait for engineering to validate an idea. I prototype it, test it, and arrive at the meeting with data.
                     Based in Pune, India.
                 </p>
 

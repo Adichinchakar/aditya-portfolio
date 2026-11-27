@@ -13,7 +13,13 @@ export function Footer() {
                     © {new Date().getFullYear()} Aditya Chinchakar. Built with Next.js, Tailwind, and Agentic AI.
                 </p>
 
-                <nav className="flex gap-6 items-center">
+                <nav aria-label="Footer" className="flex flex-wrap justify-center gap-6 items-center">
+                    <Link href="/now" className="text-zinc-500 hover:text-zinc-900 transition-colors text-sm font-medium rounded-sm px-1 py-0.5">
+                        Now
+                    </Link>
+                    <Link href="/resume" className="text-zinc-500 hover:text-zinc-900 transition-colors text-sm font-medium rounded-sm px-1 py-0.5">
+                        Resume
+                    </Link>
                     <Link
                         href="https://github.com/Adichinchakar"
                         target="_blank"

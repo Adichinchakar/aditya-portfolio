@@ -114,13 +114,6 @@ export function CommandMenu() {
                                         Resume
                                     </Command.Item>
                                     <Command.Item 
-                                        onSelect={() => runCommand(() => router.push("/writing"))}
-                                        className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
-                                    >
-                                        <FileText strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors" />
-                                        Writing
-                                    </Command.Item>
-                                    <Command.Item 
                                         onSelect={() => runCommand(() => router.push("/now"))}
                                         className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
                                     >

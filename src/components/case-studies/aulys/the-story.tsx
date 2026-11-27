@@ -109,7 +109,7 @@ export function TheStory() {
                         </div>
                         <h3 className="text-2xl font-medium mb-4 text-white">Phase 2: CI/CD SaaS</h3>
                         <p className="text-zinc-300 leading-relaxed mb-6">
-                            Beta signal validated a bigger need: teams wanted accessibility checks integrated into their engineering pipeline, not just design. I&apos;m now building a platform using Playwright and axe-core to run scheduled audits and block non-compliant deployments.
+                            Beta signal validated a bigger need: teams wanted accessibility checks in their engineering pipeline too, after the design stage. I&apos;m now building a platform using Playwright and axe-core to run scheduled audits and block non-compliant deployments.
                         </p>
                         <ul className="space-y-3 text-sm text-zinc-300 font-medium">
                             <li className="flex items-center gap-2">

@@ -31,7 +31,7 @@ export function Learnings() {
                             bg: "bg-zinc-900/10",
                             label: "Design constraint",
                             heading: "Figma plugin API shapes every interaction decision",
-                            body: "The plugin runtime has no background threads — every scan must complete synchronously within a 60fps canvas budget. This ruled out streaming results, forced a batch-scan model, and made the progressive reveal of violations (grouped, not streamed) a technical necessity, not just a UX preference."
+                            body: "The plugin runtime has no background threads — every scan must complete synchronously within a 60fps canvas budget. This ruled out streaming results, forced a batch-scan model, and made the progressive reveal of violations (grouped, not streamed) a technical necessity before it was a UX preference."
                         },
                         {
                             icon: Wrench,

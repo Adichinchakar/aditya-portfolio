@@ -95,7 +95,7 @@ export function Personas() {
                         Three Users. <span className="text-zinc-500">One System.</span>
                     </h2>
                     <p className="text-xl text-zinc-600 max-w-2xl leading-relaxed">
-                        Each persona represented a fundamentally different context — connectivity, literacy, urgency. All three had to be served simultaneously.
+                        Each persona represented a different context — connectivity, literacy, urgency. All three had to be served simultaneously.
                     </p>
                 </motion.div>
 

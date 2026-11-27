@@ -88,7 +88,7 @@ const learnings = [
         iconColor: "text-zinc-600",
         iconBg: "bg-zinc-900/10",
         heading: "If I started over: validate the consent model earlier",
-        body: "The family-consent (CareCircle) feature was designed in week 3 and tested only in week 10. In practice, patients had deeply varying expectations about who should control record access — a 65-year-old farmer in a rural district vs. a 28-year-old in a metro. I'd run consent-model interviews in the first research sprint, not the last. This would have surfaced the 'proxy guardian' edge case far earlier.",
+        body: "The family-consent (CareCircle) feature was designed in week 3 and tested only in week 10. In practice, patients had very different expectations about who should control record access — a 65-year-old farmer in a rural district vs. a 28-year-old in a metro. I'd run consent-model interviews in the first research sprint, not the last. This would have surfaced the 'proxy guardian' edge case far earlier.",
     },
 ];
 

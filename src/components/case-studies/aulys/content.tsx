@@ -45,7 +45,7 @@ export default function AulysPage() {
                 internal="Designer anxiety: 'I'm about to ship something broken and I won't know until it's live and on someone's screen.'"
                 action="One-click scan inside Figma — during the design phase, before handoff ever happens."
                 reward="Results vary per file: some runs surface zero violations (relief), others flag critical contrast failures or missing focus states (urgency to act)."
-                investment="Each scan trains the designer's eye. Over weeks, they stop making the violations. The tool doesn't just fix problems — it builds intuition."
+                investment="Each scan trains the designer's eye. Over weeks, they stop making the violations. The fixes teach the rule as well as the repair."
             />
 
             {/* 02 — The insight */}

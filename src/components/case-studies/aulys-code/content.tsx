@@ -308,7 +308,7 @@ function Ecosystem() {
                 The VS Code extension was never the whole product — it&apos;s one surface of a shared
                 WCAG engine. The CLI now ships that same engine into CI (live on npm as{" "}
                 <span className="font-mono text-sm text-zinc-800">aulys</span>), so accessibility is
-                enforced at every stage a team builds, not just in one developer&apos;s editor.
+                enforced at every stage a team builds, beyond one developer&apos;s editor.
             </p>
 
             <div className="rounded-2xl border border-zinc-200 bg-zinc-900 p-6 mb-8 font-mono text-[13px] text-zinc-300 max-w-xl">

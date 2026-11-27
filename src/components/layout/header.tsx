@@ -10,10 +10,7 @@ import { ContactSheet } from "@/components/ui/contact-sheet";
 
 const navLinks = [
     { href: "/work", label: "Work" },
-    { href: "/now", label: "Now" },
-    { href: "/compatibility", label: "AI Match" },
-    { href: "/writing", label: "Writing" },
-    { href: "/resume", label: "Resume" },
+    { href: "/about", label: "About" },
 ];
 
 export function Header() {
@@ -47,25 +44,6 @@ export function Header() {
 
                     {/* Desktop Nav */}
                     <nav className="hidden md:flex items-center gap-8">
-                        {/* Live Plugin badge */}
-                        <Link
-                            href="https://www.figma.com/community/plugin/1571488947872228693"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="group relative inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg border border-zinc-200 bg-zinc-100 hover:bg-zinc-100 hover:border-zinc-300 transition-all duration-200 overflow-hidden"
-                        >
-                            {/* Shimmer sweep on hover */}
-                            {/* Pulsing live dot */}
-                            <span className="relative flex h-2 w-2 shrink-0">
-                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-zinc-300 opacity-75" />
-                                <span className="relative inline-flex rounded-full h-2 w-2 bg-zinc-900" />
-                            </span>
-                            <span className="text-xs font-semibold text-zinc-600 tracking-wide">Live Plugin</span>
-                            <svg className="w-3 h-3 text-zinc-600 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-150" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                                <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 19.5l15-15M19.5 4.5H8.25M19.5 4.5v11.25" />
-                            </svg>
-                        </Link>
-
                         {navLinks.map((link) => (
                             <Link
                                 key={link.label}
@@ -103,19 +81,6 @@ export function Header() {
                             exit={{ opacity: 0, y: -20 }}
                             className="absolute top-full left-0 right-0 bg-background border-b border-zinc-200 p-6 md:hidden flex flex-col gap-4"
                         >
-                            <Link
-                                href="https://www.figma.com/community/plugin/1571488947872228693"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-zinc-200 bg-zinc-100 w-fit"
-                                onClick={() => setIsMobileMenuOpen(false)}
-                            >
-                                <span className="relative flex h-2 w-2 shrink-0">
-                                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-zinc-300 opacity-75" />
-                                    <span className="relative inline-flex rounded-full h-2 w-2 bg-zinc-900" />
-                                </span>
-                                <span className="text-sm font-semibold text-zinc-600">Live Plugin</span>
-                            </Link>
                             {navLinks.map((link) => (
                                 <Link
                                     key={link.label}

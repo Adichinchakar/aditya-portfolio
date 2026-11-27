@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "lint:content": "node scripts/content-lint.mjs",
+    "prebuild": "node scripts/content-lint.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"

@@ -57,7 +57,7 @@ export function InclusiveDesign() {
                             <span className="text-zinc-500">Next Billion Users.</span>
                         </h2>
                         <p className="text-xl text-zinc-500 leading-relaxed font-medium">
-                            To succeed in India, a healthcare app cannot just be a translated Silicon Valley paradigm. It must fundamentally account for low literacy, cheap smartphones, and spotty 3G connections.
+                            To succeed in India, a healthcare app cannot just be a translated Silicon Valley paradigm. It has to account for low literacy, cheap smartphones, and spotty 3G connections.
                         </p>
                     </motion.div>
                 </div>

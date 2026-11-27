@@ -8,6 +8,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { GoogleAnalytics } from "@/components/analytics/google-analytics";
 import { CommandMenu } from "@/components/ui/command-menu";
+import { PROJECTS } from "@/data/projects";
 
 const atkinson = Atkinson_Hyperlegible_Next({
   variable: "--font-atkinson",
@@ -53,7 +54,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
-    description: "9+ years shipping AI enterprise products. Founder of Aulys (WCAG 2.2 Figma Plugin). Fortune 500 at Infosys.",
+    description: "9+ years shipping AI enterprise products. Founder of Aulys (WCAG 2.2 Figma Plugin).",
     creator: "@adityachinchakar",
   },
   robots: {
@@ -101,12 +102,12 @@ const jsonLd = {
       ],
       hasOccupation: {
         "@type": "Occupation",
-        name: "Founding Designer",
+        name: "Senior Product Designer",
         occupationLocation: { "@type": "City", name: "Pune, India" },
         skills: "Product Design, AI UX Design, Design Systems, Accessibility (WCAG 2.2), React, Next.js, Figma",
       },
+      worksFor: { "@type": "Organization", name: "Infosys", url: "https://www.infosys.com" },
       alumniOf: [
-        { "@type": "Organization", name: "Infosys", url: "https://www.infosys.com" },
         { "@type": "Organization", name: "Simplifai", url: "https://simplifai.ai" },
       ],
       founder: {
@@ -143,23 +144,20 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": "https://adityachinchakar.com/#website",
       url: "https://adityachinchakar.com",
-      name: "Aditya Chinchakar — Founding Designer Portfolio",
-      description: "Portfolio of Founding Designer Aditya Chinchakar. Case studies in AI UX, design systems, EdTech, FinTech, accessibility, and 0→1 product development.",
+      name: "Aditya Chinchakar, product designer",
+      description: "Portfolio of Aditya Chinchakar, a product designer specialising in accessibility. Case studies in enterprise AI products, design systems and accessibility tooling.",
       author: { "@id": "https://adityachinchakar.com/#person" },
       inLanguage: "en-US",
     },
     {
       "@type": "ItemList",
       name: "Product Design Case Studies by Aditya Chinchakar",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Aulys — WCAG 2.2 AI Accessibility Figma Plugin", url: "https://adityachinchakar.com/work/aulys" },
-        { "@type": "ListItem", position: 2, name: "Aulys Code — VS Code Accessibility Extension", url: "https://adityachinchakar.com/work/aulys-code" },
-        { "@type": "ListItem", position: 3, name: "Infosys × Imagine Learning — AI Teacher Suite", url: "https://adityachinchakar.com/work/infosys" },
-        { "@type": "ListItem", position: 4, name: "Simplifai AI Workflow Engine Redesign", url: "https://adityachinchakar.com/work/simplifai" },
-        { "@type": "ListItem", position: 5, name: "Simplifai Design System (28 components)", url: "https://adityachinchakar.com/work/simplifai-design-system" },
-        { "@type": "ListItem", position: 6, name: "AI Match Engine — Multi-agent Portfolio Tool", url: "https://adityachinchakar.com/work/ai-match-engine" },
-        { "@type": "ListItem", position: 7, name: "MedSecure — Blockchain Medical Records UX (concept)", url: "https://adityachinchakar.com/work/medsecure" },
-      ],
+      itemListElement: PROJECTS.map((p, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: p.conceptual ? `${p.company} (concept)` : p.company,
+        url: `https://adityachinchakar.com${p.href}`,
+      })),
     },
   ],
 };

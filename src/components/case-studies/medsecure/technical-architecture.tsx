@@ -85,7 +85,7 @@ export function TechnicalArchitecture() {
                                     transition={{ delay: i * 0.1 }}
                                     className="flex-1 min-w-[180px] p-5 text-center"
                                 >
-                                    <div className="text-4xl font-semibold text-zinc-900/40 mb-2 tracking-tighter">{s.step}</div>
+                                    <div className="text-4xl font-semibold text-zinc-500 mb-2 tracking-tighter">{s.step}</div>
                                     <div className="font-semibold text-zinc-900 text-sm mb-1">{s.label}</div>
                                     <div className="text-xs text-zinc-500 font-medium">{s.sub}</div>
                                 </motion.div>

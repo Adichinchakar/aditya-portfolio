@@ -144,6 +144,7 @@ export function SystemPreview() {
                                     <div className="text-[11px] text-zinc-500 mb-1">{s.label}</div>
                                     <div
                                         className="rounded-lg px-3 py-2 text-xs"
+                                        aria-disabled={s.tag === "disabled" || undefined}
                                         style={{
                                             background: s.bg,
                                             border: `1.5px solid ${s.border}`,

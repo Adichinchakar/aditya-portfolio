@@ -9,13 +9,18 @@ const CommandMenuDialog = dynamic(() => import("./command-menu-dialog"), { ssr: 
 export function CommandMenu() {
     const [open, setOpen] = React.useState(false);
     const [loaded, setLoaded] = React.useState(false);
+    // Opened by shortcut, so there is no trigger for Radix to refocus: return focus to where it was.
+    const returnFocusTo = React.useRef<HTMLElement | null>(null);
 
     React.useEffect(() => {
         const down = (e: KeyboardEvent) => {
             if (e.key === "k" && (e.metaKey || e.ctrlKey)) {
                 e.preventDefault();
                 setLoaded(true);
-                setOpen((open) => !open);
+                setOpen((open) => {
+                    if (!open) returnFocusTo.current = document.activeElement as HTMLElement | null;
+                    return !open;
+                });
             }
         };
 
@@ -23,5 +28,5 @@ export function CommandMenu() {
         return () => document.removeEventListener("keydown", down);
     }, []);
 
-    return loaded ? <CommandMenuDialog open={open} onOpenChange={setOpen} /> : null;
+    return loaded ? <CommandMenuDialog open={open} onOpenChange={setOpen} returnFocusTo={returnFocusTo} /> : null;
 }

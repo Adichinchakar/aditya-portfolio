@@ -13,9 +13,8 @@ const ROW_CLASS = "group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm 
 const ICON_CLASS = "w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors";
 const GROUP_CLASS = "[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:font-semibold [&_[cmdk-group-heading]]:text-zinc-400";
 
-export default function CommandMenuDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
+export default function CommandMenuDialog({ open, onOpenChange: setOpen, returnFocusTo }: { open: boolean; onOpenChange: (open: boolean) => void; returnFocusTo: React.RefObject<HTMLElement | null> }) {
     const router = useRouter();
-    const setOpen = onOpenChange;
 
     const runCommand = React.useCallback((command: () => void) => {
         setOpen(false);
@@ -35,17 +34,21 @@ export default function CommandMenuDialog({ open, onOpenChange }: { open: boolea
     }, [open]);
 
     return (
-        <Dialog.Root open={open} onOpenChange={onOpenChange}>
+        <Dialog.Root open={open} onOpenChange={setOpen}>
             <AnimatePresence>
                 {open && (
                     <Dialog.Content
                         asChild
                         forceMount
-                        aria-label="Command menu"
                         aria-modal="true"
                         aria-describedby={undefined}
+                        onCloseAutoFocus={(e) => {
+                            e.preventDefault();
+                            returnFocusTo.current?.focus();
+                        }}
                     >
                         <div className="fixed inset-0 z-[100] flex items-start justify-center pt-[15vh] px-4">
+                            <Dialog.Title className="sr-only">Command menu</Dialog.Title>
                             {/* Backdrop */}
                             <motion.div
                                 initial={{ opacity: 0 }}

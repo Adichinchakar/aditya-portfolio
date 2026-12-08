@@ -16,7 +16,7 @@ export function Learnings() {
                         06 — Reflection
                     </p>
                     <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
-                        What I&apos;d Do Differently
+                        What I&apos;d do differently
                     </h2>
                     <p className="text-xl text-zinc-700 leading-relaxed max-w-2xl">
                         Building a 0→1 product solo — design, engineering, and product — taught me things no spec document ever could.
@@ -73,7 +73,7 @@ export function Learnings() {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="p-8 rounded-3xl bg-zinc-900 text-white"
+                    className="p-8 rounded-3xl bg-white border border-zinc-200 text-zinc-900"
                 >
                     <p className="text-xl font-semibold max-w-2xl leading-relaxed mb-4">
                         Aulys is still evolving. The CI/CD platform is in active development — and with 30 beta designers giving live feedback, it&apos;s going in the right direction.

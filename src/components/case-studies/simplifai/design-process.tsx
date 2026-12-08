@@ -89,7 +89,7 @@ export function DesignProcess() {
                     transition={{ duration: 0.5 }}
                     className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-12"
                 >
-                    How We Got There
+                    How we got there
                 </motion.h2>
 
                 {/* Step Tabs */}

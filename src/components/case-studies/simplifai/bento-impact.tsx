@@ -145,7 +145,7 @@ export function BentoImpact() {
                         viewport={{ once: true }}
                         className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-4"
                     >
-                        Results That Speak
+                        Results that speak
                     </motion.h2>
                     <motion.p
                         initial={{ opacity: 0, y: 16 }}

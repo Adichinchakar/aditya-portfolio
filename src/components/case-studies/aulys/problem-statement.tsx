@@ -17,7 +17,7 @@ export function ProblemStatement() {
                         01 — Problem
                     </p>
                     <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
-                        The Accessibility Crisis
+                        The accessibility crisis
                     </h2>
                     {/* Stat callout */}
                     <div className="inline-flex items-center gap-3 px-4 py-3 rounded-xl bg-zinc-100 border border-zinc-200 mb-6">

@@ -195,7 +195,7 @@ export function CareCircle() {
                             03 — Key Feature
                         </p>
                         <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-6">
-                            Family Consent Management
+                            Family consent management
                         </h2>
                         <p className="text-xl text-zinc-600 leading-relaxed mb-8">
                             The <strong>Care Circle</strong> — a consent dashboard that lets patients grant granular, revocable access to family members. Blockchain-logged, instantly auditable.
@@ -233,7 +233,7 @@ export function CareCircle() {
                             <div className="p-6 border-b border-zinc-200 bg-white">
                                 <div className="flex items-center justify-between">
                                     <div>
-                                        <h3 className="font-medium text-zinc-900 text-base">Care Circle</h3>
+                                        <h3 className="font-medium text-zinc-900 text-base">Care circle</h3>
                                         <p className="text-xs text-zinc-500 mt-0.5">{activeCount} of {members.length} members with access</p>
                                     </div>
                                     <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200">

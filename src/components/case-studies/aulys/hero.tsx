@@ -93,7 +93,7 @@ export function Hero() {
                         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium tracking-tighter text-zinc-900 mb-6 leading-[1.05]">
                             Aulys:<br />
                             <span className="text-zinc-600 font-semibold">
-                                AI Accessibility, Inside Figma.
+                                AI accessibility, inside Figma.
                             </span>
                         </h1>
 
@@ -120,7 +120,7 @@ export function Hero() {
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-900 hover:-translate-y-0.5 transition-all w-fit"
-                            aria-label="View Aulys Live Plugin (opens in new tab)"
+                            aria-label="View Live Plugin (opens in new tab)"
                         >
                             View Live Plugin
                             <svg className="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -141,7 +141,7 @@ export function Hero() {
                             <div className="bg-zinc-50 rounded-xl p-6 border border-zinc-200">
                                 {/* H2 within this section — maintains hierarchy H1 → H2 */}
                                 <div className="flex items-center justify-between mb-6">
-                                    <h2 className="text-zinc-900 font-medium text-sm">Beta Performance</h2>
+                                    <h2 className="text-zinc-900 font-medium text-sm">Beta performance</h2>
                                     <div className="flex gap-2" aria-hidden="true">
                                         <div className="w-2 h-2 rounded-full bg-zinc-300/40" />
                                         <div className="w-2 h-2 rounded-full bg-zinc-300/40" />

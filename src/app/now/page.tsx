@@ -54,7 +54,7 @@ export default function NowPage() {
                                 <Briefcase strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                             </div>
                             <div>
-                                <h2 className="text-lg font-medium text-zinc-900 mb-2">Career Focus</h2>
+                                <h2 className="text-lg font-medium text-zinc-900 mb-2">Career focus</h2>
                                 <p className="text-zinc-600 leading-relaxed mb-4">
                                                                     I am a Senior Product Designer at Infosys, working on GenAI tooling for education. Alongside that I am studying for the IAAP CPACC certification — formalising the accessibility work I have been doing in practice through Aulys and the WCAG 2.2 tooling I build.
                                                                 </p>
@@ -71,7 +71,7 @@ export default function NowPage() {
                                 <Rocket strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                             </div>
                             <div>
-                                <h2 className="text-lg font-medium text-zinc-900 mb-2">What I&apos;m Building</h2>
+                                <h2 className="text-lg font-medium text-zinc-900 mb-2">What I&apos;m building</h2>
                                 <p className="text-zinc-600 leading-relaxed">
                                     Outside of job hunting, I am building the <strong className="text-zinc-900">Aulys Accessibility Ecosystem</strong> — an end-to-end accessibility operating system for product teams. 
                                     I've already shipped the core suite, which includes the <Link href="https://aulys-app.vercel.app" target="_blank" className="font-semibold text-zinc-600 hover:underline">WCAG 2.2 Figma Plugin</Link>, 

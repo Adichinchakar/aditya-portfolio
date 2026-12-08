@@ -17,7 +17,7 @@ export function DesignArtifacts() {
                         03.5 — Product UI
                     </p>
                     <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
-                        From Research to High-Fidelity
+                        From research to high-fidelity
                     </h2>
                     <p className="text-xl text-zinc-700 leading-relaxed max-w-2xl">
                         Four screens that tell the full story — the dashboard that replaced an infinite canvas, the node builder that made AI automation intuitive, the monitor that gave enterprise teams operational confidence, and the template gallery that solved the blank-canvas problem.

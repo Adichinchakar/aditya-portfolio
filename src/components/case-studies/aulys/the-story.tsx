@@ -5,7 +5,7 @@ import { DecisionCallout } from "@/components/ui/decision-callout";
 
 export function TheStory() {
     return (
-        <section className="py-24 md:py-32 px-6 bg-zinc-900 text-white relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 border-t border-zinc-200 relative overflow-hidden">
 
             <div className="container mx-auto max-w-5xl">
                 <div className="text-center mb-20">
@@ -16,16 +16,16 @@ export function TheStory() {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="text-3xl md:text-5xl font-medium tracking-tight mb-6 text-white"
+                        className="text-3xl md:text-5xl font-medium tracking-tight mb-6 text-zinc-900"
                     >
-                        From Canvas to Cloud
+                        From canvas to cloud
                     </motion.h2>
                     <motion.p
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.1 }}
-                        className="text-xl text-zinc-300 max-w-2xl mx-auto mb-4"
+                        className="text-xl text-zinc-700 max-w-2xl mx-auto mb-4"
                     >
                         I started with a focused Figma Plugin solving a single, painful problem: contrast checking inline. Once beta users validated it, a larger architectural vision took shape.
                     </motion.p>
@@ -50,29 +50,29 @@ export function TheStory() {
 
                 <div className="grid md:grid-cols-2 gap-8 relative">
                     {/* Connector */}
-                    <div className="hidden md:flex absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 items-center justify-center w-10 h-10 rounded-full bg-zinc-700 border border-zinc-600 z-10" aria-hidden="true">
-                        <ArrowRight strokeWidth={1.5} className="w-4 h-4 text-zinc-300" />
+                    <div className="hidden md:flex absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 items-center justify-center w-10 h-10 rounded-full bg-zinc-100 border border-zinc-300 z-10" aria-hidden="true">
+                        <ArrowRight strokeWidth={1.5} className="w-4 h-4 text-zinc-700" />
                     </div>
 
                     <motion.div
                         initial={{ opacity: 0, x: -20 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
-                        className="p-8 rounded-3xl bg-zinc-800 border border-zinc-700"
+                        className="p-8 rounded-3xl bg-white border border-zinc-200"
                     >
                         <div className="flex items-start justify-between mb-6">
-                            <div className="w-12 h-12 rounded-2xl bg-zinc-900/20 text-zinc-500 flex items-center justify-center border border-zinc-900/30">
+                            <div className="w-12 h-12 rounded-2xl bg-zinc-100 text-zinc-500 flex items-center justify-center border border-zinc-200">
                                 <Layers strokeWidth={1.5} className="w-4.5 h-4.5" aria-hidden="true" />
                             </div>
-                            <span className="text-xs font-semibold text-zinc-500 bg-zinc-300/10 border border-zinc-300/20 px-2.5 py-1 rounded-lg">
+                            <span className="text-xs font-semibold text-zinc-500 bg-zinc-100 border border-zinc-200 px-2.5 py-1 rounded-lg">
                                 ✓ Live in Beta
                             </span>
                         </div>
-                        <h3 className="text-2xl font-medium mb-4 text-white">Phase 1: Figma Plugin</h3>
-                        <p className="text-zinc-300 leading-relaxed mb-6">
+                        <h3 className="text-2xl font-medium mb-4 text-zinc-900">Phase 1: Figma plugin</h3>
+                        <p className="text-zinc-700 leading-relaxed mb-6">
                             A local scanner embedded directly in the Figma canvas. I implemented the Polychrom algorithm for accurate WCAG AAA contrast, text-spacing validation, and AI-powered one-click fixes — all without leaving the design tool.
                         </p>
-                        <ul className="space-y-3 text-sm text-zinc-300 font-medium">
+                        <ul className="space-y-3 text-sm text-zinc-700 font-medium">
                             <li className="flex items-center gap-2">
                                 <div className="w-1.5 h-1.5 rounded-full bg-zinc-300 flex-shrink-0" aria-hidden="true" />
                                 Interactive visual overlays on the Figma canvas
@@ -97,21 +97,21 @@ export function TheStory() {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.2 }}
-                        className="p-8 rounded-3xl bg-zinc-800 border border-zinc-700"
+                        className="p-8 rounded-3xl bg-white border border-zinc-200"
                     >
                         <div className="flex items-start justify-between mb-6">
-                            <div className="w-12 h-12 rounded-2xl bg-zinc-900/20 text-zinc-500 flex items-center justify-center border border-zinc-900/30">
+                            <div className="w-12 h-12 rounded-2xl bg-zinc-100 text-zinc-500 flex items-center justify-center border border-zinc-200">
                                 <Cloud strokeWidth={1.5} className="w-4.5 h-4.5" aria-hidden="true" />
                             </div>
-                            <span className="text-xs font-semibold text-zinc-500 bg-zinc-300/10 border border-zinc-300/20 px-2.5 py-1 rounded-lg">
+                            <span className="text-xs font-semibold text-zinc-500 bg-zinc-100 border border-zinc-200 px-2.5 py-1 rounded-lg">
                                 In development
                             </span>
                         </div>
-                        <h3 className="text-2xl font-medium mb-4 text-white">Phase 2: CI/CD SaaS</h3>
-                        <p className="text-zinc-300 leading-relaxed mb-6">
+                        <h3 className="text-2xl font-medium mb-4 text-zinc-900">Phase 2: CI/CD SaaS</h3>
+                        <p className="text-zinc-700 leading-relaxed mb-6">
                             Beta signal validated a bigger need: teams wanted accessibility checks in their engineering pipeline too, after the design stage. I&apos;m now building a platform using Playwright and axe-core to run scheduled audits and block non-compliant deployments.
                         </p>
-                        <ul className="space-y-3 text-sm text-zinc-300 font-medium">
+                        <ul className="space-y-3 text-sm text-zinc-700 font-medium">
                             <li className="flex items-center gap-2">
                                 <div className="w-1.5 h-1.5 rounded-full bg-zinc-300 flex-shrink-0" aria-hidden="true" />
                                 Headless browser scanning via Playwright

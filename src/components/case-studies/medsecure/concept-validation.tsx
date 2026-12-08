@@ -16,7 +16,7 @@ export function ConceptValidation() {
                 >
                     <p className="text-xs font-mono font-semibold text-[#005EB8] mb-4">Methodology</p>
                     <h2 className="text-3xl md:text-4xl font-medium tracking-tighter text-zinc-900 mb-6">
-                        Concept Validation & Testing
+                        Concept validation & testing
                     </h2>
                     <p className="text-zinc-600 leading-relaxed max-w-2xl text-lg">
                         I tested the core assumptions in field research in rural Pune, with patients and health workers, before committing to a direction. Nothing here was built for production — the findings shaped the concept, not a shipped product.
@@ -32,7 +32,7 @@ export function ConceptValidation() {
                     >
                         <div className="flex items-center gap-3 mb-6">
                             <XCircle strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
-                            <h3 className="text-xl font-medium text-zinc-900">What Failed</h3>
+                            <h3 className="text-xl font-medium text-zinc-900">What failed</h3>
                         </div>
                         <ul className="space-y-4">
                             <li className="flex gap-3 items-start">
@@ -59,7 +59,7 @@ export function ConceptValidation() {
                     >
                         <div className="flex items-center gap-3 mb-6">
                             <CheckCircle2 strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
-                            <h3 className="text-xl font-medium text-zinc-900">What Survived</h3>
+                            <h3 className="text-xl font-medium text-zinc-900">What survived</h3>
                         </div>
                         <ul className="space-y-4">
                             <li className="flex gap-3 items-start">

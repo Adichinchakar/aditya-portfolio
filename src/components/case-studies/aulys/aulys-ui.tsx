@@ -326,7 +326,7 @@ export function AulysUI() {
     const activeTab = TABS.find((t) => t.key === active)!;
 
     return (
-        <section className="py-24 md:py-32 px-6 bg-zinc-950 relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 border-t border-zinc-200 relative overflow-hidden">
 
             <div className="container mx-auto max-w-6xl relative z-10">
                 <motion.div
@@ -335,13 +335,13 @@ export function AulysUI() {
                     viewport={{ once: true }}
                     className="mb-12 max-w-2xl"
                 >
-                    <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-[11px] font-semibold uppercase tracking-[0.2em] mb-6">
+                    <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-700 text-[11px] font-semibold mb-6">
                         04a — Production UI
                     </div>
-                    <h2 className="text-4xl md:text-5xl font-medium tracking-tight text-white mb-6">
-                        The Live Plugin
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
+                        The live plugin
                     </h2>
-                    <p className="text-lg text-zinc-300 font-medium leading-relaxed">
+                    <p className="text-lg text-zinc-700 font-medium leading-relaxed">
                         Five tools, one panel, all inside Figma — audit, screen-reader preview, vision
                         simulation, scan history, and compliance settings. Tap a tab to explore the
                         plugin beta testers use today.
@@ -375,10 +375,10 @@ export function AulysUI() {
                             transition={{ duration: 0.3 }}
                         >
                             <div className="inline-flex items-center gap-2 mb-4">
-                                <activeTab.icon className="w-4 h-4 text-emerald-400" aria-hidden="true" />
-                                <p className="text-xs font-mono font-semibold text-emerald-300 uppercase tracking-[0.2em]">{activeTab.label}</p>
+                                <activeTab.icon className="w-4 h-4 text-emerald-700" aria-hidden="true" />
+                                <p className="text-xs font-mono font-semibold text-emerald-700">{activeTab.label}</p>
                             </div>
-                            <p className="text-xl md:text-2xl text-zinc-100 leading-relaxed max-w-xl">
+                            <p className="text-xl md:text-2xl text-zinc-800 leading-relaxed max-w-xl">
                                 {NOTES[active]}
                             </p>
                         </motion.div>

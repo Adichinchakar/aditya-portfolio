@@ -53,7 +53,7 @@ function GlanceCard({ card }: { card: SummaryItem }) {
                 <card.icon className={cn("w-6 h-6", card.iconColor)} />
             </div>
             <div className="relative z-10">
-                <h4 className="text-xs font-medium text-zinc-500 mb-3">{card.label}</h4>
+                <p className="text-xs font-medium text-zinc-500 mb-3">{card.label}</p>
                 {card.content}
             </div>
         </motion.div>

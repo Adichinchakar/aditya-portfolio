@@ -40,7 +40,7 @@ export function ProblemContext() {
                         01 — Before state
                     </p>
                     <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
-                        Five Teams, Five Different Buttons.
+                        Five teams, five different buttons.
                     </h2>
                     <p className="text-xl text-zinc-700 leading-relaxed max-w-2xl">
                         The same button existed five ways across five products. Every team rebuilt components from scratch, nothing shared a token, and each new feature widened the gap. The cracks were in the UI, but the cause was structural.

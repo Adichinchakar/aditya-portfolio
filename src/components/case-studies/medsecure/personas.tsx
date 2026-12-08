@@ -92,7 +92,7 @@ export function Personas() {
                         02 — User research
                     </p>
                     <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-6">
-                        Three Users. <span className="text-zinc-500">One System.</span>
+                        Three users. <span className="text-zinc-500">One system.</span>
                     </h2>
                     <p className="text-xl text-zinc-600 max-w-2xl leading-relaxed">
                         Each persona represented a different context — connectivity, literacy, urgency. All three had to be served simultaneously.

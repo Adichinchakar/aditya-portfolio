@@ -165,7 +165,7 @@ export function NextCaseStudyHero({ currentSlug }: { currentSlug: string }) {
                             transition={{ duration: 0.8, ease: "easeOut", delay: 0.1 }}
                             className="text-3xl md:text-5xl font-medium tracking-tight"
                         >
-                            More Case Studies
+                            More case studies
                         </motion.h2>
                     </div>
                     <div className="hidden md:flex items-center gap-4">

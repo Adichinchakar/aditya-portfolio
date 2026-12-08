@@ -109,7 +109,7 @@ export function ComponentRedlines() {
                                     <ShieldCheck className="w-6 h-6" />
                                 </div>
                                 <div className="space-y-1">
-                                    <h4 className="text-emerald-700 font-medium">WCAG 2.2 AAA Compliant</h4>
+                                    <h4 className="text-emerald-700 font-medium">WCAG 2.2 AAA compliant</h4>
                                     <p className="text-sm text-emerald-700 leading-relaxed">
                                         Automated checks ensure <span className="font-semibold">4.5:1 contrast</span> and
                                         <span className="font-semibold"> 44px touch targets</span> on all interactive elements.
@@ -125,7 +125,7 @@ export function ComponentRedlines() {
                                     <Zap className="w-6 h-6" />
                                 </div>
                                 <div className="space-y-1">
-                                    <h4 className="text-purple-700 font-medium">Development Velocity</h4>
+                                    <h4 className="text-purple-700 font-medium">Development velocity</h4>
                                     <div className="text-3xl font-semibold text-zinc-900">28 <span className="text-lg font-normal text-purple-700">components</span></div>
                                     <p className="text-sm text-purple-600">
                                         Assembled from tokens instead of rebuilt per team. Builds got faster; I never instrumented it properly, so there is no number here.
@@ -162,7 +162,7 @@ function MockAINode({ isInspectMode, onHover }: { isInspectMode: boolean, onHove
                         <Zap className="w-5 h-5" />
                     </div>
                     <div>
-                        <h3 className="text-zinc-900 font-medium">Text Analysis</h3>
+                        <h3 className="text-zinc-900 font-medium">Text analysis</h3>
                         <p className="text-xs text-zinc-500">v2.1.0 • Stable</p>
                     </div>
                 </div>

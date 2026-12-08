@@ -24,7 +24,8 @@ const SKIP = [
 ];
 
 const RULES = [
-  [/\bnot just\b|\bdoesn['’]t just\b/i, "'not just X' construction"],
+  // JSX writes the apostrophe as &apos; — match that spelling too, or the rule misses most source.
+  [/\bnot just\b|\b(doesn|isn|wasn|aren)(['’]|&apos;)t just\b/i, "'not just X' construction"],
   [/\b(truly|deeply|rigorously|fundamentally|materially|meaningfully)\b/i, "hollow adverb"],
   [/step-change|actually ship/i, "banned phrase"],
   [/open to (opportunities|new roles|roles|work)|immediate availability|available for (hire|work|roles)|looking for (a role|my next)|InStock/i, "job-search signal"],

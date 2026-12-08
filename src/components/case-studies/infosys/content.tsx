@@ -46,12 +46,11 @@ const contributions = [
 
 export default function InfosysPage() {
     return (
-        <div className="min-h-screen bg-zinc-950 text-zinc-200 selection:bg-zinc-900/30">
+        <div className="min-h-screen">
             <Hero />
 
             {/* The short version — recruiter scan card */}
             <CaseStudyTldr
-                variant="dark"
                 hook="An AI grade a teacher doesn't trust is worse than no grade at all. Earning that trust — not building the model — was the real design problem."
                 stats={[
                     { value: "~70%", label: "faster assessment workflows" },
@@ -62,12 +61,12 @@ export default function InfosysPage() {
                 role="Senior Product Designer"
                 timeline="Infosys × Imagine Learning"
                 readTime="10 min read"
-                accentClass="text-zinc-500"
+                accentClass="text-zinc-600"
                 spotlight="rgba(99, 102, 241, 0.14)"
             />
 
             {/* Key Outcomes */}
-            <section className="py-24 md:py-32 px-6 bg-zinc-950 relative overflow-hidden">
+            <section className="py-24 md:py-32 px-6 border-t border-zinc-200 relative overflow-hidden">
                 <div className="container mx-auto max-w-5xl relative z-10">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -78,8 +77,8 @@ export default function InfosysPage() {
                         <p className="text-xs font-mono font-semibold text-zinc-500 mb-4">
                             01 — Outcomes
                         </p>
-                        <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-white mb-6">
-                            What We Shipped
+                        <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
+                            What we shipped
                         </h2>
                         <p className="text-lg text-zinc-500 max-w-2xl leading-relaxed">
                             In an early test, a teacher saw a rubric the model marked &ldquo;68% confident&rdquo; and approved it for her class untouched. She read the number as a promise. That one moment told us the work wasn&apos;t the AI — it was designing the signals around it so teachers knew when to lean in and when to push back.
@@ -94,10 +93,10 @@ export default function InfosysPage() {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: i * 0.1 }}
-                                className="p-8 rounded-3xl bg-zinc-900 border border-white/10 hover:border-zinc-900/30 transition-colors"
+                                className="p-8 rounded-3xl bg-white border border-zinc-200 hover:border-zinc-200 transition-colors"
                             >
                                 <div className="text-4xl font-semibold text-zinc-500 mb-3 tracking-tighter tabular-nums">{item.value}</div>
-                                <h3 className="text-base font-medium text-white mb-2">{item.label}</h3>
+                                <h3 className="text-base font-medium text-zinc-900 mb-2">{item.label}</h3>
                                 <p className="text-sm text-zinc-500 leading-relaxed">{item.desc}</p>
                             </motion.div>
                         ))}
@@ -109,17 +108,17 @@ export default function InfosysPage() {
                         initial={{ opacity: 0, y: 16 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="mt-8 p-6 rounded-2xl bg-zinc-900/8 border border-zinc-900/20"
+                        className="mt-8 p-6 rounded-2xl bg-zinc-100 border border-zinc-200"
                     >
                         <p className="text-sm text-zinc-500 leading-relaxed">
-                            <span className="font-semibold text-zinc-200">Certificate of Recognition</span> — from the client&rsquo;s executive sponsor, for AI tool delivery across the product suite.
+                            <span className="font-semibold text-zinc-800">Certificate of Recognition</span> — from the client&rsquo;s executive sponsor, for AI tool delivery across the product suite.
                         </p>
                     </motion.div>
                 </div>
             </section>
 
             {/* What I Did */}
-            <section className="py-24 md:py-32 px-6 bg-zinc-900 relative overflow-hidden">
+            <section className="py-24 md:py-32 px-6 border-t border-zinc-200 relative overflow-hidden">
                 <div className="container mx-auto max-w-4xl relative z-10">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -130,8 +129,8 @@ export default function InfosysPage() {
                         <p className="text-xs font-mono font-semibold text-zinc-500 mb-4">
                             02 — Contributions
                         </p>
-                        <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-white mb-6">
-                            What I Did
+                        <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
+                            What I did
                         </h2>
                     </motion.div>
 
@@ -142,9 +141,9 @@ export default function InfosysPage() {
                         className="space-y-4"
                     >
                         {contributions.map((item, i) => (
-                            <li key={i} className="flex items-start gap-4 p-6 rounded-2xl bg-zinc-950/50 border border-white/5">
+                            <li key={i} className="flex items-start gap-4 p-6 rounded-2xl bg-zinc-100 border border-zinc-200">
                                 <span className="text-zinc-500 font-semibold text-sm shrink-0 mt-0.5">0{i + 1}</span>
-                                <p className="text-zinc-300 text-sm leading-relaxed">{item}</p>
+                                <p className="text-zinc-700 text-sm leading-relaxed">{item}</p>
                             </li>
                         ))}
                     </motion.ul>
@@ -152,8 +151,7 @@ export default function InfosysPage() {
             </section>
 
             {/* TalentBridge Section */}
-            <section className="py-24 md:py-32 px-6 bg-zinc-900 relative overflow-hidden">
-                <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(99,102,241,0.08),transparent_60%)]" aria-hidden="true" />
+            <section className="py-24 md:py-32 px-6 border-t border-zinc-200 relative overflow-hidden">
                 <div className="container mx-auto max-w-5xl relative z-10">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -164,8 +162,8 @@ export default function InfosysPage() {
                         <p className="text-xs font-mono font-semibold text-zinc-500 mb-4">
                             02.5 — Second engagement
                         </p>
-                        <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-white mb-6">
-                            Enterprise Talent Platform: Making Skills Visible
+                        <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
+                            Enterprise talent platform: making skills visible
                         </h2>
                         <p className="text-lg text-zinc-500 max-w-2xl leading-relaxed">
                             A large services organisation rarely has a talent shortage — it has a talent <em>visibility</em> problem. Project managers can&apos;t find people with the right skills because those people are invisible: siloed inside delivery units, tagged by role title, not actual capability.
@@ -177,10 +175,10 @@ export default function InfosysPage() {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="p-8 rounded-3xl bg-zinc-950 border border-white/8"
+                            className="p-8 rounded-3xl bg-white border border-zinc-200"
                         >
                             <p className="text-xs font-semibold text-zinc-500 mb-4">The problem</p>
-                            <p className="text-base text-zinc-300 leading-relaxed mb-4">
+                            <p className="text-base text-zinc-700 leading-relaxed mb-4">
                                 A project manager in Bangalore needs someone with React + financial domain experience available in 3 weeks. That person exists in Mumbai. There is no system that surfaces them. The PM posts the role externally instead.
                             </p>
                             <p className="text-sm text-zinc-500 leading-relaxed">
@@ -193,7 +191,7 @@ export default function InfosysPage() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.1 }}
-                            className="p-8 rounded-3xl bg-zinc-950 border border-white/8"
+                            className="p-8 rounded-3xl bg-white border border-zinc-200"
                         >
                             <p className="text-xs font-semibold text-zinc-500 mb-4">The design challenge</p>
                             <p className="text-sm text-zinc-500 leading-relaxed mb-4">Four personas. One system. Completely different mental models:</p>
@@ -217,8 +215,7 @@ export default function InfosysPage() {
             </section>
 
             {/* Hard Problems */}
-            <section className="py-24 md:py-32 px-6 bg-zinc-950 relative overflow-hidden">
-                <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(99,102,241,0.06),transparent_60%)]" aria-hidden="true" />
+            <section className="py-24 md:py-32 px-6 border-t border-zinc-200 relative overflow-hidden">
                 <div className="container mx-auto max-w-5xl relative z-10">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -229,8 +226,8 @@ export default function InfosysPage() {
                         <p className="text-xs font-mono font-semibold text-zinc-500 mb-4">
                             03 — Design challenges
                         </p>
-                        <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-white mb-6">
-                            The Hard Problems
+                        <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
+                            The hard problems
                         </h2>
                         <p className="text-lg text-zinc-500 max-w-2xl leading-relaxed">
                             Three design tensions from the GenAI EdTech engagement.
@@ -243,21 +240,21 @@ export default function InfosysPage() {
                                 challenge: "AI Confidence ≠ User Trust",
                                 context: "The rubric engine outputs confidence scores, but showing raw percentages caused teachers to either over-trust (80% feels like a guarantee) or dismiss (60% feels unreliable). Designed a 3-tier signal system (Verified / Suggested / Uncertain) that anchored decisions in pedagogical context, not probability.",
                                 outcome: "Teacher acceptance of AI output roughly doubled in usability testing.",
-                                borderColor: "border-zinc-900/20",
+                                borderColor: "border-zinc-200",
                                 accentColor: "text-zinc-500",
                             },
                             {
                                 challenge: "GenAI Latency UX",
                                 context: "Rubric generation takes 3-8 seconds — far longer than users expect from 'AI'. A generic spinner caused drop-off. Designed a progressive reveal: skeleton rubric structure appears immediately, then cells populate sequentially, creating a perception of real-time generation.",
                                 outcome: "Drop-off during generation fell sharply.",
-                                borderColor: "border-zinc-900/20",
+                                borderColor: "border-zinc-200",
                                 accentColor: "text-zinc-500",
                             },
                             {
                                 challenge: "One system, five teams",
                                 context: "Five product teams had divergent component needs — elementary literacy, middle-school math, special ed, teacher dashboards, admin tools. Designed a token layer with 4 semantic contexts (learner, educator, admin, assessment) that let the same components adapt across surfaces.",
                                 outcome: "Unified system with zero hard forks across 5 products.",
-                                borderColor: "border-zinc-900/20",
+                                borderColor: "border-zinc-200",
                                 accentColor: "text-zinc-500",
                             },
                         ].map((item, i) => (
@@ -267,13 +264,13 @@ export default function InfosysPage() {
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: i * 0.1 }}
-                                className={`p-8 rounded-3xl bg-zinc-900 border ${item.borderColor} flex flex-col gap-6`}
+                                className={`p-8 rounded-3xl bg-white border ${item.borderColor} flex flex-col gap-6`}
                             >
                                 <h3 className={`text-base font-medium ${item.accentColor}`}>{item.challenge}</h3>
                                 <p className="text-sm text-zinc-500 leading-relaxed flex-1">{item.context}</p>
-                                <div className="pt-4 border-t border-white/5">
+                                <div className="pt-4 border-t border-zinc-200">
                                     <p className="text-xs text-zinc-500 font-semibold mb-1">Outcome</p>
-                                    <p className="text-sm text-zinc-300 font-medium">{item.outcome}</p>
+                                    <p className="text-sm text-zinc-700 font-medium">{item.outcome}</p>
                                 </div>
                             </motion.div>
                         ))}
@@ -285,7 +282,7 @@ export default function InfosysPage() {
             <InfosysUI />
 
             {/* Design Iterations */}
-            <section className="py-24 md:py-32 px-6 bg-zinc-900 relative overflow-hidden">
+            <section className="py-24 md:py-32 px-6 border-t border-zinc-200 relative overflow-hidden">
                 <div className="container mx-auto max-w-4xl relative z-10">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -296,8 +293,8 @@ export default function InfosysPage() {
                         <p className="text-xs font-mono font-semibold text-zinc-500 mb-4">
                             04 — Design iterations
                         </p>
-                        <h2 className="text-3xl md:text-4xl font-medium tracking-tight text-white mb-6">
-                            How the AI Confidence Signal Evolved
+                        <h2 className="text-3xl md:text-4xl font-medium tracking-tight text-zinc-900 mb-6">
+                            How the AI confidence signal evolved
                         </h2>
                         <p className="text-lg text-zinc-500 max-w-2xl leading-relaxed">
                             3 rounds of internal testing with teachers before the confidence signal shipped. Each round invalidated a prior assumption.
@@ -311,7 +308,7 @@ export default function InfosysPage() {
                                 label: "Raw percentage (68% confident)",
                                 finding: "Teachers over-trusted 80%+ scores as guarantees; dismissed 60%- scores entirely. Binary thinking, not probabilistic.",
                                 decision: "Drop percentages. Switch to qualitative signals.",
-                                color: "border-zinc-900/20",
+                                color: "border-zinc-200",
                                 accent: "text-zinc-500",
                             },
                             {
@@ -319,7 +316,7 @@ export default function InfosysPage() {
                                 label: "Traffic-light system (Red / Amber / Green)",
                                 finding: "Green triggered rubber-stamping — teachers stopped reading the rubric text. 'Green means approve' was too automatic.",
                                 decision: "Remove green. Reframe as signal, not verdict.",
-                                color: "border-zinc-900/20",
+                                color: "border-zinc-200",
                                 accent: "text-zinc-500",
                             },
                             {
@@ -327,7 +324,7 @@ export default function InfosysPage() {
                                 label: "3-tier signal (Verified / Suggested / Uncertain)",
                                 finding: "Teachers engaged differently at each tier — Verified rubrics were approved far faster; Uncertain triggered review. Acceptance roughly doubled.",
                                 decision: "Ship this version. Anchored in pedagogical action, not probability.",
-                                color: "border-zinc-900/20",
+                                color: "border-zinc-200",
                                 accent: "text-zinc-500",
                             },
                         ].map((item, i) => (
@@ -337,11 +334,11 @@ export default function InfosysPage() {
                                 whileInView={{ opacity: 1, x: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: i * 0.1 }}
-                                className={`p-6 rounded-2xl bg-zinc-950 border ${item.color} grid md:grid-cols-3 gap-4`}
+                                className={`p-6 rounded-2xl bg-white border ${item.color} grid md:grid-cols-3 gap-4`}
                             >
                                 <div>
                                     <div className={`text-xs font-semibold ${item.accent} mb-1`}>{item.round}</div>
-                                    <div className="text-sm font-semibold text-zinc-200">{item.label}</div>
+                                    <div className="text-sm font-semibold text-zinc-800">{item.label}</div>
                                 </div>
                                 <div>
                                     <div className="text-xs font-semibold text-zinc-500 mb-1">Finding</div>
@@ -349,7 +346,7 @@ export default function InfosysPage() {
                                 </div>
                                 <div>
                                     <div className="text-xs font-semibold text-zinc-500 mb-1">Decision</div>
-                                    <p className="text-sm text-zinc-300 font-medium leading-relaxed">{item.decision}</p>
+                                    <p className="text-sm text-zinc-700 font-medium leading-relaxed">{item.decision}</p>
                                 </div>
                             </motion.div>
                         ))}
@@ -358,7 +355,7 @@ export default function InfosysPage() {
             </section>
 
             {/* CTA */}
-            <section className="py-24 md:py-32 px-6 bg-zinc-900">
+            <section className="py-24 md:py-32 px-6 border-t border-zinc-200">
                 <div className="container mx-auto max-w-3xl">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -366,7 +363,7 @@ export default function InfosysPage() {
                         viewport={{ once: true }}
                         className="text-center"
                     >
-                        <h2 className="text-3xl md:text-4xl font-medium text-white mb-6 tracking-tight">
+                        <h2 className="text-3xl md:text-4xl font-medium text-zinc-900 mb-6 tracking-tight">
                             Want to go deeper?
                         </h2>
                         <p className="text-zinc-500 text-lg mb-10 leading-relaxed max-w-xl mx-auto">
@@ -384,7 +381,7 @@ export default function InfosysPage() {
                                 href="https://linkedin.com/in/adityachinchakar"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="flex items-center gap-2 px-8 py-3.5 rounded-lg bg-white/10 text-white font-semibold hover:bg-white/20 transition-colors border border-white/10"
+                                className="flex items-center gap-2 px-8 py-3.5 rounded-lg bg-white text-zinc-900 font-semibold hover:bg-white/20 transition-colors border border-zinc-200"
                             >
                                 <Linkedin strokeWidth={1.5} className="w-4 h-4" />
                                 Connect on LinkedIn

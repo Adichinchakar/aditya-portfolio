@@ -11,7 +11,6 @@ import { DesignArtifacts } from "@/components/case-studies/aulys/design-artifact
 import { SystemSpecs } from "@/components/case-studies/aulys/system-specs";
 import { BentoImpact } from "@/components/case-studies/aulys/bento-impact";
 import { Learnings } from "@/components/case-studies/aulys/learnings";
-import { WcagBadge } from "@/components/case-studies/aulys/wcag-badge";
 
 export default function AulysPage() {
     return (
@@ -67,7 +66,6 @@ export default function AulysPage() {
             <Learnings />
 
             {/* WCAG 2.1 AA Compliance Badge — Living proof */}
-            <WcagBadge />
         </div>
     );
 }

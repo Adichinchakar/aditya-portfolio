@@ -52,8 +52,8 @@ export function TheCrisis() {
                         01 — The crisis
                     </p>
                     <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-6 max-w-2xl">
-                        India's Healthcare Data Is{" "}
-                        <span className="text-zinc-500">Broken by Design.</span>
+                        India's healthcare data is{" "}
+                        <span className="text-zinc-500">broken by design.</span>
                     </h2>
                 </motion.div>
 
@@ -119,7 +119,7 @@ export function TheCrisis() {
 
                         {/* Consequence list */}
                         <div className="rounded-3xl bg-zinc-50 border border-zinc-100 p-8">
-                            <h3 className="font-medium text-zinc-900 mb-6 text-lg">The Downstream Cost</h3>
+                            <h3 className="font-medium text-zinc-900 mb-6 text-lg">The downstream cost</h3>
                             <ul className="space-y-5" role="list">
                                 {CONSEQUENCES.map((c, i) => (
                                     <li key={i} className="flex gap-3 items-start">

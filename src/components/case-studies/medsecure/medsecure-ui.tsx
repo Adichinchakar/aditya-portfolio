@@ -75,7 +75,7 @@ export function PatientHome() {
                 <div className="flex-1 bg-white flex flex-col overflow-hidden">
                     <div className="px-8 py-6 border-b border-slate-200 flex justify-between items-start shrink-0">
                         <div>
-                            <h1 className="text-2xl font-medium text-slate-900 mb-1">Clinical Records</h1>
+                            <h1 className="text-2xl font-medium text-slate-900 mb-1">Clinical records</h1>
                             <div className="flex items-center gap-4 text-[12px] text-slate-500 font-medium">
                                 <span className="flex items-center gap-1"><svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Primary Provider: Dr. Sarah Chen</span>
                                 <span className="w-1 h-1 bg-slate-300 rounded-full" />
@@ -97,7 +97,7 @@ export function PatientHome() {
                     <div className="flex-1 overflow-y-auto bg-slate-50/50 p-8">
                         {/* Vital Signs Grid */}
                         <div className="mb-8">
-                            <h2 className="text-[13px] font-medium text-slate-800 uppercase tracking-widest mb-6">Latest Vitals</h2>
+                            <h2 className="text-[13px] font-medium text-slate-800 uppercase tracking-widest mb-6">Latest vitals</h2>
                             <div className="grid grid-cols-4 gap-4">
                                 {[
                                     { label: "Blood Pressure", val: "120/80", unit: "mmHg", status: "Normal", color: "bg-emerald-50 text-emerald-700" },
@@ -120,7 +120,7 @@ export function PatientHome() {
                         {/* Encounter History Table */}
                         <div>
                             <div className="flex items-center justify-between mb-4">
-                                <h2 className="text-[13px] font-medium text-slate-800 uppercase tracking-widest">Encounter History</h2>
+                                <h2 className="text-[13px] font-medium text-slate-800 uppercase tracking-widest">Encounter history</h2>
                                 <div className="relative">
                                     <svg className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
                                     <input type="text" placeholder="Search encounters..." className="pl-9 pr-3 py-1.5 bg-white border border-slate-200 rounded-md text-[12px] w-64 shadow-sm" />
@@ -197,7 +197,7 @@ export function MedSecureUI() {
                             04d — Healthcare Platform
                         </div>
                         <h2 className="text-4xl md:text-5xl font-medium tracking-tight text-slate-900 mb-6">
-                            Production-Grade Reality
+                            Production-grade reality
                         </h2>
                         <p className="text-lg text-slate-600 font-medium leading-relaxed">
                             A hyper-realistic Patient Portal displaying strict clinical aesthetics. Features authentic medical terminology, dense tabular data for encounter histories, high-contrast typography for accessibility, and prominent HIPAA-compliance indicators.

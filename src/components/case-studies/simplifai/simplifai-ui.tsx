@@ -224,7 +224,7 @@ function LogsView() {
         <div className="flex flex-col h-[600px] bg-white">
             <div className="p-6 border-b border-slate-200 flex justify-between items-center bg-slate-50">
                 <div>
-                    <h2 className="text-lg font-medium text-slate-900">Execution History</h2>
+                    <h2 className="text-lg font-medium text-slate-900">Execution history</h2>
                     <p className="text-[12px] text-slate-500 mt-0.5 font-medium">Real-time logs for Lead Enrichment & Routing</p>
                 </div>
                 <div className="flex gap-3">
@@ -337,7 +337,7 @@ export function SimplifaiUI() {
                             04b — B2B Workflow Automation
                         </div>
                         <h2 className="text-4xl md:text-5xl font-medium tracking-tight text-slate-900 mb-6">
-                            Production-Grade Reality
+                            Production-grade reality
                         </h2>
                         <p className="text-lg text-slate-600 font-medium leading-relaxed">
                             Simplifai uses authentic layout patterns found in high-end automation platforms (like Zapier or Make). Featuring a real node canvas, detailed property panels, and terminal-style execution logs with actual JSON payloads.

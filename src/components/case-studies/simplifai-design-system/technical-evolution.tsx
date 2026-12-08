@@ -39,7 +39,7 @@ export function TechnicalEvolution() {
                                 </span>
                                 Design System Spec
                             </div>
-                            <h3 className="text-2xl font-medium text-zinc-900">The &ldquo;Ideal&rdquo; State</h3>
+                            <h3 className="text-2xl font-medium text-zinc-900">The &ldquo;ideal&rdquo; state</h3>
                             <p className="text-zinc-500 leading-relaxed">
                                 We built a robust system. Tokens were defined, guidelines were clear, and the Figma library was pristine.
                                 <br /><br />

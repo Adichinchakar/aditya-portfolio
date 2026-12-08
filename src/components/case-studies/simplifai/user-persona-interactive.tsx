@@ -53,7 +53,7 @@ export function UserPersonaInteractive() {
                     {/* Narrative Column */}
                     <div className="space-y-8">
                         <div>
-                            <h2 className="text-3xl font-medium text-zinc-900 mb-6">The User</h2>
+                            <h2 className="text-3xl font-medium text-zinc-900 mb-6">The user</h2>
                             <p className="text-zinc-600 text-lg">
                                 Sarah, an Operations Lead, was drowning in manual tasks. We mapped her frustrations to specific product capabilities.
                             </p>
@@ -62,7 +62,7 @@ export function UserPersonaInteractive() {
                         {/* Interactive Pain Points */}
                         <div className="space-y-4">
                             <h3 className="text-sm font-medium text-zinc-600 uppercase tracking-wider">
-                                Select a Pain Point
+                                Select a pain point
                             </h3>
                             <div className="flex flex-col gap-3">
                                 {painPoints.map((point) => (

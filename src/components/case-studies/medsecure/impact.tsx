@@ -20,7 +20,7 @@ export function Impact() {
                         05 — Impact
                     </p>
                     <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-6">
-                        Projected Impact
+                        Projected impact
                     </h2>
                     <p className="text-xl text-zinc-600 max-w-2xl leading-relaxed">
                         Modeled against a representative deployment — community health centres and district hospitals. Here&apos;s what the model projects.
@@ -152,7 +152,7 @@ export function Impact() {
                         className="md:col-span-3 bg-white border border-zinc-200 rounded-3xl p-8"
                     >
                         <Award strokeWidth={1.5} className="w-8 h-8 text-zinc-500 mb-6" aria-hidden="true" />
-                        <h3 className="text-2xl font-medium text-zinc-900 mb-4">What&apos;s Next: National Scale</h3>
+                        <h3 className="text-2xl font-medium text-zinc-900 mb-4">What&apos;s next: national scale</h3>
                         <p className="text-lg text-zinc-600 leading-relaxed mb-6 max-w-3xl">
                             Prototype testing confirmed the core thesis — but surfaced an unexpected insight: rural PHC workers were the primary adoption bottleneck, not patients. Phase 2 focuses on a <strong>PHC Companion App</strong> — an ultra-lightweight offline tool for frontline health workers to onboard and manage village-level records.
                         </p>

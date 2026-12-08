@@ -124,7 +124,7 @@ export default function SimplifaiPage() {
                         className="mb-12"
                     >
                         <p className="text-xs font-mono font-semibold text-zinc-600 mb-4">03 — Design leadership</p>
-                        <h2 className="text-4xl font-medium tracking-tighter text-zinc-900 mb-6">Beyond the Screen</h2>
+                        <h2 className="text-4xl font-medium tracking-tighter text-zinc-900 mb-6">Beyond the screen</h2>
                         <p className="text-lg text-zinc-600 max-w-2xl">
                             As the only senior designer on the product team, I owned the design function end to end, from research to the shipped UI.
                         </p>
@@ -199,7 +199,7 @@ export default function SimplifaiPage() {
                         className="mb-12"
                     >
                         <p className="text-xs font-mono font-semibold text-zinc-600 mb-4">Reflections</p>
-                        <h2 className="text-4xl font-medium tracking-tighter text-zinc-900">What Failed & What I'd Change</h2>
+                        <h2 className="text-4xl font-medium tracking-tighter text-zinc-900">What failed & what I'd change</h2>
                     </motion.div>
 
                     <div className="space-y-6">

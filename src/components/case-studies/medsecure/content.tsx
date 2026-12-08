@@ -158,7 +158,7 @@ export default function MedSecurePage() {
                         className="mb-12"
                     >
                         <p className="text-xs font-mono font-semibold text-[#005EB8] mb-4">10 — Reflections</p>
-                        <h2 className="text-4xl font-medium tracking-tighter text-zinc-900">What Failed & What I'd Change</h2>
+                        <h2 className="text-4xl font-medium tracking-tighter text-zinc-900">What failed & what I'd change</h2>
                     </motion.div>
 
                     <div className="space-y-6">

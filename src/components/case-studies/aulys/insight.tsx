@@ -27,8 +27,8 @@ export function TheInsight() {
                         02 — The insight
                     </p>
                     <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-zinc-900 mb-6">
-                        Every Fix Meant Leaving Figma{" "}
-                        <span className="text-zinc-600">Seven Times.</span>
+                        Every fix meant leaving Figma{" "}
+                        <span className="text-zinc-600">seven times.</span>
                     </h2>
                     <p className="text-xl text-zinc-700 leading-relaxed max-w-2xl mb-4">
                         The designers I spoke to already <em>knew</em> WCAG mattered. What they didn&apos;t have was a tool that caught problems <strong className="text-zinc-700">inside the file they were already working in</strong>.

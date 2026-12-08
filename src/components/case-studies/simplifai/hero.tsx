@@ -81,10 +81,10 @@ export function Hero() {
                         </div>
 
                         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium tracking-tighter text-zinc-900 mb-6 leading-[1.05]">
-                            Redesigning the AI Workflow
+                            Redesigning the AI workflow
                             <br />
                             <span className="text-zinc-600 font-semibold">
-                                for Non-Technical Teams.
+                                for non-technical teams.
                             </span>
                         </h1>
 

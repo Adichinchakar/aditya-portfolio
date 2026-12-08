@@ -52,7 +52,7 @@ const FLOW_STEPS = [
 
 export function TechnicalArchitecture() {
     return (
-        <section className="py-24 md:py-32 px-6 bg-zinc-900 text-white relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 border-t border-zinc-200 relative overflow-hidden">
             {/* Decorative glows */}
 
             <div className="container mx-auto max-w-6xl relative z-10">
@@ -65,8 +65,8 @@ export function TechnicalArchitecture() {
                     <p className="text-xs font-mono font-semibold text-zinc-900 mb-4">
                         04 — Technical architecture
                     </p>
-                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-white mb-6">
-                        How MedSecure Works
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-6">
+                        How MedSecure works
                     </h2>
                     <p className="text-xl text-zinc-500 max-w-2xl leading-relaxed">
                         Privacy-by-design at every layer. No central database. No hospital owns your data. Consent is code.
@@ -86,7 +86,7 @@ export function TechnicalArchitecture() {
                                     className="flex-1 min-w-[180px] p-5 text-center"
                                 >
                                     <div className="text-4xl font-semibold text-zinc-900/40 mb-2 tracking-tighter">{s.step}</div>
-                                    <div className="font-semibold text-white text-sm mb-1">{s.label}</div>
+                                    <div className="font-semibold text-zinc-900 text-sm mb-1">{s.label}</div>
                                     <div className="text-xs text-zinc-500 font-medium">{s.sub}</div>
                                 </motion.div>
                                 {i < FLOW_STEPS.length - 1 && (
@@ -95,7 +95,7 @@ export function TechnicalArchitecture() {
                             </React.Fragment>
                         ))}
                     </div>
-                    <div className="h-px bg-gradient-to-r from-transparent via-zinc-700 to-transparent mt-4" />
+                    <div className="h-px bg-zinc-200 mt-4" />
                 </div>
 
                 {/* Stack Cards */}
@@ -107,14 +107,14 @@ export function TechnicalArchitecture() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.1 }}
-                            className={`rounded-2xl border ${item.border} bg-white/5 p-6 flex gap-5 items-start`}
+                            className={`rounded-2xl border ${item.border} bg-white p-6 flex gap-5 items-start`}
                         >
                             <div className={`w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 ${item.bg}`}>
                                 <item.icon className={`w-6 h-6 ${item.color}`} aria-hidden="true" />
                             </div>
                             <div>
                                 <div className="text-xs font-mono font-semibold text-zinc-500 mb-1">{item.layer}</div>
-                                <div className="text-lg font-semibold text-white mb-2">{item.technology}</div>
+                                <div className="text-lg font-semibold text-zinc-900 mb-2">{item.technology}</div>
                                 <p className="text-sm text-zinc-500 leading-relaxed">{item.rationale}</p>
                             </div>
                         </motion.div>
@@ -126,10 +126,10 @@ export function TechnicalArchitecture() {
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="mt-8 p-6 rounded-2xl border border-zinc-900/20 bg-zinc-900/5"
+                    className="mt-8 p-6 rounded-2xl border border-zinc-200 bg-zinc-100"
                 >
                     <p className="text-sm text-zinc-500 font-medium leading-relaxed">
-                        <strong className="text-white">ABDM Integration:</strong> MedSecure is built on top of India's Ayushman Bharat Digital Mission (ABDM) infrastructure — leveraging existing ABHA IDs and Health Lockers, so no new patient enrollment is required. It extends the national stack, not replaces it.
+                        <strong className="text-zinc-900">ABDM Integration:</strong> MedSecure is built on top of India's Ayushman Bharat Digital Mission (ABDM) infrastructure — leveraging existing ABHA IDs and Health Lockers, so no new patient enrollment is required. It extends the national stack, not replaces it.
                     </p>
                 </motion.div>
             </div>

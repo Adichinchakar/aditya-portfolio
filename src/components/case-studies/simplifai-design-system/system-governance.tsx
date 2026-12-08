@@ -130,7 +130,7 @@ export function SystemGovernance() {
                             <GitMerge strokeWidth={1.5} className="w-4.5 h-4.5 text-zinc-600" />
                         </div>
                         <div>
-                            <h3 className="text-xl font-medium text-zinc-900">The "Sync" Workflow</h3>
+                            <h3 className="text-xl font-medium text-zinc-900">The "sync" workflow</h3>
                             <p className="text-sm text-zinc-500 mt-0.5">Bidirectional Figma ↔ React handoff, automated end-to-end</p>
                         </div>
                     </div>

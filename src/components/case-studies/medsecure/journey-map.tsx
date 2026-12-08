@@ -66,7 +66,7 @@ export function JourneyMap() {
                         transition={{ delay: 0.1 }}
                         className="text-4xl md:text-5xl font-medium text-zinc-900 tracking-tight"
                     >
-                        Fixing the Care Continuum.
+                        Fixing the care continuum.
                     </motion.h2>
                     <motion.p
                         initial={{ opacity: 0, y: 20 }}

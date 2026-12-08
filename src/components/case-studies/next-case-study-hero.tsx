@@ -49,7 +49,7 @@ function ParallaxCard({ study, scrollRef, onClick }: { study: (typeof CASE_STUDI
                     {study.description}
                 </p>
                 
-                <div className="flex items-center gap-2 text-sm font-semibold text-white mt-auto opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+                <div className="flex items-center gap-2 text-sm font-semibold text-white mt-auto opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100 group-focus-visible:translate-y-0 transition-all duration-500">
                     Read case study
                     <ArrowRight strokeWidth={1.5} className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </div>

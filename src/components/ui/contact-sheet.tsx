@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "@/lib/motion";
 import { X, Mail, Calendar, ArrowRight, ExternalLink } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { EMAIL } from "@/data/site";
 
 interface ContactSheetProps {
     isOpen: boolean;
@@ -120,13 +121,13 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                                                 Prefer async? Drop me a line directly. I usually respond within 24 hours.
                                             </p>
                                             <a
-                                                href="mailto:adichinchakar@gmail.com"
+                                                href={`mailto:${EMAIL}`}
                                                 onClick={() => {
                                                     import("@/lib/analytics").then(m => m.trackEvent("click_email", { source: "contact_sheet" }));
                                                 }}
                                                 className="inline-flex items-center gap-2 text-sm font-semibold text-purple-600 hover:text-purple-700"
                                             >
-                                                adichinchakar@gmail.com <ArrowRight strokeWidth={1.5} className="w-4 h-4" />
+                                                {EMAIL} <ArrowRight strokeWidth={1.5} className="w-4 h-4" />
                                             </a>
                                         </div>
                                     </div>

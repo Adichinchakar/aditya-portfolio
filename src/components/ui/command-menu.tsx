@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { Command } from "cmdk";
 import { FileText, Home, FolderOpen, Mail, Github, Linkedin, ExternalLink } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { EMAIL, GITHUB_URL, LINKEDIN_URL } from "@/data/site";
 
 export function CommandMenu() {
     const [open, setOpen] = React.useState(false);
@@ -167,7 +168,7 @@ export function CommandMenu() {
                                 <Command.Group heading="Contact & Socials" className="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:font-semibold [&_[cmdk-group-heading]]:text-zinc-400">
                                     <Command.Item 
                                         onSelect={() => runCommand(() => {
-                                            navigator.clipboard.writeText("adichinchakar@gmail.com");
+                                            navigator.clipboard.writeText(EMAIL);
                                         })}
                                         className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
                                     >
@@ -175,14 +176,14 @@ export function CommandMenu() {
                                         Copy Email Address
                                     </Command.Item>
                                     <Command.Item 
-                                        onSelect={() => runCommand(() => window.open("https://linkedin.com/in/adityachinchakar", "_blank"))}
+                                        onSelect={() => runCommand(() => window.open(LINKEDIN_URL, "_blank"))}
                                         className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
                                     >
                                         <Linkedin strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors" />
                                         LinkedIn
                                     </Command.Item>
                                     <Command.Item 
-                                        onSelect={() => runCommand(() => window.open("https://github.com/Adichinchakar", "_blank"))}
+                                        onSelect={() => runCommand(() => window.open(GITHUB_URL, "_blank"))}
                                         className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
                                     >
                                         <Github strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors" />

@@ -115,7 +115,7 @@ const jsonLd = {
         "@type": "Organization",
         name: "Aulys",
         url: "https://aulys-app.vercel.app",
-        description: "AI-powered accessibility SaaS: Figma Plugin scanning 500+ layers in under 10s for WCAG 2.2 compliance, plus a Web Audit tool with AI-powered remediation",
+        description: "AI-powered accessibility SaaS: Figma Plugin scanning 500 layers in under 10 seconds for WCAG 2.2 compliance, plus a Web Audit tool with AI-powered remediation",
       },
       hasCredential: [
         {

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "@/lib/motion";
+import * as Dialog from "@radix-ui/react-dialog";
 import { X, Mail, Calendar, ArrowRight, ExternalLink } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { EMAIL } from "@/data/site";
@@ -26,18 +27,10 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
         };
     }, [isOpen]);
 
-    useEffect(() => {
-        if (!isOpen) return;
-        const handleKeyDown = (e: KeyboardEvent) => {
-            if (e.key === "Escape") onClose();
-        };
-        document.addEventListener("keydown", handleKeyDown);
-        return () => document.removeEventListener("keydown", handleKeyDown);
-    }, [isOpen, onClose]);
-
     if (!mounted) return null;
 
     return (
+        <Dialog.Root open={isOpen} onOpenChange={(open) => { if (!open) onClose(); }}>
         <AnimatePresence>
             {isOpen && (
                 <>
@@ -48,10 +41,10 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                         exit={{ opacity: 0 }}
                         transition={{ duration: 0.3 }}
                         className="fixed inset-0 z-[100] bg-zinc-900/20"
-                        onClick={onClose}
                     />
 
                     {/* Sliding Panel */}
+                    <Dialog.Content asChild forceMount aria-modal="true" aria-describedby={undefined}>
                     <motion.div
                         initial={{ x: "100%" }}
                         animate={{ x: 0 }}
@@ -61,7 +54,7 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                     >
                         {/* Header */}
                         <div className="flex items-center justify-between p-6 border-b border-zinc-100 sticky top-0 bg-white z-10">
-                            <h2 className="text-xl font-medium text-zinc-900">Let's Talk</h2>
+                            <Dialog.Title className="text-xl font-medium text-zinc-900">Let's Talk</Dialog.Title>
                             <button
                                 onClick={onClose}
                                 className="p-2 rounded-full hover:bg-zinc-100 text-zinc-500 hover:text-zinc-900 transition-colors"
@@ -135,8 +128,10 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                             </div>
                         </div>
                     </motion.div>
+                    </Dialog.Content>
                 </>
             )}
         </AnimatePresence>
+        </Dialog.Root>
     );
 }

@@ -67,6 +67,8 @@ export function Header() {
                         className="md:hidden p-2 text-foreground rounded-md"
                         onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                         aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+                        aria-expanded={isMobileMenuOpen}
+                        aria-controls="mobile-menu"
                     >
                         {isMobileMenuOpen ? <X strokeWidth={1.5} size={24} /> : <Menu strokeWidth={1.5} size={24} />}
                     </button>
@@ -76,6 +78,7 @@ export function Header() {
                 <AnimatePresence>
                     {isMobileMenuOpen && (
                         <motion.div
+                            id="mobile-menu"
                             initial={{ opacity: 0, y: -20 }}
                             animate={{ opacity: 1, y: 0 }}
                             exit={{ opacity: 0, y: -20 }}

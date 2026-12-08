@@ -5,11 +5,11 @@ import { EMAIL } from "@/data/site";
 
 export const metadata: Metadata = {
     title: "Now",
-    description: "What I'm focused on right now. Currently in Pune, India. Building Aulys and looking for the next big adventure.",
+    description: "What I'm focused on right now. Currently in Pune, India. Building Aulys and studying for the IAAP CPACC.",
     alternates: { canonical: "/now" },
     openGraph: {
         title: "What I'm doing now | Aditya Chinchakar",
-        description: "What I'm focused on right now. Currently in Pune, India. Building Aulys and looking for the next big adventure.",
+        description: "What I'm focused on right now. Currently in Pune, India. Building Aulys and studying for the IAAP CPACC.",
         url: "/now",
     },
 };
@@ -74,7 +74,7 @@ export default function NowPage() {
                             <div>
                                 <h2 className="text-lg font-medium text-zinc-900 mb-2">What I&apos;m building</h2>
                                 <p className="text-zinc-600 leading-relaxed">
-                                    Outside of job hunting, I am building the <strong className="text-zinc-900">Aulys Accessibility Ecosystem</strong> — an end-to-end accessibility operating system for product teams. 
+                                    Alongside that, I am building the <strong className="text-zinc-900">Aulys Accessibility Ecosystem</strong> — an end-to-end accessibility operating system for product teams. 
                                     I've already shipped the core suite, which includes the <Link href="https://aulys-app.vercel.app" target="_blank" className="font-semibold text-zinc-600 hover:underline">WCAG 2.2 Figma Plugin</Link>, 
                                     a Web Scanner SaaS, a 27-page Team Dashboard, and a REST API powered by Llama 3.1. Right now, I'm scaling these active products while mapping out the upcoming Developer CLI and Browser Extension.
                                 </p>

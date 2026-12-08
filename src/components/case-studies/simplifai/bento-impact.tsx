@@ -78,7 +78,7 @@ function BentoCard({ card, delay }: { card: typeof cards[0]; delay: number }) {
             viewport={{ once: true }}
             onMouseMove={handleMouseMove}
             className={cn(
-                "group relative overflow-hidden rounded-3xl bg-white border border-zinc-200 p-8 flex flex-col justify-between shadow-[0_4px_20px_rgb(0,0,0,0.04)] transition-all duration-500",
+                "group relative overflow-hidden rounded-3xl bg-white border border-zinc-200 p-8 flex flex-col justify-between shadow-[0_4px_20px_rgb(0,0,0,0.04)] transition-colors duration-500",
                 card.hoverBorder
             )}
         >
@@ -176,7 +176,7 @@ export function BentoImpact() {
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.3 }}
                     viewport={{ once: true }}
-                    className="rounded-3xl bg-white border border-zinc-200 p-8 relative overflow-hidden group hover:border-zinc-300/60 transition-all duration-500 shadow-[0_4px_20px_rgb(0,0,0,0.04)]"
+                    className="rounded-3xl bg-white border border-zinc-200 p-8 relative overflow-hidden group hover:border-zinc-300/60 transition-colors duration-500 shadow-[0_4px_20px_rgb(0,0,0,0.04)]"
                 >
                     <div className="grid md:grid-cols-2 gap-8 items-center relative z-10">
                         <div>

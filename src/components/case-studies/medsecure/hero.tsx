@@ -3,38 +3,8 @@
 import React from "react";
 import { motion } from "@/lib/motion";
 import Link from "next/link";
-import { ArrowLeft, Shield, AlertTriangle, Wifi } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { PatientHome } from "./medsecure-ui";
-
-const CRISIS_STATS = [
-    {
-        value: "50L",
-        label: "Deaths/year",
-        sub: "Due to medical errors",
-        icon: AlertTriangle,
-        color: "text-zinc-500",
-        bg: "bg-zinc-900/8",
-        border: "border-zinc-900/15",
-    },
-    {
-        value: "6,900+",
-        label: "Cyberattacks/week",
-        sub: "On Indian healthcare",
-        icon: Shield,
-        color: "text-zinc-500",
-        bg: "bg-zinc-900/10",
-        border: "border-zinc-900/20",
-    },
-    {
-        value: "55M",
-        label: "People/year",
-        sub: "Fall into poverty for healthcare",
-        icon: Wifi,
-        color: "text-zinc-500",
-        bg: "bg-zinc-900/10",
-        border: "border-zinc-900/20",
-    },
-];
 
 export function Hero() {
     return (

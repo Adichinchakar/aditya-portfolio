@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useState, useEffect, type ReactNode } from "react";
+import { createContext, useContext, useState, useSyncExternalStore, type ReactNode } from "react";
 
 type Theme = "dark" | "light";
 
@@ -11,26 +11,23 @@ interface ThemeContextValue {
 
 const ThemeContext = createContext<ThemeContextValue | undefined>(undefined);
 
-export function DashboardThemeProvider({ children }: { children: ReactNode }) {
-  const [theme, setTheme] = useState<Theme>("dark");
-  const [mounted, setMounted] = useState(false);
+function initialTheme(): Theme {
+  const stored = localStorage.getItem("dashboard-theme") as Theme | null;
+  if (stored) return stored;
+  return window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+}
 
-  useEffect(() => {
-    setMounted(true);
-    const stored = localStorage.getItem("dashboard-theme") as Theme | null;
-    if (stored) {
-      setTheme(stored);
-    } else if (window.matchMedia("(prefers-color-scheme: light)").matches) {
-      setTheme("light");
-    }
-  }, []);
+const noopSubscribe = () => () => {};
+
+export function DashboardThemeProvider({ children }: { children: ReactNode }) {
+  const mounted = useSyncExternalStore(noopSubscribe, () => true, () => false);
+  const [chosen, setChosen] = useState<Theme | null>(null);
+  const theme: Theme = chosen ?? (mounted ? initialTheme() : "dark");
 
   const toggleTheme = () => {
-    setTheme((prev) => {
-      const next = prev === "dark" ? "light" : "dark";
-      localStorage.setItem("dashboard-theme", next);
-      return next;
-    });
+    const next = theme === "dark" ? "light" : "dark";
+    localStorage.setItem("dashboard-theme", next);
+    setChosen(next);
   };
 
   return (

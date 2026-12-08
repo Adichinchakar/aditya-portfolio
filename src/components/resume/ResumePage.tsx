@@ -16,8 +16,8 @@ interface ResumePageProps {
 }
 
 const fadeUpProps = (delay: number) => ({
-    initial: { opacity: 0, y: 24 },
-    animate: { opacity: 1, y: 0 },
+    initial: { y: 24 },
+    animate: { y: 0 },
     transition: { duration: 0.5, delay, ease: "easeOut" as const },
 });
 
@@ -34,12 +34,7 @@ export function ResumePage({ data }: ResumePageProps) {
             {/* Page background — linen/cream paper feel */}
             <div className="min-h-screen bg-[#f5f3ef]">
                 {/* Back nav */}
-                <motion.div
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    transition={{ duration: 0.4 }}
-                    className="sticky top-0 z-40 w-full px-6 py-4 bg-[#f5f3ef]/80 border-b border-zinc-200/60"
-                >
+                <div className="sticky top-0 z-40 w-full px-6 py-4 bg-[#f5f3ef]/80 border-b border-zinc-200/60">
                     <div className="max-w-3xl mx-auto flex items-center justify-between">
                         <Link
                             href="/"
@@ -60,7 +55,7 @@ export function ResumePage({ data }: ResumePageProps) {
                             Download PDF
                         </a>
                     </div>
-                </motion.div>
+                </div>
 
                 {/* Paper card */}
                 <div className="max-w-3xl mx-auto px-6 py-16 pb-32">

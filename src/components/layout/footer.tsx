@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { Github, Linkedin, Twitter } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
+import { EMAIL, GITHUB_URL, LINKEDIN_URL } from "@/data/site";
 
 export function Footer() {
     return (
@@ -21,30 +22,32 @@ export function Footer() {
                         Resume
                     </Link>
                     <Link
-                        href="https://github.com/Adichinchakar"
+                        href={GITHUB_URL}
                         target="_blank"
-                        aria-label="GitHub Profile"
+                        rel="noopener noreferrer"
                         onClick={() => trackEvent("click_social", { platform: "github" })}
                         className="text-zinc-500 hover:text-zinc-900 transition-colors rounded-sm"
                     >
                         <Github strokeWidth={1.5} size={20} />
+                        <span className="sr-only">GitHub Profile (opens in new tab)</span>
                     </Link>
                     <Link
-                        href="https://linkedin.com/in/adityachinchakar"
+                        href={LINKEDIN_URL}
                         target="_blank"
-                        aria-label="LinkedIn Profile"
+                        rel="noopener noreferrer"
                         onClick={() => trackEvent("click_social", { platform: "linkedin" })}
                         className="text-zinc-500 hover:text-zinc-900 transition-colors rounded-sm"
                     >
                         <Linkedin strokeWidth={1.5} size={20} />
+                        <span className="sr-only">LinkedIn Profile (opens in new tab)</span>
                     </Link>
                     <a
-                        href="mailto:adichinchakar@gmail.com"
-                        aria-label="Send email to adichinchakar@gmail.com"
+                        href={`mailto:${EMAIL}`}
+                        aria-label={`Send email to ${EMAIL}`}
                         onClick={() => trackEvent("click_email", { source: "footer" })}
                         className="text-zinc-500 hover:text-zinc-900 transition-colors text-sm font-medium rounded-sm px-1 py-0.5"
                     >
-                        adichinchakar@gmail.com
+                        {EMAIL}
                     </a>
                 </nav>
             </div>

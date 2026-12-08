@@ -6,6 +6,7 @@ import { CaseStudyTldr } from "@/components/case-studies/case-study-tldr";
 import { motion } from "@/lib/motion";
 import { Linkedin, Mail } from "lucide-react";
 import { InfosysUI } from "@/components/case-studies/infosys/infosys-ui";
+import { EMAIL, LINKEDIN_URL } from "@/data/site";
 
 const outcomes = [
     {
@@ -371,14 +372,14 @@ export default function InfosysPage() {
                         </p>
                         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                             <a
-                                href="mailto:adichinchakar@gmail.com"
+                                href={`mailto:${EMAIL}`}
                                 className="flex items-center gap-2 px-8 py-3.5 rounded-lg bg-zinc-900 text-white font-semibold hover:bg-zinc-900 transition-colors shadow-lg"
                             >
                                 <Mail strokeWidth={1.5} className="w-4 h-4" />
                                 Contact for Full Walkthrough
                             </a>
                             <a
-                                href="https://linkedin.com/in/adityachinchakar"
+                                href={LINKEDIN_URL}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="flex items-center gap-2 px-8 py-3.5 rounded-lg bg-white text-zinc-900 font-semibold hover:bg-white/20 transition-colors border border-zinc-200"

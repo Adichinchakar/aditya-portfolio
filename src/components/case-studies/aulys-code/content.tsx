@@ -14,7 +14,6 @@ import {
     ServerCog,
     ShieldCheck,
     Github,
-    Package,
     Figma,
     GitPullRequest,
 } from "lucide-react";
@@ -82,7 +81,7 @@ function Hero() {
                             href={GITHUB_URL}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-900 hover:-translate-y-0.5 transition-all w-fit"
+                            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-900 hover:-translate-y-0.5 transition-[background-color,translate] w-fit"
                             aria-label="View Aulys Code on GitHub (opens in new tab)"
                         >
                             <Github strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" />
@@ -232,7 +231,7 @@ function Features() {
                 {FEATURES.map((f) => (
                     <div
                         key={f.title}
-                        className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-[0_4px_20px_rgb(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.06)] hover:border-zinc-900/30 transition-all"
+                        className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-[0_4px_20px_rgb(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.06)] hover:border-zinc-900/30 transition-[box-shadow,border-color]"
                     >
                         <div className="inline-flex p-2.5 rounded-xl bg-zinc-900/10 mb-4">
                             <f.icon className="w-5 h-5 text-zinc-600" aria-hidden="true" />
@@ -389,7 +388,7 @@ function Reflection() {
                 href={GITHUB_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 mt-10 px-6 py-3 rounded-lg bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-800 hover:-translate-y-0.5 transition-all w-fit"
+                className="inline-flex items-center gap-2 mt-10 px-6 py-3 rounded-lg bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-800 hover:-translate-y-0.5 transition-[background-color,translate] w-fit"
                 aria-label="Read the source on GitHub (opens in new tab)"
             >
                 <Github strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" />

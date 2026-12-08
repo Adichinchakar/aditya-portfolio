@@ -2,8 +2,9 @@
 
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "@/lib/motion";
+import * as Dialog from "@radix-ui/react-dialog";
 import { X, Mail, Calendar, ArrowRight, ExternalLink } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { EMAIL } from "@/data/site";
 
 interface ContactSheetProps {
     isOpen: boolean;
@@ -25,18 +26,10 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
         };
     }, [isOpen]);
 
-    useEffect(() => {
-        if (!isOpen) return;
-        const handleKeyDown = (e: KeyboardEvent) => {
-            if (e.key === "Escape") onClose();
-        };
-        document.addEventListener("keydown", handleKeyDown);
-        return () => document.removeEventListener("keydown", handleKeyDown);
-    }, [isOpen, onClose]);
-
     if (!mounted) return null;
 
     return (
+        <Dialog.Root open={isOpen} onOpenChange={(open) => { if (!open) onClose(); }}>
         <AnimatePresence>
             {isOpen && (
                 <>
@@ -47,10 +40,10 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                         exit={{ opacity: 0 }}
                         transition={{ duration: 0.3 }}
                         className="fixed inset-0 z-[100] bg-zinc-900/20"
-                        onClick={onClose}
                     />
 
                     {/* Sliding Panel */}
+                    <Dialog.Content asChild forceMount aria-modal="true" aria-describedby={undefined}>
                     <motion.div
                         initial={{ x: "100%" }}
                         animate={{ x: 0 }}
@@ -60,7 +53,7 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                     >
                         {/* Header */}
                         <div className="flex items-center justify-between p-6 border-b border-zinc-100 sticky top-0 bg-white z-10">
-                            <h2 className="text-xl font-medium text-zinc-900">Let's Talk</h2>
+                            <Dialog.Title className="text-xl font-medium text-zinc-900">Let's Talk</Dialog.Title>
                             <button
                                 onClick={onClose}
                                 className="p-2 rounded-full hover:bg-zinc-100 text-zinc-500 hover:text-zinc-900 transition-colors"
@@ -80,7 +73,7 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
 
                             <div className="space-y-4">
                                 {/* Option 1: Calendar */}
-                                <div className="group relative overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-50/50 p-6 hover:border-blue-500/30 hover:bg-blue-50/50 transition-all cursor-pointer">
+                                <div className="group relative overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-50/50 p-6 hover:border-blue-500/30 hover:bg-blue-50/50 transition-colors cursor-pointer">
                                     <div className="relative flex gap-4">
                                         <div className="w-12 h-12 rounded-full bg-white border border-zinc-200 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform shadow-sm">
                                             <Calendar strokeWidth={1.5} className="w-4.5 h-4.5 text-blue-600" />
@@ -88,7 +81,7 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                                         <div>
                                             <h3 className="text-lg font-medium text-zinc-900 mb-1 flex items-center gap-2">
                                                 Book a Meeting
-                                                <ExternalLink strokeWidth={1.5} className="w-4 h-4 text-zinc-500 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
+                                                <ExternalLink strokeWidth={1.5} className="w-4 h-4 text-zinc-500 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-[opacity,translate]" />
                                             </h3>
                                             <p className="text-sm text-zinc-500 font-medium mb-4">
                                                 Grab 30 minutes on my calendar to talk through a project or jam on design systems.
@@ -106,7 +99,7 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                                 </div>
 
                                 {/* Option 2: Email */}
-                                <div className="group relative overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-50/50 p-6 hover:border-purple-500/30 hover:bg-purple-50/50 transition-all cursor-pointer">
+                                <div className="group relative overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-50/50 p-6 hover:border-purple-500/30 hover:bg-purple-50/50 transition-colors cursor-pointer">
                                     <div className="relative flex gap-4">
                                         <div className="w-12 h-12 rounded-full bg-white border border-zinc-200 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform shadow-sm">
                                             <Mail strokeWidth={1.5} className="w-4.5 h-4.5 text-purple-600" />
@@ -114,19 +107,19 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                                         <div>
                                             <h3 className="text-lg font-medium text-zinc-900 mb-1 flex items-center gap-2">
                                                 Send an Email
-                                                <ExternalLink strokeWidth={1.5} className="w-4 h-4 text-zinc-500 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
+                                                <ExternalLink strokeWidth={1.5} className="w-4 h-4 text-zinc-500 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-[opacity,translate]" />
                                             </h3>
                                             <p className="text-sm text-zinc-500 font-medium mb-4">
                                                 Prefer async? Drop me a line directly. I usually respond within 24 hours.
                                             </p>
                                             <a
-                                                href="mailto:adichinchakar@gmail.com"
+                                                href={`mailto:${EMAIL}`}
                                                 onClick={() => {
                                                     import("@/lib/analytics").then(m => m.trackEvent("click_email", { source: "contact_sheet" }));
                                                 }}
                                                 className="inline-flex items-center gap-2 text-sm font-semibold text-purple-600 hover:text-purple-700"
                                             >
-                                                adichinchakar@gmail.com <ArrowRight strokeWidth={1.5} className="w-4 h-4" />
+                                                {EMAIL} <ArrowRight strokeWidth={1.5} className="w-4 h-4" />
                                             </a>
                                         </div>
                                     </div>
@@ -134,8 +127,10 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                             </div>
                         </div>
                     </motion.div>
+                    </Dialog.Content>
                 </>
             )}
         </AnimatePresence>
+        </Dialog.Root>
     );
 }

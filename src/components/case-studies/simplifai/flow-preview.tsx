@@ -160,7 +160,7 @@ function FlowCanvas({ useCase, activeNode, setActiveNode }: { useCase: UseCase; 
                         <motion.div
                             key={`${node.id}-${useCase}`}
                             className={cn(
-                                "absolute flex items-center gap-2.5 p-2.5 pr-4 rounded-xl cursor-pointer transition-all duration-200 z-10 w-[164px] will-change-transform",
+                                "absolute flex items-center gap-2.5 p-2.5 pr-4 rounded-xl cursor-pointer transition-[scale,box-shadow] duration-200 z-10 w-[164px] will-change-transform",
                                 s.card,
                                 isActive && "scale-105 ring-2 ring-purple-300/60"
                             )}
@@ -242,7 +242,7 @@ export function FlowPreview() {
                         <button
                             key={key}
                             onClick={() => { setActiveCase(key); setActiveNode(null); }}
-                            className={`px-5 py-2 rounded-lg text-sm font-semibold transition-all duration-300 ${activeCase === key
+                            className={`px-5 py-2 rounded-lg text-sm font-semibold transition-[background-color,color,box-shadow,border-color] duration-300 ${activeCase === key
                                 ? "bg-white text-zinc-900 shadow-sm border border-zinc-200"
                                 : "text-zinc-600 hover:text-zinc-800"
                                 }`}

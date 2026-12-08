@@ -78,7 +78,7 @@ export function CaseStudyTldr({
                     transition={{ duration: 0.5 }}
                     onMouseMove={handleMouseMove}
                     className={cn(
-                        "group relative overflow-hidden rounded-3xl border p-8 sm:p-10 transition-all duration-500",
+                        "group relative overflow-hidden rounded-3xl border p-8 sm:p-10 transition-shadow duration-500",
                         t.card
                     )}
                 >

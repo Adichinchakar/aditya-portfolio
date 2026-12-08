@@ -69,7 +69,7 @@ export function UserPersonaInteractive() {
                                     <button
                                         key={point.id}
                                         onClick={() => setActivePoint(point.id)}
-                                        className={`flex items-center gap-4 p-4 rounded-xl border transition-all duration-300 text-left ${activePoint === point.id
+                                        className={`flex items-center gap-4 p-4 rounded-xl border transition-[background-color,border-color,box-shadow] duration-300 text-left ${activePoint === point.id
                                             ? "bg-purple-50 border-purple-300 shadow-sm"
                                             : "bg-white/50 border-zinc-200 hover:border-zinc-300 hover:bg-white"
                                             }`}

@@ -33,7 +33,7 @@ export function Header() {
         <>
             <header
                 className={cn(
-                    "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+                    "fixed top-0 left-0 right-0 z-50 transition-[padding,background-color,border-color] duration-300",
                     isScrolled ? "py-4 bg-background border-b border-zinc-100" : "py-6 bg-transparent"
                 )}
             >
@@ -67,6 +67,8 @@ export function Header() {
                         className="md:hidden p-2 text-foreground rounded-md"
                         onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                         aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
+                        aria-expanded={isMobileMenuOpen}
+                        aria-controls="mobile-menu"
                     >
                         {isMobileMenuOpen ? <X strokeWidth={1.5} size={24} /> : <Menu strokeWidth={1.5} size={24} />}
                     </button>
@@ -76,6 +78,7 @@ export function Header() {
                 <AnimatePresence>
                     {isMobileMenuOpen && (
                         <motion.div
+                            id="mobile-menu"
                             initial={{ opacity: 0, y: -20 }}
                             animate={{ opacity: 1, y: 0 }}
                             exit={{ opacity: 0, y: -20 }}

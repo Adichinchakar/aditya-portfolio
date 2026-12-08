@@ -122,7 +122,7 @@ export function SystemPreview() {
                             {buttonVariants.map((b) => (
                                 <button
                                     key={b.label}
-                                    className="text-xs font-semibold px-4 py-2 rounded-lg transition-all"
+                                    className="text-xs font-semibold px-4 py-2 rounded-lg transition-[background-color,color,border-color]"
                                     style={{
                                         background: b.bg,
                                         color: b.text,

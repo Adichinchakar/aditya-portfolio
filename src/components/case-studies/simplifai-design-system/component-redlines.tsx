@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "@/lib/motion";
-import { Check, Info, MousePointer2, Ruler, ShieldCheck, Zap } from "lucide-react";
+import { Info, MousePointer2, Ruler, ShieldCheck, Zap } from "lucide-react";
 import { Card } from "@/components/ui/card";
 
 export function ComponentRedlines() {
@@ -35,14 +35,14 @@ export function ComponentRedlines() {
                         <div className="absolute top-4 left-1/2 -translate-x-1/2 z-20 bg-white border border-zinc-200 rounded-full p-1.5 flex gap-2 shadow-xl">
                             <button
                                 onClick={() => setIsInspectMode(false)}
-                                className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${!isInspectMode ? "bg-white text-zinc-900" : "text-zinc-600 hover:text-zinc-900"
+                                className={`px-4 py-2 rounded-full text-sm font-medium transition-[background-color,color] ${!isInspectMode ? "bg-white text-zinc-900" : "text-zinc-600 hover:text-zinc-900"
                                     }`}
                             >
                                 Preview
                             </button>
                             <button
                                 onClick={() => setIsInspectMode(true)}
-                                className={`px-4 py-2 rounded-full text-sm font-medium flex items-center gap-2 transition-all ${isInspectMode ? "bg-blue-50 text-blue-700 border border-blue-300" : "text-zinc-600 hover:text-zinc-900"
+                                className={`px-4 py-2 rounded-full text-sm font-medium flex items-center gap-2 transition-[background-color,color,border-color] ${isInspectMode ? "bg-blue-50 text-blue-700 border border-blue-300" : "text-zinc-600 hover:text-zinc-900"
                                     }`}
                             >
                                 <Ruler className="w-4 h-4" />
@@ -254,7 +254,7 @@ function RedlineOverlay({ type, value, className }: { type: string, value: strin
 }
 
 function TokenSpecs({ id }: { id: string }) {
-    const specs: Record<string, any> = {
+    const specs: Record<string, { name: string; tokens: { label: string; value: string }[] }> = {
         container: {
             name: "Surface / Card",
             tokens: [
@@ -303,7 +303,7 @@ function TokenSpecs({ id }: { id: string }) {
         >
             <h3 className="font-medium text-zinc-900 border-b border-zinc-200 pb-2">{data.name}</h3>
             <ul className="space-y-3">
-                {data.tokens.map((t: any, i: number) => (
+                {data.tokens.map((t, i) => (
                     <li key={i} className="flex justify-between items-center text-sm">
                         <span className="text-zinc-500">{t.label}</span>
                         <code className="text-blue-700 bg-blue-50 border border-blue-200 px-1.5 py-0.5 rounded text-xs font-mono">{t.value}</code>

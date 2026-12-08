@@ -135,7 +135,7 @@ export function TechnicalEvolution() {
 
                     <Link
                         href="/work/aulys"
-                        className="inline-flex items-center gap-3 px-7 py-3.5 bg-white text-zinc-900 rounded-lg font-semibold text-sm hover:bg-zinc-100 transition-all hover:gap-4 group"
+                        className="inline-flex items-center gap-3 px-7 py-3.5 bg-white text-zinc-900 rounded-lg font-semibold text-sm hover:bg-zinc-100 transition-[background-color,gap] hover:gap-4 group"
                     >
                         See How I Built Aulys
                         <ArrowRight strokeWidth={1.5} className="w-4 h-4 transition-transform group-hover:translate-x-1" />

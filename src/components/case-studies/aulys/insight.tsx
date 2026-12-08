@@ -119,7 +119,7 @@ export function TheInsight() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.1 }}
-                            className="p-6 rounded-3xl bg-white border border-zinc-200 hover:border-zinc-200 hover:shadow-md transition-all"
+                            className="p-6 rounded-3xl bg-white border border-zinc-200 hover:border-zinc-200 hover:shadow-md transition-[border-color,box-shadow]"
                         >
                             <div className="flex items-center gap-2 mb-3">
                                 <Lightbulb strokeWidth={1.5} className="w-4 h-4 text-zinc-600" />

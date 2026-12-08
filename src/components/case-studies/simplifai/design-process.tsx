@@ -103,7 +103,7 @@ export function DesignProcess() {
                             transition={{ duration: 0.4, delay: i * 0.07 }}
                             onClick={() => setActiveStep(step.id)}
                             className={cn(
-                                "group relative rounded-2xl border p-5 text-left transition-all duration-300",
+                                "group relative rounded-2xl border p-5 text-left transition-[border-color,box-shadow] duration-300",
                                 activeStep === step.id
                                     ? `bg-white border-zinc-200 shadow-[0_4px_20px_rgb(0,0,0,0.08)]`
                                     : "bg-white border-zinc-200 hover:border-zinc-200 hover:bg-white"
@@ -111,7 +111,7 @@ export function DesignProcess() {
                         >
                             <div
                                 className={cn(
-                                    "w-9 h-9 rounded-xl flex items-center justify-center mb-3 transition-all duration-300",
+                                    "w-9 h-9 rounded-xl flex items-center justify-center mb-3 transition-colors duration-300",
                                     activeStep === step.id ? step.activeBg + " text-white" : step.bg + " " + step.color
                                 )}
                             >

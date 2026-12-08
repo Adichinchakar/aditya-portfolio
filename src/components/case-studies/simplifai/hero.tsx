@@ -1,58 +1,8 @@
 import React from "react";
-import { motion, useMotionTemplate, useMotionValue } from "@/lib/motion";
-import { ArrowLeft, Clock, Users } from "lucide-react";
+import { motion } from "@/lib/motion";
+import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
-import { MouseEvent } from "react";
 import { BrowserFrame, FlowBuilder } from "./simplifai-ui";
-
-function MetricCard({
-    icon: Icon,
-    label,
-    value,
-    sub,
-    spotlight,
-    hoverBorder,
-}: {
-    icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
-    label: string;
-    value: string;
-    sub: string;
-    spotlight: string;
-    hoverBorder: string;
-}) {
-    const mouseX = useMotionValue(0);
-    const mouseY = useMotionValue(0);
-
-    function handleMouseMove({ currentTarget, clientX, clientY }: MouseEvent<HTMLDivElement>) {
-        const { left, top } = currentTarget.getBoundingClientRect();
-        mouseX.set(clientX - left);
-        mouseY.set(clientY - top);
-    }
-
-    return (
-        <div
-            onMouseMove={handleMouseMove}
-            className={`group relative overflow-hidden rounded-3xl bg-white border border-zinc-200 p-6 shadow-[0_4px_20px_rgb(0,0,0,0.05)] transition-all duration-500 hover:shadow-[0_8px_30px_rgb(0,0,0,0.1)] ${hoverBorder}`}
-        >
-            <motion.div
-                className="pointer-events-none absolute -inset-px rounded-3xl opacity-0 transition duration-500 group-hover:opacity-100"
-                style={{
-                    background: useMotionTemplate`radial-gradient(400px circle at ${mouseX}px ${mouseY}px, ${spotlight}, transparent 80%)`,
-                }}
-            />
-            <div className="relative z-10">
-                <div className="flex justify-between items-start mb-4">
-                    <div className="p-2 rounded-lg bg-zinc-100/60 group-hover:bg-white/80 transition-colors">
-                        <Icon className="w-5 h-5 text-zinc-600" />
-                    </div>
-                    <span className="text-xs font-mono text-zinc-600">{label}</span>
-                </div>
-                <div className="text-4xl font-semibold text-zinc-900 mb-1 tracking-tighter tabular-nums">{value}</div>
-                <div className="text-sm text-zinc-600 font-medium">{sub}</div>
-            </div>
-        </div>
-    );
-}
 
 export function Hero() {
     return (

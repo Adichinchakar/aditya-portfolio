@@ -110,7 +110,7 @@ function MoleculePreview() {
                     onMouseDown={() => setPressed(true)}
                     onMouseUp={() => setPressed(false)}
                     onMouseLeave={() => setPressed(false)}
-                    className={`px-4 py-2.5 rounded-lg bg-purple-600 text-white text-sm font-semibold shadow-md transition-all duration-150 ${pressed ? "scale-95 shadow-sm" : "hover:bg-purple-700"}`}
+                    className={`px-4 py-2.5 rounded-lg bg-purple-600 text-white text-sm font-semibold shadow-md transition-[background-color,scale,box-shadow] duration-150 ${pressed ? "scale-95 shadow-sm" : "hover:bg-purple-700"}`}
                 >
                     Get Started
                 </button>
@@ -167,7 +167,7 @@ function OrganismPreview() {
                         <button
                             key={t}
                             onClick={() => setActiveTab(i)}
-                            className={`px-3 py-1 rounded-md text-xs font-semibold transition-all ${activeTab === i ? "bg-white shadow-sm text-purple-700 border border-zinc-200" : "text-zinc-500 hover:text-zinc-600"}`}
+                            className={`px-3 py-1 rounded-md text-xs font-semibold transition-[background-color,color,box-shadow,border-color] ${activeTab === i ? "bg-white shadow-sm text-purple-700 border border-zinc-200" : "text-zinc-500 hover:text-zinc-600"}`}
                         >
                             {t}
                         </button>
@@ -181,7 +181,7 @@ function OrganismPreview() {
                     { name: "Invoice Processing", status: "Review", runs: "891" },
                     { name: "Support Routing", status: "Active", runs: "4.1k" },
                 ].map((row, i) => (
-                    <div key={i} className="flex items-center justify-between p-3 rounded-xl border border-zinc-100 hover:border-zinc-200 hover:bg-zinc-50 transition-all">
+                    <div key={i} className="flex items-center justify-between p-3 rounded-xl border border-zinc-100 hover:border-zinc-200 hover:bg-zinc-50 transition-colors">
                         <div>
                             <div className="text-xs font-semibold text-zinc-800">{row.name}</div>
                             <div className="text-[11px] text-zinc-500 mt-0.5">{row.runs} runs this week</div>
@@ -254,7 +254,7 @@ export function AtomicExplorer() {
                                     viewport={{ once: true }}
                                     transition={{ delay: i * 0.08 }}
                                     onClick={() => setActiveLevel(lvl)}
-                                    className={`w-full flex items-start gap-4 p-5 rounded-2xl border text-left transition-all duration-300 ${isActive
+                                    className={`w-full flex items-start gap-4 p-5 rounded-2xl border text-left transition-[background-color,border-color,box-shadow] duration-300 ${isActive
                                         ? `${levels[lvl].bgColor} ${levels[lvl].borderColor} shadow-sm`
                                         : "bg-zinc-50 border-zinc-200 hover:border-zinc-300 hover:bg-white"
                                         }`}
@@ -330,7 +330,7 @@ export function AtomicExplorer() {
                                                 initial={{ opacity: 0, y: 12 }}
                                                 animate={{ opacity: 1, y: 0 }}
                                                 transition={{ delay: i * 0.06 }}
-                                                className="group bg-white rounded-2xl border border-zinc-200 p-4 flex flex-col items-center gap-3 hover:border-blue-300 hover:shadow-md transition-all"
+                                                className="group bg-white rounded-2xl border border-zinc-200 p-4 flex flex-col items-center gap-3 hover:border-blue-300 hover:shadow-md transition-[border-color,box-shadow]"
                                             >
                                                 <div className="h-10 flex items-center justify-center">
                                                     {atom.preview}

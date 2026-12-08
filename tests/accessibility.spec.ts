@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+import fs from 'fs';
 
 const pagesToTest = [
     { name: 'Home', path: '/' },
@@ -27,7 +28,6 @@ test.describe('Accessibility Checks (WCAG 2.1 AA)', () => {
                 .analyze();
 
             if (accessibilityScanResults.violations.length > 0) {
-                const fs = require('fs');
                 fs.appendFileSync('a11y-debug.txt', `\nViolations on ${name}:\n` + JSON.stringify(accessibilityScanResults.violations, null, 2));
             }
 

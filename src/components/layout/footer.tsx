@@ -24,20 +24,22 @@ export function Footer() {
                     <Link
                         href={GITHUB_URL}
                         target="_blank"
-                        aria-label="GitHub Profile"
+                        rel="noopener noreferrer"
                         onClick={() => trackEvent("click_social", { platform: "github" })}
                         className="text-zinc-500 hover:text-zinc-900 transition-colors rounded-sm"
                     >
                         <Github strokeWidth={1.5} size={20} />
+                        <span className="sr-only">GitHub Profile (opens in new tab)</span>
                     </Link>
                     <Link
                         href={LINKEDIN_URL}
                         target="_blank"
-                        aria-label="LinkedIn Profile"
+                        rel="noopener noreferrer"
                         onClick={() => trackEvent("click_social", { platform: "linkedin" })}
                         className="text-zinc-500 hover:text-zinc-900 transition-colors rounded-sm"
                     >
                         <Linkedin strokeWidth={1.5} size={20} />
+                        <span className="sr-only">LinkedIn Profile (opens in new tab)</span>
                     </Link>
                     <a
                         href={`mailto:${EMAIL}`}

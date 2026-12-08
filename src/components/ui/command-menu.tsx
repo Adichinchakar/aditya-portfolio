@@ -8,6 +8,10 @@ import { motion, AnimatePresence } from "framer-motion";
 import { PROJECTS } from "@/data/projects";
 import { EMAIL, GITHUB_URL, LINKEDIN_URL } from "@/data/site";
 
+const ROW_CLASS = "group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors";
+const ICON_CLASS = "w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors";
+const GROUP_CLASS = "[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:font-semibold [&_[cmdk-group-heading]]:text-zinc-400";
+
 export function CommandMenu() {
     const [open, setOpen] = React.useState(false);
     const router = useRouter();
@@ -93,47 +97,47 @@ export function CommandMenu() {
                                     No results found.
                                 </Command.Empty>
 
-                                <Command.Group heading="Navigation" className="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:font-semibold [&_[cmdk-group-heading]]:text-zinc-400">
+                                <Command.Group heading="Navigation" className={GROUP_CLASS}>
                                     <Command.Item 
                                         onSelect={() => runCommand(() => router.push("/"))}
-                                        className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
+                                        className={ROW_CLASS}
                                     >
-                                        <Home strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors" />
+                                        <Home strokeWidth={1.5} className={ICON_CLASS} />
                                         Home
                                     </Command.Item>
                                     <Command.Item 
                                         onSelect={() => runCommand(() => router.push("/work"))}
-                                        className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
+                                        className={ROW_CLASS}
                                     >
-                                        <FolderOpen strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors" />
+                                        <FolderOpen strokeWidth={1.5} className={ICON_CLASS} />
                                         Case Studies
                                     </Command.Item>
                                     <Command.Item 
                                         onSelect={() => runCommand(() => router.push("/resume"))}
-                                        className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
+                                        className={ROW_CLASS}
                                     >
-                                        <FileText strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors" />
+                                        <FileText strokeWidth={1.5} className={ICON_CLASS} />
                                         Resume
                                     </Command.Item>
                                     <Command.Item 
                                         onSelect={() => runCommand(() => router.push("/now"))}
-                                        className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
+                                        className={ROW_CLASS}
                                     >
-                                        <FileText strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors" />
+                                        <FileText strokeWidth={1.5} className={ICON_CLASS} />
                                         Now
                                     </Command.Item>
                                 </Command.Group>
 
                                 <Command.Separator className="h-px bg-zinc-100 my-1 mx-2" />
 
-                                <Command.Group heading="Case Studies" className="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:font-semibold [&_[cmdk-group-heading]]:text-zinc-400">
+                                <Command.Group heading="Case Studies" className={GROUP_CLASS}>
                                     {PROJECTS.map((project) => (
                                         <Command.Item
                                             key={project.slug}
                                             onSelect={() => runCommand(() => router.push(project.href))}
-                                            className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
+                                            className={ROW_CLASS}
                                         >
-                                            <ExternalLink strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors" />
+                                            <ExternalLink strokeWidth={1.5} className={ICON_CLASS} />
                                             {project.company}
                                         </Command.Item>
                                     ))}
@@ -141,28 +145,28 @@ export function CommandMenu() {
 
                                 <Command.Separator className="h-px bg-zinc-100 my-1 mx-2" />
 
-                                <Command.Group heading="Contact & Socials" className="[&_[cmdk-group-heading]]:px-2 [&_[cmdk-group-heading]]:py-1.5 [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:font-semibold [&_[cmdk-group-heading]]:text-zinc-400">
+                                <Command.Group heading="Contact & Socials" className={GROUP_CLASS}>
                                     <Command.Item 
                                         onSelect={() => runCommand(() => {
                                             navigator.clipboard.writeText(EMAIL);
                                         })}
-                                        className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
+                                        className={ROW_CLASS}
                                     >
-                                        <Mail strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors" />
+                                        <Mail strokeWidth={1.5} className={ICON_CLASS} />
                                         Copy Email Address
                                     </Command.Item>
                                     <Command.Item 
                                         onSelect={() => runCommand(() => window.open(LINKEDIN_URL, "_blank"))}
-                                        className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
+                                        className={ROW_CLASS}
                                     >
-                                        <Linkedin strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors" />
+                                        <Linkedin strokeWidth={1.5} className={ICON_CLASS} />
                                         LinkedIn
                                     </Command.Item>
                                     <Command.Item 
                                         onSelect={() => runCommand(() => window.open(GITHUB_URL, "_blank"))}
-                                        className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm cursor-pointer data-[selected=true]:bg-zinc-100 data-[selected=true]:text-zinc-900 text-zinc-600 font-medium transition-colors"
+                                        className={ROW_CLASS}
                                     >
-                                        <Github strokeWidth={1.5} className="w-4 h-4 text-zinc-500 group-data-[selected=true]:text-zinc-600 transition-colors" />
+                                        <Github strokeWidth={1.5} className={ICON_CLASS} />
                                         GitHub
                                     </Command.Item>
                                 </Command.Group>

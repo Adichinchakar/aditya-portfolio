@@ -86,6 +86,7 @@ export default function AboutPage() {
                     building GenAI tooling for education. Before that I was at Simplifai. On my own time I build{" "}
                     <Link href="https://aulys-app.vercel.app" target="_blank" rel="noopener noreferrer" className="text-zinc-600 font-semibold hover:underline">
                         Aulys
+                        <span className="sr-only"> (opens in new tab)</span>
                     </Link>
                     , a WCAG 2.2 accessibility plugin I conceived, designed and coded solo. My specialism is accessibility, as something I build tooling for rather than a review step.
                 </p>
@@ -118,7 +119,7 @@ export default function AboutPage() {
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
                     >
-                        LinkedIn <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
+                        LinkedIn<span className="sr-only"> (opens in new tab)</span> <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </Link>
                 </div>
             </section>

@@ -23,7 +23,7 @@ export default function NowPage() {
                         What I&apos;m doing <span className="text-zinc-500">now.</span>
                     </h1>
                     <p className="text-base text-zinc-500 leading-relaxed">
-                        This is a <a href="https://nownownow.com/about" target="_blank" rel="noopener noreferrer" className="text-zinc-900 hover:underline font-medium">now page</a>. 
+                        This is a <a href="https://nownownow.com/about" target="_blank" rel="noopener noreferrer" className="text-zinc-900 hover:underline font-medium">now page<span className="sr-only"> (opens in new tab)</span></a>. 
                         It outlines what my current focuses are at this moment in my life.
                         <br />
                         <span className="text-xs font-mono text-zinc-500 mt-2 block">Last updated: June 2026</span>
@@ -75,7 +75,7 @@ export default function NowPage() {
                                 <h2 className="text-lg font-medium text-zinc-900 mb-2">What I&apos;m building</h2>
                                 <p className="text-zinc-600 leading-relaxed">
                                     Alongside that, I am building the <strong className="text-zinc-900">Aulys Accessibility Ecosystem</strong> — an end-to-end accessibility operating system for product teams. 
-                                    I've already shipped the core suite, which includes the <Link href="https://aulys-app.vercel.app" target="_blank" className="font-semibold text-zinc-600 hover:underline">WCAG 2.2 Figma Plugin</Link>, 
+                                    I've already shipped the core suite, which includes the <Link href="https://aulys-app.vercel.app" target="_blank" rel="noopener noreferrer" className="font-semibold text-zinc-600 hover:underline">WCAG 2.2 Figma Plugin<span className="sr-only"> (opens in new tab)</span></Link>, 
                                     a Web Scanner SaaS, a 27-page Team Dashboard, and a REST API powered by Llama 3.1. Right now, I'm scaling these active products while mapping out the upcoming Developer CLI and Browser Extension.
                                 </p>
                             </div>

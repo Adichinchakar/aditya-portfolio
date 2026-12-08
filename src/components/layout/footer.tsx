@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Github, Linkedin, Twitter } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
 import { EMAIL, GITHUB_URL, LINKEDIN_URL } from "@/data/site";
 

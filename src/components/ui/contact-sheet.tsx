@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "@/lib/motion";
 import * as Dialog from "@radix-ui/react-dialog";
 import { X, Mail, Calendar, ArrowRight, ExternalLink } from "lucide-react";
-import { cn } from "@/lib/utils";
 import { EMAIL } from "@/data/site";
 
 interface ContactSheetProps {

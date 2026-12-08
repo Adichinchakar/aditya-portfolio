@@ -9,33 +9,6 @@ interface HookModelProps {
     accentColor?: string;
 }
 
-const steps = [
-    {
-        key: "trigger" as const,
-        num: "01",
-        label: "Trigger",
-        sublabels: ["External", "Internal"],
-    },
-    {
-        key: "action" as const,
-        num: "02",
-        label: "Action",
-        sublabels: ["Simplest behavior"],
-    },
-    {
-        key: "reward" as const,
-        num: "03",
-        label: "Variable Reward",
-        sublabels: ["Unpredictable outcome"],
-    },
-    {
-        key: "investment" as const,
-        num: "04",
-        label: "Investment",
-        sublabels: ["What raises switching cost"],
-    },
-];
-
 export function HookModel({
     external,
     internal,

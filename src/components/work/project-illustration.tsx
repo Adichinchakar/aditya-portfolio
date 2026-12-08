@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "@/lib/motion";
 import { Wand2 } from "lucide-react";
 
 function ProjectIllustration({ slug }: { slug: string }) {

@@ -14,7 +14,6 @@ import {
     ServerCog,
     ShieldCheck,
     Github,
-    Package,
     Figma,
     GitPullRequest,
 } from "lucide-react";

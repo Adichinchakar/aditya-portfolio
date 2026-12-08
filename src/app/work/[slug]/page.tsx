@@ -41,11 +41,11 @@ export async function generateMetadata(
     return {
         title,
         description: project.description,
-        alternates: { canonical: `https://adityachinchakar.com/work/${slug}` },
+        alternates: { canonical: `/work/${slug}` },
         openGraph: {
             title,
             description: project.description,
-            url: `https://adityachinchakar.com/work/${slug}`,
+            url: `/work/${slug}`,
             type: "article",
         },
         twitter: {

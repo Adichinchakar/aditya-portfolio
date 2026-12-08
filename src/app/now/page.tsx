@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, MapPin, Briefcase, Rocket, BookOpen } from "lucide-react";
+import { EMAIL } from "@/data/site";
 
 export const metadata: Metadata = {
     title: "Now — Aditya Chinchakar",
     description: "What I'm focused on right now. Currently in Pune, India. Building Aulys and looking for the next big adventure.",
-    alternates: { canonical: "https://adityachinchakar.com/now" },
+    alternates: { canonical: "/now" },
     openGraph: {
         title: "What I'm doing now | Aditya Chinchakar",
         description: "What I'm focused on right now. Currently in Pune, India. Building Aulys and looking for the next big adventure.",
-        url: "https://adityachinchakar.com/now",
+        url: "/now",
     },
 };
 
@@ -107,7 +108,7 @@ export default function NowPage() {
                             <p className="text-sm text-zinc-500">Questions about anything on this page, or accessibility tooling in general.</p>
                         </div>
                         <a 
-                            href="mailto:adichinchakar@gmail.com" 
+                            href={`mailto:${EMAIL}`} 
                             className="inline-flex items-center gap-2 px-6 py-2.5 bg-zinc-900 text-white text-sm font-semibold rounded-lg hover:bg-zinc-800 transition-colors w-full sm:w-auto justify-center"
                         >
                             Get in touch <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />

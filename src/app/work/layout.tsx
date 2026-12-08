@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: "Case Studies | Aditya Chinchakar",
         description: "Product design case studies spanning AI tooling, design systems, enterprise SaaS, healthcare, and fintech.",
-        url: "https://adityachinchakar.com/work",
+        url: "/work",
     },
 };
 

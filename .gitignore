@@ -113,3 +113,16 @@ backup_hero_mockups/
 
 # Session working file — delete after use
 /NEXT_SESSION_VISUAL.md
+
+# Local-only: AI-tool configs, knowledge graph, job-search prep (Dec 2026)
+.agent/
+.agents/
+.qoder/
+unslop/
+skills-lock.json
+graphify-out/
+job-search/
+transcript.*
+a11y-after.txt
+INSPIRATION_PLAN.md
+VISUAL_PLAN.md

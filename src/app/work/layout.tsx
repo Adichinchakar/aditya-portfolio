@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "Case Studies | Aditya Chinchakar",
+    title: "Case Studies",
     description: "Product design case studies spanning AI tooling, design systems, enterprise SaaS, healthcare, and fintech — by Aditya Chinchakar, Senior Product Designer.",
     alternates: { canonical: "/work" },
     openGraph: {

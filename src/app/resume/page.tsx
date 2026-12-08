@@ -3,7 +3,7 @@ import { resumeData } from "@/data/resume";
 import { ResumePage } from "@/components/resume/ResumePage";
 
 export const metadata: Metadata = {
-    title: `Resume — Aditya Chinchakar | Founding Designer & AI Product Builder`,
+    title: `Resume — Founding Designer & AI Product Builder`,
     description: `Full career history of Aditya Chinchakar — 9+ years experience as a Founding Designer, Staff Designer, and Product Designer across EdTech (Infosys × Imagine Learning), AI workflow SaaS (Simplifai), and AdTech (Keywordio). Founder of Aulys (WCAG 2.2 AI accessibility plugin). Open to Founding Designer, Lead Designer, and Product Manager roles.`,
     alternates: { canonical: "/resume" },
     openGraph: {

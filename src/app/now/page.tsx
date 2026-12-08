@@ -4,7 +4,7 @@ import { ArrowUpRight, MapPin, Briefcase, Rocket, BookOpen } from "lucide-react"
 import { EMAIL } from "@/data/site";
 
 export const metadata: Metadata = {
-    title: "Now — Aditya Chinchakar",
+    title: "Now",
     description: "What I'm focused on right now. Currently in Pune, India. Building Aulys and looking for the next big adventure.",
     alternates: { canonical: "/now" },
     openGraph: {

@@ -4,7 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 import { EMAIL, LINKEDIN_URL } from "@/data/site";
 
 export const metadata: Metadata = {
-    title: "About — Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
+    title: "About — Senior Product Designer, Accessibility & AI",
     description: "Aditya Chinchakar is a Senior Product Designer with 9+ years shipping AI products, design systems, and 0→1 builds. Founder of Aulys, a WCAG 2.2 accessibility plugin built solo. Works at the intersection of accessibility and AI-native enterprise products.",
     alternates: { canonical: "/about" },
     openGraph: {

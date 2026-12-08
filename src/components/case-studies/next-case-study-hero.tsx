@@ -7,19 +7,7 @@ import { useRef, useState } from "react";
 import { CASE_STUDIES } from "./next-case-study";
 import { cn } from "@/lib/utils";
 
-const SLUG_COLORS: Record<string, string> = {
-    "simplifai-design-system": "bg-zinc-900/20",
-    "aulys": "bg-zinc-900/20",
-    "aulys-code": "bg-zinc-900/20",
-    "simplifai": "bg-zinc-900/20",
-    "medsecure": "bg-zinc-900/20",
-    "nexus-banking": "bg-zinc-900/20",
-    "infosys": "bg-zinc-900/20",
-    "orbit": "bg-zinc-900/20",
-    "ai-match-engine": "bg-zinc-900/20",
-};
-
-function ParallaxCard({ study, scrollRef, onClick }: { study: any, scrollRef: React.RefObject<HTMLDivElement | null>, onClick: (e: React.MouseEvent) => void }) {
+function ParallaxCard({ study, scrollRef, onClick }: { study: (typeof CASE_STUDIES)[number], scrollRef: React.RefObject<HTMLDivElement | null>, onClick: (e: React.MouseEvent) => void }) {
     const cardRef = useRef<HTMLAnchorElement>(null);
     const { scrollXProgress } = useScroll({
         target: cardRef,
@@ -42,7 +30,7 @@ function ParallaxCard({ study, scrollRef, onClick }: { study: any, scrollRef: Re
         >
             <motion.div 
                 style={{ x: bgX }}
-                className={cn("absolute inset-0 -left-[20%] -right-[20%] opacity-40 transition-opacity duration-500 group-hover:opacity-80 mix-blend-screen", SLUG_COLORS[study.slug] || "bg-zinc-500/20")} 
+                className="absolute inset-0 -left-[20%] -right-[20%] bg-zinc-900/20 opacity-40 transition-opacity duration-500 group-hover:opacity-80 mix-blend-screen" 
             />
             
             <motion.div 

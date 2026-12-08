@@ -12,6 +12,22 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Root-level scratch scripts and AI-tool / report output folders.
+    "*.js",
+    ".agents/**",
+    ".agent/**",
+    ".qoder/**",
+    ".claude/**",
+    "unslop/**",
+    "graphify-out/**",
+    "legacy_nextjs/**",
+    "dist/**",
+    "playwright-report/**",
+    "test-results/**",
+    ".playwright-mcp/**",
+    "backup_hero_mockups/**",
+    "hero-mockups/**",
+    "screens/**",
   ]),
   {
     rules: {

@@ -39,7 +39,7 @@ function GlanceCard({ card }: { card: SummaryItem }) {
             transition={{ delay: 0.1 }}
             onMouseMove={handleMouseMove}
             className={cn(
-                "group relative overflow-hidden rounded-3xl bg-white border border-zinc-200/80 p-8 flex flex-col gap-6 shadow-[0_4px_24px_rgb(0,0,0,0.07)] hover:shadow-[0_8px_32px_rgb(0,0,0,0.12)] transition-all duration-500",
+                "group relative overflow-hidden rounded-3xl bg-white border border-zinc-200/80 p-8 flex flex-col gap-6 shadow-[0_4px_24px_rgb(0,0,0,0.07)] hover:shadow-[0_8px_32px_rgb(0,0,0,0.12)] transition-shadow duration-500",
                 card.hoverBorder
             )}
         >

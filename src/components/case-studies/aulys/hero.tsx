@@ -32,7 +32,7 @@ function MetricCard({
     return (
         <div
             onMouseMove={handleMouseMove}
-            className={`group relative overflow-hidden rounded-3xl bg-white border border-zinc-200 p-5 shadow-[0_4px_20px_rgb(0,0,0,0.05)] transition-all duration-500 hover:shadow-[0_8px_30px_rgb(0,0,0,0.1)] ${hoverBorder}`}
+            className={`group relative overflow-hidden rounded-3xl bg-white border border-zinc-200 p-5 shadow-[0_4px_20px_rgb(0,0,0,0.05)] transition-[box-shadow,border-color] duration-500 hover:shadow-[0_8px_30px_rgb(0,0,0,0.1)] ${hoverBorder}`}
         >
             <motion.div
                 className="pointer-events-none absolute -inset-px rounded-3xl opacity-0 transition duration-500 group-hover:opacity-100"
@@ -119,7 +119,7 @@ export function Hero() {
                             href="https://aulys-app.vercel.app/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-900 hover:-translate-y-0.5 transition-all w-fit"
+                            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-900 hover:-translate-y-0.5 transition-[background-color,translate] w-fit"
                             aria-label="View Live Plugin (opens in new tab)"
                         >
                             View Live Plugin

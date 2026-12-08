@@ -75,7 +75,7 @@ export function LiveTransaction() {
                         {!isSimulating && !isComplete && (
                             <button
                                 onClick={handleStart}
-                                className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 rounded-xl font-semibold transition-all shadow-[0_0_20px_rgba(37,99,235,0.3)] hover:shadow-[0_0_30px_rgba(37,99,235,0.5)] transform hover:-translate-y-0.5"
+                                className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 rounded-xl font-semibold transition-[background-color,box-shadow,translate] shadow-[0_0_20px_rgba(37,99,235,0.3)] hover:shadow-[0_0_30px_rgba(37,99,235,0.5)] transform hover:-translate-y-0.5"
                             >
                                 <Terminal className="w-5 h-5" />
                                 Simulate Record Fetch
@@ -84,7 +84,7 @@ export function LiveTransaction() {
                         {isComplete && (
                             <button
                                 onClick={handleReset}
-                                className="inline-flex items-center gap-2 bg-white hover:bg-zinc-100 text-zinc-700 px-6 py-3 rounded-xl font-semibold transition-all"
+                                className="inline-flex items-center gap-2 bg-white hover:bg-zinc-100 text-zinc-700 px-6 py-3 rounded-xl font-semibold transition-colors"
                             >
                                 Run Simulation Again
                             </button>

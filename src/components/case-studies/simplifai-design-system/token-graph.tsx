@@ -137,7 +137,7 @@ export function TokenGraph() {
                                         <button
                                             key={p.id}
                                             onClick={() => setActiveToken(activeToken === p.id ? null : p.id)}
-                                            className={`w-full flex items-center gap-3 p-3 rounded-xl border text-left transition-all duration-200 ${activeToken === p.id
+                                            className={`w-full flex items-center gap-3 p-3 rounded-xl border text-left transition-[background-color,border-color,box-shadow,opacity] duration-200 ${activeToken === p.id
                                                 ? "bg-purple-50 border-purple-300 shadow-sm"
                                                 : lit
                                                     ? "bg-white border-zinc-200 hover:border-zinc-300"
@@ -175,7 +175,7 @@ export function TokenGraph() {
                                     return (
                                         <div
                                             key={s.id}
-                                            className={`flex items-center gap-3 p-3 rounded-xl border transition-all duration-200 ${lit
+                                            className={`flex items-center gap-3 p-3 rounded-xl border transition-[background-color,border-color,opacity] duration-200 ${lit
                                                 ? "bg-purple-50 border-purple-200"
                                                 : "bg-zinc-50 border-zinc-100 opacity-20"
                                                 }`}
@@ -210,7 +210,7 @@ export function TokenGraph() {
                                         <button
                                             key={c.id}
                                             onClick={() => setActiveComponent(activeComponent === c.id ? null : c.id)}
-                                            className={`w-full flex items-center justify-between p-3.5 rounded-xl border text-left font-semibold text-sm transition-all duration-200 ${isActive
+                                            className={`w-full flex items-center justify-between p-3.5 rounded-xl border text-left font-semibold text-sm transition-[background-color,border-color,box-shadow,color,opacity] duration-200 ${isActive
                                                 ? "bg-blue-50 border-blue-300 shadow-sm text-blue-800"
                                                 : dimmed
                                                     ? "bg-zinc-50 border-zinc-100 opacity-20 text-zinc-500"

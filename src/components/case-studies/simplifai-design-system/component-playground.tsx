@@ -95,7 +95,7 @@ export function ComponentPlayground() {
                                     <button
                                         key={t}
                                         onClick={() => setTheme(t)}
-                                        className={`flex-1 flex items-center justify-center gap-2 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 ${theme === t
+                                        className={`flex-1 flex items-center justify-center gap-2 py-2.5 rounded-lg text-sm font-semibold transition-[background-color,color,box-shadow,border-color] duration-200 ${theme === t
                                             ? t === "dark"
                                                 ? "bg-zinc-900 text-white shadow-sm"
                                                 : "bg-white text-zinc-900 shadow-sm border border-zinc-200"
@@ -119,7 +119,7 @@ export function ComponentPlayground() {
                                     <button
                                         key={d}
                                         onClick={() => setDensity(d)}
-                                        className={`flex-1 flex items-center justify-center gap-2 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 ${density === d
+                                        className={`flex-1 flex items-center justify-center gap-2 py-2.5 rounded-lg text-sm font-semibold transition-[background-color,color,box-shadow,border-color] duration-200 ${density === d
                                             ? "bg-white text-zinc-900 shadow-sm border border-zinc-200"
                                             : "text-zinc-500 hover:text-zinc-700"
                                             }`}
@@ -141,7 +141,7 @@ export function ComponentPlayground() {
                                     <button
                                         key={r}
                                         onClick={() => setRadius(r)}
-                                        className={`py-2.5 text-xs font-semibold border transition-all duration-200 ${radiusMap[r]} ${radius === r
+                                        className={`py-2.5 text-xs font-semibold border transition-[background-color,border-color,color] duration-200 ${radiusMap[r]} ${radius === r
                                             ? "bg-indigo-50 border-indigo-300 text-indigo-700"
                                             : "bg-white border-zinc-200 text-zinc-500 hover:border-zinc-300"
                                             }`}

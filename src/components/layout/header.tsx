@@ -33,7 +33,7 @@ export function Header() {
         <>
             <header
                 className={cn(
-                    "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+                    "fixed top-0 left-0 right-0 z-50 transition-[padding,background-color,border-color] duration-300",
                     isScrolled ? "py-4 bg-background border-b border-zinc-100" : "py-6 bg-transparent"
                 )}
             >

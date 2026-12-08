@@ -25,7 +25,7 @@ function ParallaxCard({ study, scrollRef, onClick }: { study: (typeof CASE_STUDI
             ref={cardRef}
             href={`/work/${study.slug}`} 
             onClick={onClick}
-            className="group relative flex-none w-[85vw] md:w-[400px] lg:w-[450px] aspect-[4/3] rounded-3xl overflow-hidden snap-center focus-inset bg-zinc-900 border border-white/5 transition-all duration-500 hover:border-white/20 hover:-translate-y-2 hover:shadow-2xl hover:shadow-white/5 cursor-grab active:cursor-grabbing"
+            className="group relative flex-none w-[85vw] md:w-[400px] lg:w-[450px] aspect-[4/3] rounded-3xl overflow-hidden snap-center focus-inset bg-zinc-900 border border-white/5 transition-[border-color,translate,box-shadow] duration-500 hover:border-white/20 hover:-translate-y-2 hover:shadow-2xl hover:shadow-white/5 cursor-grab active:cursor-grabbing"
             draggable={false}
         >
             <motion.div 
@@ -49,7 +49,7 @@ function ParallaxCard({ study, scrollRef, onClick }: { study: (typeof CASE_STUDI
                     {study.description}
                 </p>
                 
-                <div className="flex items-center gap-2 text-sm font-semibold text-white mt-auto opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100 group-focus-visible:translate-y-0 transition-all duration-500">
+                <div className="flex items-center gap-2 text-sm font-semibold text-white mt-auto opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100 group-focus-visible:translate-y-0 transition-[opacity,translate] duration-500">
                     Read case study
                     <ArrowRight strokeWidth={1.5} className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </div>

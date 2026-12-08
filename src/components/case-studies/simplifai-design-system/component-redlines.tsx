@@ -35,14 +35,14 @@ export function ComponentRedlines() {
                         <div className="absolute top-4 left-1/2 -translate-x-1/2 z-20 bg-white border border-zinc-200 rounded-full p-1.5 flex gap-2 shadow-xl">
                             <button
                                 onClick={() => setIsInspectMode(false)}
-                                className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${!isInspectMode ? "bg-white text-zinc-900" : "text-zinc-600 hover:text-zinc-900"
+                                className={`px-4 py-2 rounded-full text-sm font-medium transition-[background-color,color] ${!isInspectMode ? "bg-white text-zinc-900" : "text-zinc-600 hover:text-zinc-900"
                                     }`}
                             >
                                 Preview
                             </button>
                             <button
                                 onClick={() => setIsInspectMode(true)}
-                                className={`px-4 py-2 rounded-full text-sm font-medium flex items-center gap-2 transition-all ${isInspectMode ? "bg-blue-50 text-blue-700 border border-blue-300" : "text-zinc-600 hover:text-zinc-900"
+                                className={`px-4 py-2 rounded-full text-sm font-medium flex items-center gap-2 transition-[background-color,color,border-color] ${isInspectMode ? "bg-blue-50 text-blue-700 border border-blue-300" : "text-zinc-600 hover:text-zinc-900"
                                     }`}
                             >
                                 <Ruler className="w-4 h-4" />

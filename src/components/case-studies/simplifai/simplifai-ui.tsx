@@ -347,13 +347,13 @@ export function SimplifaiUI() {
                     <div className="flex bg-slate-200/50 p-1 rounded-xl border border-slate-300 shadow-inner">
                         <button
                             onClick={() => setView("canvas")}
-                            className={`px-6 py-2.5 rounded-lg text-[13px] font-semibold transition-all ${view === "canvas" ? "bg-white text-indigo-700 shadow-sm border border-slate-200" : "text-slate-500 hover:text-slate-700"}`}
+                            className={`px-6 py-2.5 rounded-lg text-[13px] font-semibold transition-[background-color,color,box-shadow,border-color] ${view === "canvas" ? "bg-white text-indigo-700 shadow-sm border border-slate-200" : "text-slate-500 hover:text-slate-700"}`}
                         >
                             Flow Builder
                         </button>
                         <button
                             onClick={() => setView("logs")}
-                            className={`px-6 py-2.5 rounded-lg text-[13px] font-semibold transition-all ${view === "logs" ? "bg-white text-indigo-700 shadow-sm border border-slate-200" : "text-slate-500 hover:text-slate-700"}`}
+                            className={`px-6 py-2.5 rounded-lg text-[13px] font-semibold transition-[background-color,color,box-shadow,border-color] ${view === "logs" ? "bg-white text-indigo-700 shadow-sm border border-slate-200" : "text-slate-500 hover:text-slate-700"}`}
                         >
                             Execution Logs
                         </button>

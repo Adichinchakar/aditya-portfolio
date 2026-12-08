@@ -74,7 +74,7 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
 
                             <div className="space-y-4">
                                 {/* Option 1: Calendar */}
-                                <div className="group relative overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-50/50 p-6 hover:border-blue-500/30 hover:bg-blue-50/50 transition-all cursor-pointer">
+                                <div className="group relative overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-50/50 p-6 hover:border-blue-500/30 hover:bg-blue-50/50 transition-colors cursor-pointer">
                                     <div className="relative flex gap-4">
                                         <div className="w-12 h-12 rounded-full bg-white border border-zinc-200 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform shadow-sm">
                                             <Calendar strokeWidth={1.5} className="w-4.5 h-4.5 text-blue-600" />
@@ -82,7 +82,7 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                                         <div>
                                             <h3 className="text-lg font-medium text-zinc-900 mb-1 flex items-center gap-2">
                                                 Book a Meeting
-                                                <ExternalLink strokeWidth={1.5} className="w-4 h-4 text-zinc-500 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
+                                                <ExternalLink strokeWidth={1.5} className="w-4 h-4 text-zinc-500 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-[opacity,translate]" />
                                             </h3>
                                             <p className="text-sm text-zinc-500 font-medium mb-4">
                                                 Grab 30 minutes on my calendar to talk through a project or jam on design systems.
@@ -100,7 +100,7 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                                 </div>
 
                                 {/* Option 2: Email */}
-                                <div className="group relative overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-50/50 p-6 hover:border-purple-500/30 hover:bg-purple-50/50 transition-all cursor-pointer">
+                                <div className="group relative overflow-hidden rounded-2xl border border-zinc-200 bg-zinc-50/50 p-6 hover:border-purple-500/30 hover:bg-purple-50/50 transition-colors cursor-pointer">
                                     <div className="relative flex gap-4">
                                         <div className="w-12 h-12 rounded-full bg-white border border-zinc-200 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform shadow-sm">
                                             <Mail strokeWidth={1.5} className="w-4.5 h-4.5 text-purple-600" />
@@ -108,7 +108,7 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                                         <div>
                                             <h3 className="text-lg font-medium text-zinc-900 mb-1 flex items-center gap-2">
                                                 Send an Email
-                                                <ExternalLink strokeWidth={1.5} className="w-4 h-4 text-zinc-500 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
+                                                <ExternalLink strokeWidth={1.5} className="w-4 h-4 text-zinc-500 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-[opacity,translate]" />
                                             </h3>
                                             <p className="text-sm text-zinc-500 font-medium mb-4">
                                                 Prefer async? Drop me a line directly. I usually respond within 24 hours.

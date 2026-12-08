@@ -150,7 +150,7 @@ export function IATree() {
                             <button
                                 key={v}
                                 onClick={() => setView(v)}
-                                className={`px-5 py-2 rounded-lg text-sm font-semibold transition-all duration-300 ${view === v
+                                className={`px-5 py-2 rounded-lg text-sm font-semibold transition-[background-color,color,box-shadow,border-color] duration-300 ${view === v
                                     ? "bg-white text-zinc-900 shadow-sm border border-zinc-200"
                                     : "text-zinc-600 hover:text-zinc-800"
                                     }`}
@@ -295,7 +295,7 @@ export function IATree() {
                                                                 animate={{ opacity: 1, y: 0 }}
                                                                 transition={{ delay: i * 0.07 + 0.15, type: "spring", stiffness: 260, damping: 20 }}
                                                                 onClick={() => toggle(node.id)}
-                                                                className={`w-full rounded-2xl border p-4 flex flex-col items-center gap-2 text-center transition-all duration-200 ${isOpen
+                                                                className={`w-full rounded-2xl border p-4 flex flex-col items-center gap-2 text-center transition-[background-color,border-color,box-shadow,scale] duration-200 ${isOpen
                                                                     ? `${node.bg} ${node.border} shadow-md scale-[1.03]`
                                                                     : `bg-white border-zinc-200 hover:${node.bg} hover:${node.border} hover:shadow-sm`
                                                                     }`}

@@ -9,6 +9,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { GoogleAnalytics } from "@/components/analytics/google-analytics";
 import { CommandMenu } from "@/components/ui/command-menu";
 import { PROJECTS } from "@/data/projects";
+import { SITE_URL, EMAIL, LINKEDIN_URL, GITHUB_URL } from "@/data/site";
 
 const atkinson = Atkinson_Hyperlegible_Next({
   variable: "--font-atkinson",
@@ -23,7 +24,7 @@ const atkinsonMono = Atkinson_Hyperlegible_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://adityachinchakar.com"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
     template: "%s | Aditya Chinchakar",
@@ -37,16 +38,16 @@ export const metadata: Metadata = {
     "Design Systems Lead",
     "Enterprise UX Designer",
   ],
-  authors: [{ name: "Aditya Chinchakar", url: "https://adityachinchakar.com" }],
+  authors: [{ name: "Aditya Chinchakar", url: SITE_URL }],
   creator: "Aditya Chinchakar",
   publisher: "Aditya Chinchakar",
   alternates: {
-    canonical: "https://adityachinchakar.com",
+    canonical: "/",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://adityachinchakar.com",
+    url: "/",
     siteName: "Aditya Chinchakar — Senior Product Designer",
     title: "Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
     description: "9+ years shipping AI enterprise products. Founder of Aulys (WCAG 2.2 Figma Plugin).",
@@ -75,13 +76,13 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://adityachinchakar.com/#person",
+      "@id": `${SITE_URL}/#person`,
       name: "Aditya Chinchakar",
-      url: "https://adityachinchakar.com",
+      url: SITE_URL,
       jobTitle: "Senior Product Designer",
       description: "Senior Product Designer with 9+ years shipping AI-powered EdTech, FinTech, and Enterprise SaaS products. Founder of Aulys — an AI accessibility SaaS and Figma plugin, conceived, designed, and coded solo. Focused on accessibility and AI-native enterprise products.",
-      email: "adichinchakar@gmail.com",
-      image: "https://adityachinchakar.com/opengraph-image",
+      email: EMAIL,
+      image: `${SITE_URL}/opengraph-image`,
       address: {
         "@type": "PostalAddress",
         addressLocality: "Pune",
@@ -89,8 +90,8 @@ const jsonLd = {
         addressRegion: "Maharashtra",
       },
       sameAs: [
-        "https://linkedin.com/in/adityachinchakar",
-        "https://github.com/Adichinchakar",
+        LINKEDIN_URL,
+        GITHUB_URL,
         "https://medium.com/@adichinchakar",
       ],
       knowsAbout: [
@@ -114,7 +115,7 @@ const jsonLd = {
         "@type": "Organization",
         name: "Aulys",
         url: "https://aulys-app.vercel.app",
-        description: "AI-powered accessibility SaaS: Figma Plugin scanning 500+ layers in under 10s for WCAG 2.2 compliance, plus a Web Audit tool with AI-powered remediation",
+        description: "AI-powered accessibility SaaS: Figma Plugin scanning 500 layers in under 10 seconds for WCAG 2.2 compliance, plus a Web Audit tool with AI-powered remediation",
       },
       hasCredential: [
         {
@@ -142,11 +143,11 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://adityachinchakar.com/#website",
-      url: "https://adityachinchakar.com",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
       name: "Aditya Chinchakar, product designer",
       description: "Portfolio of Aditya Chinchakar, a product designer specialising in accessibility. Case studies in enterprise AI products, design systems and accessibility tooling.",
-      author: { "@id": "https://adityachinchakar.com/#person" },
+      author: { "@id": `${SITE_URL}/#person` },
       inLanguage: "en-US",
     },
     {
@@ -156,7 +157,7 @@ const jsonLd = {
         "@type": "ListItem",
         position: i + 1,
         name: p.conceptual ? `${p.company} (concept)` : p.company,
-        url: `https://adityachinchakar.com${p.href}`,
+        url: `${SITE_URL}${p.href}`,
       })),
     },
   ],

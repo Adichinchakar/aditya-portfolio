@@ -1,7 +1,13 @@
 // src/lib/analytics.ts
 
+declare global {
+    interface Window {
+        gtag?: (...args: unknown[]) => void;
+    }
+}
+
 export const trackEvent = (eventName: string, eventParams?: Record<string, any>) => {
-    if (typeof window !== "undefined" && typeof (window as any).gtag === "function") {
-        (window as any).gtag("event", eventName, eventParams);
+    if (typeof window !== "undefined" && typeof window.gtag === "function") {
+        window.gtag("event", eventName, eventParams);
     }
 };

@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { EMAIL, LINKEDIN_URL } from "@/data/site";
 
 export const metadata: Metadata = {
-    title: "About — Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
+    title: "About — Senior Product Designer, Accessibility & AI",
     description: "Aditya Chinchakar is a Senior Product Designer with 9+ years shipping AI products, design systems, and 0→1 builds. Founder of Aulys, a WCAG 2.2 accessibility plugin built solo. Works at the intersection of accessibility and AI-native enterprise products.",
-    alternates: { canonical: "https://adityachinchakar.com/about" },
+    alternates: { canonical: "/about" },
     openGraph: {
         title: "About Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
         description: "9+ years shipping AI products, design systems, and 0→1 builds. Founder of Aulys. Accessibility and AI-native enterprise product design.",
-        url: "https://adityachinchakar.com/about",
+        url: "/about",
         type: "profile",
     },
 };
@@ -85,6 +86,7 @@ export default function AboutPage() {
                     building GenAI tooling for education. Before that I was at Simplifai. On my own time I build{" "}
                     <Link href="https://aulys-app.vercel.app" target="_blank" rel="noopener noreferrer" className="text-zinc-600 font-semibold hover:underline">
                         Aulys
+                        <span className="sr-only"> (opens in new tab)</span>
                     </Link>
                     , a WCAG 2.2 accessibility plugin I conceived, designed and coded solo. My specialism is accessibility, as something I build tooling for rather than a review step.
                 </p>
@@ -112,12 +114,12 @@ export default function AboutPage() {
                         View Resume <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </Link>
                     <Link
-                        href="https://linkedin.com/in/adityachinchakar"
+                        href={LINKEDIN_URL}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
                     >
-                        LinkedIn <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
+                        LinkedIn<span className="sr-only"> (opens in new tab)</span> <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </Link>
                 </div>
             </section>
@@ -233,10 +235,10 @@ export default function AboutPage() {
                         <p className="text-zinc-500 text-sm">Email is the quickest way to reach me.</p>
                     </div>
                     <a
-                        href="mailto:adichinchakar@gmail.com"
+                        href={`mailto:${EMAIL}`}
                         className="flex-shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white text-zinc-900 text-sm font-semibold hover:bg-zinc-100 transition-colors"
                     >
-                        adichinchakar@gmail.com <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
+                        {EMAIL} <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </a>
                 </div>
             </section>

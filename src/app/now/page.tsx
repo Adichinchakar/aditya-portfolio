@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, MapPin, Briefcase, Rocket, BookOpen } from "lucide-react";
+import { EMAIL } from "@/data/site";
 
 export const metadata: Metadata = {
-    title: "Now — Aditya Chinchakar",
-    description: "What I'm focused on right now. Currently in Pune, India. Building Aulys and looking for the next big adventure.",
-    alternates: { canonical: "https://adityachinchakar.com/now" },
+    title: "Now",
+    description: "What I'm focused on right now. Currently in Pune, India. Building Aulys and studying for the IAAP CPACC.",
+    alternates: { canonical: "/now" },
     openGraph: {
         title: "What I'm doing now | Aditya Chinchakar",
-        description: "What I'm focused on right now. Currently in Pune, India. Building Aulys and looking for the next big adventure.",
-        url: "https://adityachinchakar.com/now",
+        description: "What I'm focused on right now. Currently in Pune, India. Building Aulys and studying for the IAAP CPACC.",
+        url: "/now",
     },
 };
 
@@ -22,7 +23,7 @@ export default function NowPage() {
                         What I&apos;m doing <span className="text-zinc-500">now.</span>
                     </h1>
                     <p className="text-base text-zinc-500 leading-relaxed">
-                        This is a <a href="https://nownownow.com/about" target="_blank" rel="noopener noreferrer" className="text-zinc-900 hover:underline font-medium">now page</a>. 
+                        This is a <a href="https://nownownow.com/about" target="_blank" rel="noopener noreferrer" className="text-zinc-900 hover:underline font-medium">now page<span className="sr-only"> (opens in new tab)</span></a>. 
                         It outlines what my current focuses are at this moment in my life.
                         <br />
                         <span className="text-xs font-mono text-zinc-500 mt-2 block">Last updated: June 2026</span>
@@ -73,8 +74,8 @@ export default function NowPage() {
                             <div>
                                 <h2 className="text-lg font-medium text-zinc-900 mb-2">What I&apos;m building</h2>
                                 <p className="text-zinc-600 leading-relaxed">
-                                    Outside of job hunting, I am building the <strong className="text-zinc-900">Aulys Accessibility Ecosystem</strong> — an end-to-end accessibility operating system for product teams. 
-                                    I've already shipped the core suite, which includes the <Link href="https://aulys-app.vercel.app" target="_blank" className="font-semibold text-zinc-600 hover:underline">WCAG 2.2 Figma Plugin</Link>, 
+                                    Alongside that, I am building the <strong className="text-zinc-900">Aulys Accessibility Ecosystem</strong> — an end-to-end accessibility operating system for product teams. 
+                                    I've already shipped the core suite, which includes the <Link href="https://aulys-app.vercel.app" target="_blank" rel="noopener noreferrer" className="font-semibold text-zinc-600 hover:underline">WCAG 2.2 Figma Plugin<span className="sr-only"> (opens in new tab)</span></Link>, 
                                     a Web Scanner SaaS, a 27-page Team Dashboard, and a REST API powered by Llama 3.1. Right now, I'm scaling these active products while mapping out the upcoming Developer CLI and Browser Extension.
                                 </p>
                             </div>
@@ -107,7 +108,7 @@ export default function NowPage() {
                             <p className="text-sm text-zinc-500">Questions about anything on this page, or accessibility tooling in general.</p>
                         </div>
                         <a 
-                            href="mailto:adichinchakar@gmail.com" 
+                            href={`mailto:${EMAIL}`} 
                             className="inline-flex items-center gap-2 px-6 py-2.5 bg-zinc-900 text-white text-sm font-semibold rounded-lg hover:bg-zinc-800 transition-colors w-full sm:w-auto justify-center"
                         >
                             Get in touch <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />

@@ -1,7 +1,8 @@
 import { MetadataRoute } from "next";
 import { PROJECTS } from "@/data/projects";
+import { SITE_URL } from "@/data/site";
 
-const BASE_URL = "https://adityachinchakar.com";
+const BASE_URL = SITE_URL;
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const now = new Date();

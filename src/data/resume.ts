@@ -1,3 +1,5 @@
+import { EMAIL } from "./site";
+
 // ============================================================
 // RESUME DATA — Update this file to update your resume page
 // ============================================================
@@ -8,7 +10,7 @@ export const resumeData = {
     summary:
         "I build products end-to-end — from first research session to shipped feature — and I use AI tooling to do it faster than a traditional design cycle. Nine years across EdTech, HealthTech, and Enterprise SaaS. Most recently I solo-founded Aulys, an AI accessibility SaaS that generated 300+ VPAT reports and logged 1,000+ scan sessions from 30+ beta designers. The EU Accessibility Act became enforceable in 2025 — Aulys exists because compliance is now a product requirement, not an afterthought.\n\nAt Infosys / Imagine Learning I led design across 5 cross-functional teams, cut teacher assessment cycles by 70%, and built a 60-component design system so fast it earned a Certificate of Recognition from the SVP. At Simplifai I was the founding designer — built the practice from zero and took product adoption to 73% within one quarter. My edge is product thinking at system scale.",
     contact: {
-        email: "adichinchakar@gmail.com",
+        email: EMAIL,
         phone: "+91 93252 32544",
         website: "adityachinchakar.com",
         linkedin: "linkedin.com/in/adityachinchakar",

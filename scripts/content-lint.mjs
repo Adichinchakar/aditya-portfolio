@@ -3,26 +3,6 @@
 import fs from "node:fs";
 import path from "node:path";
 
-// ponytail: path-prefix skip list. Archived, noindexed or unlinked code; delete those files to drop entries.
-const SKIP = [
-  "src/components/case-studies/orbit/",
-  "src/components/case-studies/nexus-banking/",
-  "src/components/case-studies/ai-match-engine/",
-  "src/components/CompatibilityEngine/",
-  "src/components/dashboard/",
-  "src/app/dashboard/",
-  "src/app/compatibility/",
-  "src/app/writing/",
-  "src/app/api/",
-  "src/backend/",
-  // unused since R1 (home trimmed); delete pending approval
-  "src/components/home/about.tsx",
-  "src/components/home/experience.tsx",
-  "src/components/home/operating-principles.tsx",
-  "src/components/home/testimonials.tsx",
-  "src/components/home/contact.tsx",
-];
-
 const RULES = [
   // JSX writes the apostrophe as &apos; — match that spelling too, or the rule misses most source.
   [/\bnot just\b|\b(doesn|isn|wasn|aren)(['’]|&apos;)t just\b/i, "'not just X' construction"],
@@ -35,7 +15,6 @@ const files = [];
 const walk = (dir) => {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.posix.join(dir, e.name);
-    if (SKIP.some((s) => p.startsWith(s))) continue;
     if (e.isDirectory()) walk(p);
     else if (/\.(tsx?|mdx?)$/.test(e.name)) files.push(p);
   }

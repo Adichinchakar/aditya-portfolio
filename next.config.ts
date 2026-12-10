@@ -12,6 +12,15 @@ const nextConfig: NextConfig = {
   images: {
     qualities: [75, 90, 95],
   },
+  // Removed from the site (R1, 2026-11-26; code deleted 2026-12). Permanent so old links settle.
+  async redirects() {
+    return [
+      { source: "/writing", destination: "/", permanent: true },
+      { source: "/writing/:slug*", destination: "/", permanent: true },
+      { source: "/compatibility", destination: "/", permanent: true },
+      { source: "/work/ai-match-engine", destination: "/work", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

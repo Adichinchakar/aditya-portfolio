@@ -19,7 +19,7 @@ export interface CaseStudyTldrProps {
     timeline: string;
     /** Reuse the readTime value from src/data/projects.ts */
     readTime: string;
-    /** Tailwind text color for stat numbers, e.g. "text-emerald-600". Must pass AA on the card bg. */
+    /** Tailwind text color for stat numbers, e.g. "text-zinc-600". Must pass AA on the card bg. */
     accentClass?: string;
     /** rgba() string for the cursor spotlight, e.g. "rgba(16,185,129,0.10)" */
     spotlight?: string;
@@ -58,12 +58,12 @@ export function CaseStudyTldr({
         card: dark
             ? "bg-zinc-900 border-white/10 shadow-[0_4px_24px_rgb(0,0,0,0.4)]"
             : "bg-white border-zinc-200/80 shadow-[0_4px_24px_rgb(0,0,0,0.07)] hover:shadow-[0_8px_32px_rgb(0,0,0,0.12)]",
-        label: dark ? "text-zinc-500" : "text-zinc-400",
+        label: dark ? "text-zinc-500" : "text-zinc-500",
         hook: dark ? "text-white" : "text-zinc-900",
-        accent: accentClass ?? (dark ? "text-indigo-400" : "text-zinc-900"),
-        statLabel: dark ? "text-zinc-400" : "text-zinc-500",
+        accent: accentClass ?? (dark ? "text-zinc-500" : "text-zinc-900"),
+        statLabel: dark ? "text-zinc-500" : "text-zinc-500",
         divider: dark ? "border-white/10" : "border-zinc-100",
-        metaText: dark ? "text-zinc-400" : "text-zinc-500",
+        metaText: dark ? "text-zinc-500" : "text-zinc-500",
         metaRole: dark ? "text-zinc-200" : "text-zinc-700",
         metaDot: dark ? "text-zinc-700" : "text-zinc-300",
     };
@@ -78,12 +78,12 @@ export function CaseStudyTldr({
                     transition={{ duration: 0.5 }}
                     onMouseMove={handleMouseMove}
                     className={cn(
-                        "group relative overflow-hidden rounded-[2rem] border p-8 sm:p-10 transition-all duration-500",
+                        "group relative overflow-hidden rounded-3xl border p-8 sm:p-10 transition-shadow duration-500",
                         t.card
                     )}
                 >
                     <motion.div
-                        className="pointer-events-none absolute -inset-px rounded-[2rem] opacity-0 transition duration-500 group-hover:opacity-100"
+                        className="pointer-events-none absolute -inset-px rounded-3xl opacity-0 transition duration-500 group-hover:opacity-100"
                         style={{
                             background: useMotionTemplate`radial-gradient(500px circle at ${mouseX}px ${mouseY}px, ${spotlight}, transparent 80%)`,
                         }}
@@ -91,15 +91,15 @@ export function CaseStudyTldr({
 
                     <div className="relative z-10">
                         <div className="flex flex-wrap items-center gap-3">
-                            <span className={cn("text-xs font-mono font-bold uppercase tracking-[0.2em]", t.label)}>
+                            <span className={cn("text-xs font-mono font-semibold", t.label)}>
                                 The short version
                             </span>
                             {badge && (
                                 <span className={cn(
-                                    "px-2 py-0.5 rounded-full border text-[11px] font-bold uppercase tracking-wider",
+                                    "px-2 py-0.5 rounded-full border text-xs font-semibold",
                                     dark
-                                        ? "border-amber-400/40 bg-amber-400/10 text-amber-300"
-                                        : "border-amber-300 bg-amber-50 text-amber-800"
+                                        ? "border-zinc-300/40 bg-zinc-300/10 text-zinc-500"
+                                        : "border-zinc-300 bg-zinc-100 text-zinc-900"
                                 )}>
                                     {badge}
                                 </span>
@@ -113,7 +113,7 @@ export function CaseStudyTldr({
                         <div className={cn("mt-8 grid grid-cols-1 sm:grid-cols-3 gap-6 border-t pt-8", t.divider)}>
                             {stats.map((stat) => (
                                 <div key={stat.label}>
-                                    <div className={cn("text-3xl font-bold tracking-tight", t.accent)}>
+                                    <div className={cn("text-3xl font-semibold tracking-tight", t.accent)}>
                                         {stat.value}
                                     </div>
                                     <div className={cn("mt-1 text-sm", t.statLabel)}>{stat.label}</div>
@@ -134,7 +134,7 @@ export function CaseStudyTldr({
                             <span>{timeline}</span>
                             <span aria-hidden className={t.metaDot}>·</span>
                             <span className="inline-flex items-center gap-1.5">
-                                <Clock className="w-3.5 h-3.5" />
+                                <Clock strokeWidth={1.5} className="w-4 h-4" />
                                 {readTime}
                             </span>
                         </div>

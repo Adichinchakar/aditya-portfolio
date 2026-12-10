@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next";
+import { SITE_URL } from "@/data/site";
 
 export default function robots(): MetadataRoute.Robots {
     return {
@@ -6,9 +7,9 @@ export default function robots(): MetadataRoute.Robots {
             {
                 userAgent: "*",
                 allow: "/",
-                disallow: ["/api/", "/_next/"],
+                disallow: ["/_next/"],
             },
         ],
-        sitemap: "https://adityachinchakar.com/sitemap.xml",
+        sitemap: `${SITE_URL}/sitemap.xml`,
     };
 }

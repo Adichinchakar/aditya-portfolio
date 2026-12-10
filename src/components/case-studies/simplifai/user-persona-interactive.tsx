@@ -6,7 +6,7 @@ import { AlertCircle, Keyboard, EyeOff, CheckCircle2, ArrowRight } from "lucide-
 
 type PainPoint = {
     id: string;
-    icon: React.ElementType;
+    icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
     label: string;
     description: string;
     solution: string;
@@ -46,14 +46,14 @@ export function UserPersonaInteractive() {
     const activeData = painPoints.find(p => p.id === activePoint);
 
     return (
-        <section className="py-20 px-6 bg-zinc-50 relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 relative overflow-hidden">
             <div className="container mx-auto max-w-6xl">
-                <div className="grid lg:grid-cols-2 gap-16 items-start">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
 
                     {/* Narrative Column */}
                     <div className="space-y-8">
                         <div>
-                            <h2 className="text-3xl font-bold text-zinc-900 mb-4">The User</h2>
+                            <h2 className="text-3xl font-medium text-zinc-900 mb-6">The user</h2>
                             <p className="text-zinc-600 text-lg">
                                 Sarah, an Operations Lead, was drowning in manual tasks. We mapped her frustrations to specific product capabilities.
                             </p>
@@ -61,15 +61,15 @@ export function UserPersonaInteractive() {
 
                         {/* Interactive Pain Points */}
                         <div className="space-y-4">
-                            <h3 className="text-sm font-semibold text-zinc-600 uppercase tracking-wider">
-                                Select a Pain Point
+                            <h3 className="text-sm font-medium text-zinc-600 uppercase tracking-wider">
+                                Select a pain point
                             </h3>
                             <div className="flex flex-col gap-3">
                                 {painPoints.map((point) => (
                                     <button
                                         key={point.id}
                                         onClick={() => setActivePoint(point.id)}
-                                        className={`flex items-center gap-4 p-4 rounded-xl border transition-all duration-300 text-left ${activePoint === point.id
+                                        className={`flex items-center gap-4 p-4 rounded-xl border transition-[background-color,border-color,box-shadow] duration-300 text-left ${activePoint === point.id
                                             ? "bg-purple-50 border-purple-300 shadow-sm"
                                             : "bg-white/50 border-zinc-200 hover:border-zinc-300 hover:bg-white"
                                             }`}
@@ -79,7 +79,7 @@ export function UserPersonaInteractive() {
                                             <point.icon className="w-5 h-5" />
                                         </div>
                                         <div>
-                                            <h4 className={`font-semibold ${activePoint === point.id ? "text-zinc-900" : "text-zinc-700"
+                                            <h4 className={`font-medium ${activePoint === point.id ? "text-zinc-900" : "text-zinc-700"
                                                 }`}>
                                                 {point.label}
                                             </h4>
@@ -120,7 +120,7 @@ export function UserPersonaInteractive() {
 
                                     {/* Connector */}
                                     <div className="flex justify-center mb-8">
-                                        <div className="w-[1px] h-12 bg-gradient-to-b from-red-400/50 to-purple-400/50" />
+                                        <div className="w-[1px] h-12 bg-zinc-300" />
                                     </div>
 
                                     {/* Solution */}
@@ -128,7 +128,7 @@ export function UserPersonaInteractive() {
                                         <div className="inline-flex items-center justify-center p-3 rounded-xl bg-purple-50 border border-purple-200 mb-4">
                                             <activeData.icon className="w-8 h-8 text-purple-500" />
                                         </div>
-                                        <h4 className="text-2xl font-bold text-zinc-900 mb-3">
+                                        <h4 className="text-2xl font-medium text-zinc-900 mb-3">
                                             {activeData.solution}
                                         </h4>
                                         <div className="flex items-center justify-center gap-2 text-emerald-800">

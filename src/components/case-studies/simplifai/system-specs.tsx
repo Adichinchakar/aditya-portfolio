@@ -24,24 +24,23 @@ const tokenRows = [
 ];
 
 const componentStats = [
-    { icon: Layers, label: "Components built", value: "120+", color: "text-purple-600", bg: "bg-purple-50", border: "border-purple-200" },
-    { icon: Palette, label: "Token categories", value: "8", color: "text-blue-600", bg: "bg-blue-50", border: "border-blue-200" },
-    { icon: Type, label: "Type scales", value: "12", color: "text-amber-600", bg: "bg-amber-50", border: "border-amber-200" },
-    { icon: Grid3x3, label: "Layout patterns", value: "24", color: "text-emerald-600", bg: "bg-emerald-50", border: "border-emerald-200" },
+    { icon: Layers, label: "Components built", value: "28", color: "text-zinc-600", bg: "bg-zinc-100", border: "border-zinc-200" },
+    { icon: Palette, label: "Token categories", value: "8", color: "text-zinc-600", bg: "bg-zinc-100", border: "border-zinc-200" },
+    { icon: Type, label: "Type scales", value: "12", color: "text-zinc-600", bg: "bg-zinc-100", border: "border-zinc-200" },
+    { icon: Grid3x3, label: "Layout patterns", value: "24", color: "text-zinc-600", bg: "bg-zinc-100", border: "border-zinc-200" },
 ];
 
 const qualityBadges = [
-    { icon: ShieldCheck, label: "WCAG 2.2 AA", color: "text-emerald-800", bg: "bg-emerald-50 border-emerald-200" },
-    { icon: Zap, label: "Framer Motion animated", color: "text-purple-700", bg: "bg-purple-50 border-purple-200" },
-    { icon: Code2, label: "Figma → React tokens", color: "text-blue-800", bg: "bg-blue-50 border-blue-200" },
+    { icon: ShieldCheck, label: "WCAG 2.2 AA", color: "text-zinc-900", bg: "bg-zinc-100 border-zinc-200" },
+    { icon: Zap, label: "Framer Motion animated", color: "text-zinc-600", bg: "bg-zinc-100 border-zinc-200" },
+    { icon: Code2, label: "Figma → React tokens", color: "text-zinc-900", bg: "bg-zinc-100 border-zinc-200" },
     { icon: CheckCircle, label: "100% TypeScript", color: "text-zinc-700", bg: "bg-zinc-100 border-zinc-200" },
 ];
 
 export function SystemSpecs() {
     return (
-        <section className="py-24 px-6 bg-white border-t border-zinc-100 relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-white border-t border-zinc-100 relative overflow-hidden">
             {/* Ambient glow */}
-            <div className="absolute top-1/2 right-0 w-[500px] h-[500px] bg-indigo-500/5 rounded-full blur-[120px] pointer-events-none -translate-y-1/2" />
 
             <div className="container mx-auto max-w-6xl relative z-10">
 
@@ -51,9 +50,9 @@ export function SystemSpecs() {
                         initial={{ opacity: 0, y: 12 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-sm font-semibold mb-6"
+                        className="inline-flex items-center gap-2 px-4 py-1.5 rounded-lg bg-zinc-100 border border-zinc-200 text-zinc-600 text-sm font-semibold mb-6"
                     >
-                        <Settings className="w-3.5 h-3.5" />
+                        <Settings strokeWidth={1.5} className="w-4 h-4" />
                         System Specs
                     </motion.div>
 
@@ -62,10 +61,10 @@ export function SystemSpecs() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ delay: 0.05 }}
-                        className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-4 max-w-3xl leading-[1.08]"
+                        className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-4 max-w-3xl leading-[1.08]"
                     >
                         Engineered,{" "}
-                        <span className="text-indigo-600">not just designed</span>
+                        <span className="text-zinc-600">as well as designed</span>
                     </motion.h2>
 
                     <motion.p
@@ -100,7 +99,7 @@ export function SystemSpecs() {
                                 <stat.icon className={`w-4 h-4 ${stat.color}`} />
                             </div>
                             <div>
-                                <div className={`text-3xl font-black mb-0.5 ${stat.color}`}>{stat.value}</div>
+                                <div className={`text-3xl font-semibold mb-0.5 ${stat.color}`}>{stat.value}</div>
                                 <div className="text-xs text-zinc-600 font-medium">{stat.label}</div>
                             </div>
                         </motion.div>
@@ -120,10 +119,10 @@ export function SystemSpecs() {
                     >
                         {/* Code bar */}
                         <div className="flex items-center gap-2 px-4 py-3 bg-zinc-900 border-b border-zinc-800">
-                            <div className="w-3 h-3 rounded-full bg-red-500/70" />
-                            <div className="w-3 h-3 rounded-full bg-yellow-500/70" />
-                            <div className="w-3 h-3 rounded-full bg-green-500/70" />
-                            <span className="ml-2 text-xs text-zinc-400 font-mono">tokens.css</span>
+                            <div className="w-3 h-3 rounded-full bg-zinc-900/70" />
+                            <div className="w-3 h-3 rounded-full bg-zinc-900/70" />
+                            <div className="w-3 h-3 rounded-full bg-zinc-900/70" />
+                            <span className="ml-2 text-xs text-zinc-500 font-mono">tokens.css</span>
                         </div>
 
                         <div className="divide-y divide-zinc-100">
@@ -143,11 +142,11 @@ export function SystemSpecs() {
                                                 style={{ backgroundColor: token.swatch }}
                                             />
                                         ) : (
-                                            <span className="w-4 h-4 rounded border border-zinc-200 bg-zinc-100 shrink-0 flex items-center justify-center">
-                                                <span className="text-[7px] font-bold text-zinc-600">{token.type[0]}</span>
+                                            <span className="w-5 h-5 rounded border border-zinc-200 bg-zinc-100 shrink-0 flex items-center justify-center">
+                                                <span className="text-[11px] leading-none font-semibold text-zinc-600">{token.type[0]}</span>
                                             </span>
                                         )}
-                                        <span className="font-mono text-xs text-indigo-600 font-semibold">{token.name}</span>
+                                        <span className="font-mono text-xs text-zinc-600 font-semibold">{token.name}</span>
                                     </div>
                                     <span className="font-mono text-xs text-zinc-600 truncate max-w-[160px] text-right">{token.value}</span>
                                 </motion.div>
@@ -163,7 +162,7 @@ export function SystemSpecs() {
                         transition={{ delay: 0.15 }}
                         className="rounded-2xl border border-zinc-200 bg-zinc-50 p-8 flex flex-col gap-6 shadow-[0_4px_20px_rgb(0,0,0,0.04)]"
                     >
-                        <p className="text-xs uppercase tracking-widest text-zinc-600 font-bold">Component Annotation</p>
+                        <p className="text-xs text-zinc-600 font-semibold">Component annotation</p>
 
                         {/* The annotated button */}
                         <div className="relative flex justify-center items-center py-12 rounded-xl bg-white border border-zinc-200">
@@ -177,7 +176,7 @@ export function SystemSpecs() {
                             <div className="relative z-10 flex flex-col items-center gap-4">
                                 {/* Top annotation — radius */}
                                 <div className="flex flex-col items-center">
-                                    <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold text-zinc-600 shadow-sm">
+                                    <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-lg text-xs font-mono font-semibold text-zinc-600 shadow-sm">
                                         border-radius: var(--radius-md)
                                     </div>
                                     <div className="h-6 w-px border-l border-dashed border-zinc-300 mt-1" />
@@ -187,7 +186,7 @@ export function SystemSpecs() {
                                 <div className="relative flex items-center gap-0">
                                     {/* Left callout */}
                                     <div className="flex items-center mr-3 absolute right-full">
-                                        <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold text-zinc-600 shadow-sm whitespace-nowrap">
+                                        <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-lg text-xs font-mono font-semibold text-zinc-600 shadow-sm whitespace-nowrap">
                                             :focus-visible ring
                                         </div>
                                         <div className="w-6 h-px border-t border-dashed border-zinc-300" />
@@ -196,7 +195,7 @@ export function SystemSpecs() {
                                     <motion.button
                                         whileHover={{ scale: 1.04 }}
                                         whileTap={{ scale: 0.96 }}
-                                        className="px-8 py-3 bg-[#6366f1] text-white font-semibold rounded-xl shadow-[0_0_20px_rgba(99,102,241,0.35)] text-sm ring-2 ring-[#6366f1]/20 ring-offset-2"
+                                        className="px-8 py-3 bg-zinc-900 text-white font-semibold rounded-xl shadow-[0_0_20px_rgba(99,102,241,0.35)] text-sm ring-2 ring-zinc-900/20 ring-offset-2"
                                     >
                                         Start Automation
                                     </motion.button>
@@ -204,8 +203,8 @@ export function SystemSpecs() {
                                     {/* Right callout */}
                                     <div className="flex items-center ml-3 absolute left-full">
                                         <div className="w-6 h-px border-t border-dashed border-zinc-300" />
-                                        <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold text-zinc-600 shadow-sm flex items-center gap-1.5 whitespace-nowrap">
-                                            <span className="w-2.5 h-2.5 rounded-full bg-[#6366f1] shrink-0" />
+                                        <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-lg text-xs font-mono font-semibold text-zinc-600 shadow-sm flex items-center gap-1.5 whitespace-nowrap">
+                                            <span className="w-2.5 h-2.5 rounded-full bg-zinc-900 shrink-0" />
                                             var(--color-primary)
                                         </div>
                                     </div>
@@ -214,8 +213,8 @@ export function SystemSpecs() {
                                 {/* Bottom annotation — WCAG */}
                                 <div className="flex flex-col items-center">
                                     <div className="h-6 w-px border-l border-dashed border-zinc-300 mb-1" />
-                                    <div className="bg-white border border-emerald-200 px-3 py-1.5 rounded-full text-[11px] font-mono font-semibold text-emerald-800 shadow-sm flex items-center gap-1.5">
-                                        <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                                    <div className="bg-white border border-zinc-200 px-3 py-1.5 rounded-lg text-xs font-mono font-semibold text-zinc-900 shadow-sm flex items-center gap-1.5">
+                                        <span className="w-2 h-2 rounded-full bg-zinc-900 animate-pulse" />
                                         WCAG 2.2 AA — 7.2:1 contrast
                                     </div>
                                 </div>
@@ -231,7 +230,7 @@ export function SystemSpecs() {
                             ].map((s) => (
                                 <div key={s.label} className="rounded-xl bg-white border border-zinc-200 p-3 text-center">
                                     <div className="text-xs text-zinc-600 font-medium mb-1">{s.label}</div>
-                                    <div className="font-mono text-xs font-bold text-zinc-800">{s.value}</div>
+                                    <div className="font-mono text-xs font-semibold text-zinc-800">{s.value}</div>
                                 </div>
                             ))}
                         </div>
@@ -253,7 +252,7 @@ export function SystemSpecs() {
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.07 }}
-                            className={`flex items-center gap-2 px-4 py-2.5 rounded-full border text-sm font-semibold ${badge.bg} ${badge.color}`}
+                            className={`flex items-center gap-2 px-4 py-2.5 rounded-lg border text-sm font-semibold ${badge.bg} ${badge.color}`}
                         >
                             <badge.icon className="w-4 h-4" />
                             {badge.label}

@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { EMAIL, LINKEDIN_URL } from "@/data/site";
 
 export const metadata: Metadata = {
-    title: "About — Aditya Chinchakar | Senior Product Designer Available for Hire",
-    description: "Aditya Chinchakar is a Senior Product Designer with 9+ years shipping AI products, design systems, and 0→1 builds. Founder of Aulys. Immediately available for Founding Designer, Staff Designer, and Lead Designer roles worldwide.",
-    alternates: { canonical: "https://adityachinchakar.com/about" },
+    title: "About — Senior Product Designer, Accessibility & AI",
+    description: "Aditya Chinchakar is a Senior Product Designer with 9+ years shipping AI products, design systems, and 0→1 builds. Founder of Aulys, a WCAG 2.2 accessibility plugin built solo. Works at the intersection of accessibility and AI-native enterprise products.",
+    alternates: { canonical: "/about" },
     openGraph: {
-        title: "About Aditya Chinchakar | Senior Product Designer — Available Now",
-        description: "9+ years shipping AI products, design systems, and 0→1 builds. Founder of Aulys. Immediately available for hire.",
-        url: "https://adityachinchakar.com/about",
+        title: "About Aditya Chinchakar | Senior Product Designer, Accessibility & AI",
+        description: "9+ years shipping AI products, design systems, and 0→1 builds. Founder of Aulys. Accessibility and AI-native enterprise product design.",
+        url: "/about",
         type: "profile",
     },
 };
@@ -27,26 +28,26 @@ const timeline = [
         role: "Founder & Founding Designer",
         period: "Ongoing",
         type: "0→1",
-        color: "bg-emerald-50 border-emerald-200 text-emerald-700",
-        dot: "bg-emerald-500",
+        color: "bg-zinc-100 border-zinc-200 text-zinc-600",
+        dot: "bg-zinc-900",
         description: "Conceived, designed, and shipped solo: a Figma Plugin scanning 500+ layers in under 10 seconds for WCAG 2.2 compliance, plus a Web Audit SaaS with AI-powered remediation. Owned the full product lifecycle — strategy, research, UI design, and go-to-market.",
     },
     {
         company: "Infosys",
         role: "Product Designer",
-        period: "Aug 2024 – Aug 2026 · Notice Period",
+        period: "Aug 2024 – Present",
         type: "Enterprise",
-        color: "bg-blue-50 border-blue-200 text-blue-700",
-        dot: "bg-blue-500",
-        description: "Shipped a 5-tool AI Teacher Assistant Suite from 0-to-1 — driving adoption across 10,000+ teachers and 50,000+ students. Architected a 60+ component design system across 5 cross-functional teams, cutting stakeholder review from 3 weeks to 5 days.",
+        color: "bg-zinc-100 border-zinc-200 text-zinc-600",
+        dot: "bg-zinc-900",
+        description: "Shipped a 5-tool AI Teacher Assistant Suite from 0-to-1. The client reported reach of 10,000+ teachers and 50,000+ students — their figure, not mine. Architected a 60+ component design system across 5 cross-functional teams, cutting stakeholder review from 3 weeks to 5 days.",
     },
     {
         company: "Simplifai Cognitive Services",
         role: "Product Designer",
         period: "Oct 2022 – Jul 2024",
         type: "Scale-up",
-        color: "bg-violet-50 border-violet-200 text-violet-700",
-        dot: "bg-violet-500",
+        color: "bg-zinc-100 border-zinc-200 text-zinc-600",
+        dot: "bg-zinc-900",
         description: "Led 0-to-1 UX for the AI no-code Flow Builder across 950+ users and 12+ enterprise clients. Built Simplifai's design practice from scratch — founding the first Design System and establishing a research cadence that reduced dev handoff friction by 60%.",
     },
     {
@@ -54,9 +55,18 @@ const timeline = [
         role: "UI/UX & Motion Designer",
         period: "Jan 2020 – Sep 2022",
         type: "SaaS",
-        color: "bg-amber-50 border-amber-200 text-amber-700",
-        dot: "bg-amber-400",
+        color: "bg-zinc-100 border-zinc-200 text-zinc-600",
+        dot: "bg-zinc-300",
         description: "Redesigned 3 core CRM dashboards through research with 100+ users — cutting data access time by 12% and driving a 45% jump in team adoption. Elevated product experience through motion design and visual storytelling.",
+    },
+    {
+        company: "Green Earth Translogistics (Shell Petroleum) & Windows Film Production",
+        role: "Visual & Motion Designer",
+        period: "2017 – 2020",
+        type: "Agency",
+        color: "bg-zinc-50 border-zinc-200 text-zinc-700",
+        dot: "bg-zinc-400",
+        description: "Where the craft started — visual and motion design for an industrial client and a film production house. Not product work, but it is where the typography, timing and composition habits came from.",
     },
 ];
 
@@ -65,72 +75,67 @@ export default function AboutPage() {
         <div className="bg-zinc-50 min-h-screen">
             {/* Hero */}
             <section className="container mx-auto max-w-4xl px-6 pt-20 pb-16">
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-zinc-200 text-xs font-bold text-zinc-500 uppercase tracking-widest mb-8">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                    Open to opportunities
-                </div>
 
-                <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter text-zinc-900 mb-4 leading-[1.08]">
-                    I design things<br />
-                    <span className="text-zinc-400 font-bold">that actually ship.</span>
+                <h1 className="text-4xl sm:text-5xl md:text-6xl font-medium tracking-tighter text-zinc-900 mb-4 leading-[1.08]">
+                    About me
                 </h1>
-                <p className="text-sm font-mono text-zinc-400 mb-8 tracking-wide">Nine years. Three 0→1 products. One live plugin with 30 beta users.</p>
+                <p className="text-sm font-mono text-zinc-500 mb-8 tracking-wide">Nine years. Two accessibility tools built solo. One live plugin with 30 beta users.</p>
 
                 <p className="text-lg md:text-xl text-zinc-600 max-w-3xl leading-relaxed mb-6">
-                    I&apos;m <strong className="text-zinc-900">Aditya Chinchakar</strong> — Senior Product Designer and founder of{" "}
-                    <Link href="https://aulys-app.vercel.app" target="_blank" rel="noopener noreferrer" className="text-emerald-600 font-semibold hover:underline">
+                    I&apos;m <strong className="text-zinc-900">Aditya Chinchakar</strong>, a senior product designer at Infosys,
+                    building GenAI tooling for education. Before that I was at Simplifai. On my own time I build{" "}
+                    <Link href="https://aulys-app.vercel.app" target="_blank" rel="noopener noreferrer" className="text-zinc-600 font-semibold hover:underline">
                         Aulys
+                        <span className="sr-only"> (opens in new tab)</span>
                     </Link>
-                    , a WCAG 2.2 accessibility plugin I conceived, designed, and coded solo. Previously at Infosys and Simplifai.
-                    <strong className="text-zinc-900"> Immediately available</strong> for full-time and contract roles worldwide.
+                    , a WCAG 2.2 accessibility plugin I conceived, designed and coded solo. My specialism is accessibility, as something I build tooling for rather than a review step.
                 </p>
 
                 <p className="text-base text-zinc-500 max-w-3xl leading-relaxed mb-6">
-                    I got into design because I was bad at accepting &ldquo;that&apos;s just how it is.&rdquo; A broken hospital registration form making a sick person type their name four times. An enterprise dashboard where the search bar didn&apos;t work on the most important page. Things that were obviously wrong and obviously fixable. That&apos;s still what drives me — finding what&apos;s broken and fixing it properly, not just making it prettier.
+                    I got into design because I was bad at accepting &ldquo;that&apos;s just how it is.&rdquo; A broken hospital registration form making a sick person type their name four times. An enterprise dashboard where the search bar didn&apos;t work on the most important page. Things that were obviously wrong and obviously fixable. That&apos;s still what drives me: finding what&apos;s broken and fixing it properly, rather than making it prettier.
                 </p>
 
                 <p className="text-base text-zinc-500 max-w-3xl leading-relaxed mb-10">
-                    I don&apos;t wait for engineering to validate an idea — I prototype it, test it, and arrive at the meeting with data.
-                    Based in Pune, India. Open to <strong className="text-zinc-700">Founding Designer</strong>, <strong className="text-zinc-700">Staff Designer</strong>,{" "}
-                    <strong className="text-zinc-700">Lead Designer</strong>, and <strong className="text-zinc-700">Product Manager</strong> roles.
+                    I don&apos;t wait for engineering to validate an idea. I prototype it, test it, and arrive at the meeting with data.
+                    Based in Pune, India.
                 </p>
 
                 <div className="flex flex-wrap gap-3">
                     <Link
                         href="/work"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-900 text-white text-sm font-semibold hover:bg-zinc-700 transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-zinc-900 text-white text-sm font-semibold hover:bg-zinc-700 transition-colors"
                     >
                         View Case Studies
                     </Link>
                     <Link
                         href="/resume"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
                     >
-                        View Resume <ArrowUpRight className="w-3.5 h-3.5" />
+                        View Resume <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </Link>
                     <Link
-                        href="https://linkedin.com/in/adityachinchakar"
+                        href={LINKEDIN_URL}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white border border-zinc-200 text-sm font-semibold text-zinc-700 hover:border-zinc-400 transition-colors"
                     >
-                        LinkedIn <ArrowUpRight className="w-3.5 h-3.5" />
+                        LinkedIn<span className="sr-only"> (opens in new tab)</span> <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </Link>
                 </div>
             </section>
 
             {/* Skills */}
             <section className="container mx-auto max-w-4xl px-6 py-16 border-t border-zinc-200" aria-labelledby="skills-heading">
-                <h2 id="skills-heading" className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-400 mb-8">
+                <h2 id="skills-heading" className="text-xs font-medium text-zinc-500 mb-6">
                     Expertise
                 </h2>
                 <div className="grid sm:grid-cols-2 gap-6">
                     {skills.map((group) => (
                         <div key={group.category} className="bg-white rounded-2xl border border-zinc-100 p-6">
-                            <h3 className="text-sm font-bold text-zinc-900 mb-4">{group.category}</h3>
+                            <h3 className="text-sm font-medium text-zinc-900 mb-4">{group.category}</h3>
                             <div className="flex flex-wrap gap-2">
                                 {group.items.map((skill) => (
-                                    <span key={skill} className="px-3 py-1 rounded-full bg-zinc-50 border border-zinc-100 text-xs text-zinc-600 font-medium">
+                                    <span key={skill} className="px-3 py-1 rounded-lg bg-zinc-50 border border-zinc-100 text-xs text-zinc-600 font-medium">
                                         {skill}
                                     </span>
                                 ))}
@@ -142,7 +147,7 @@ export default function AboutPage() {
 
             {/* Career Timeline */}
             <section className="container mx-auto max-w-4xl px-6 py-16 border-t border-zinc-200" aria-labelledby="experience-heading">
-                <h2 id="experience-heading" className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-400 mb-8">
+                <h2 id="experience-heading" className="text-xs font-medium text-zinc-500 mb-6">
                     Career
                 </h2>
                 <div className="relative pl-6">
@@ -154,11 +159,11 @@ export default function AboutPage() {
                             <div key={item.company} className="relative">
                                 <div className={`absolute -left-[25px] top-1 w-3 h-3 rounded-full border-2 border-white ${item.dot}`} />
                                 <div className="flex flex-wrap items-center gap-2 mb-2">
-                                    <h3 className="text-base font-bold text-zinc-900">{item.company}</h3>
-                                    <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${item.color}`}>{item.type}</span>
-                                    <span className="text-xs text-zinc-400 font-mono ml-auto">{item.period}</span>
+                                    <h3 className="text-base font-medium text-zinc-900">{item.company}</h3>
+                                    <span className={`text-xs font-semibold px-2 py-0.5 rounded-full border ${item.color}`}>{item.type}</span>
+                                    <span className="text-xs text-zinc-500 font-mono ml-auto">{item.period}</span>
                                 </div>
-                                <p className="text-sm font-semibold text-zinc-500 mb-2 uppercase tracking-wider">{item.role}</p>
+                                <p className="text-sm font-semibold text-zinc-500 mb-2">{item.role}</p>
                                 <p className="text-sm text-zinc-600 leading-relaxed">{item.description}</p>
                             </div>
                         ))}
@@ -168,7 +173,7 @@ export default function AboutPage() {
 
             {/* What I'm like to work with */}
             <section className="container mx-auto max-w-4xl px-6 py-16 border-t border-zinc-200" aria-labelledby="working-with-heading">
-                <h2 id="working-with-heading" className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-400 mb-8">
+                <h2 id="working-with-heading" className="text-xs font-medium text-zinc-500 mb-6">
                     What I&apos;m like to work with
                 </h2>
                 <div className="grid sm:grid-cols-3 gap-6">
@@ -187,7 +192,7 @@ export default function AboutPage() {
                         },
                     ].map((v) => (
                         <div key={v.title} className="bg-white rounded-2xl border border-zinc-100 p-6">
-                            <h3 className="text-sm font-bold text-zinc-900 mb-2">{v.title}</h3>
+                            <h3 className="text-sm font-medium text-zinc-900 mb-2">{v.title}</h3>
                             <p className="text-sm text-zinc-500 leading-relaxed">{v.desc}</p>
                         </div>
                     ))}
@@ -196,7 +201,7 @@ export default function AboutPage() {
 
             {/* How I work */}
             <section className="container mx-auto max-w-4xl px-6 py-16 border-t border-zinc-200" aria-labelledby="values-heading">
-                <h2 id="values-heading" className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-400 mb-8">
+                <h2 id="values-heading" className="text-xs font-medium text-zinc-500 mb-6">
                     How I work
                 </h2>
                 <div className="grid sm:grid-cols-3 gap-6">
@@ -215,7 +220,7 @@ export default function AboutPage() {
                         },
                     ].map((v) => (
                         <div key={v.title} className="bg-white rounded-2xl border border-zinc-100 p-6">
-                            <h3 className="text-sm font-bold text-zinc-900 mb-2">{v.title}</h3>
+                            <h3 className="text-sm font-medium text-zinc-900 mb-2">{v.title}</h3>
                             <p className="text-sm text-zinc-500 leading-relaxed">{v.desc}</p>
                         </div>
                     ))}
@@ -224,16 +229,16 @@ export default function AboutPage() {
 
             {/* CTA */}
             <section className="container mx-auto max-w-4xl px-6 py-16 border-t border-zinc-200">
-                <div className="bg-zinc-900 rounded-3xl p-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+                <div className="bg-zinc-900 rounded-3xl p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
                     <div>
-                        <h2 className="text-xl font-bold text-white mb-2">Want to work together?</h2>
-                        <p className="text-zinc-400 text-sm">Open to full-time roles, consulting, and advisory. Let&apos;s talk.</p>
+                        <h2 className="text-xl font-medium text-white mb-2">Get in touch</h2>
+                        <p className="text-zinc-500 text-sm">Email is the quickest way to reach me.</p>
                     </div>
                     <a
-                        href="mailto:adichinchakar@gmail.com"
-                        className="flex-shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-zinc-900 text-sm font-bold hover:bg-zinc-100 transition-colors"
+                        href={`mailto:${EMAIL}`}
+                        className="flex-shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white text-zinc-900 text-sm font-semibold hover:bg-zinc-100 transition-colors"
                     >
-                        adichinchakar@gmail.com <ArrowUpRight className="w-4 h-4" />
+                        {EMAIL} <ArrowUpRight strokeWidth={1.5} className="w-4 h-4" />
                     </a>
                 </div>
             </section>

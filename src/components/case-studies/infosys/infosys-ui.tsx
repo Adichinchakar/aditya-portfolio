@@ -45,7 +45,7 @@ const tierStyle: Record<Tier, { label: string; chip: string; icon: React.ReactNo
 function TierChip({ tier }: { tier: Tier }) {
     const s = tierStyle[tier];
     return (
-        <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[10px] font-bold uppercase tracking-wide ${s.chip}`}>
+        <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[11px] font-semibold uppercase tracking-wide ${s.chip}`}>
             {s.icon}
             {s.label}
         </span>
@@ -77,7 +77,7 @@ const criteria: { name: string; cells: { tier: Tier; text: string }[] }[] = [
 /* ─── App shell — neutral product chrome, no client domain ─── */
 function RubricStudio() {
     return (
-        <div className="rounded-xl overflow-hidden border border-slate-300 shadow-2xl bg-white flex flex-col font-sans text-sm w-full">
+        <div className="product rounded-xl overflow-hidden border border-slate-300 shadow-2xl bg-white flex flex-col font-sans text-sm w-full">
             {/* Title bar */}
             <div className="h-11 bg-[#f1f5f9] border-b border-slate-300 flex items-center px-4 gap-3 shrink-0">
                 <div className="flex gap-1.5" aria-hidden="true">
@@ -86,8 +86,8 @@ function RubricStudio() {
                     <div className="w-3 h-3 rounded-full bg-[#27c93f]" />
                 </div>
                 <div className="flex items-center gap-2 text-slate-700">
-                    <span className="w-5 h-5 rounded bg-indigo-600 text-white text-[10px] font-black flex items-center justify-center">AI</span>
-                    <span className="text-[13px] font-bold tracking-tight">Rubric Generator</span>
+                    <span className="w-5 h-5 rounded bg-indigo-600 text-white text-[11px] font-semibold flex items-center justify-center">AI</span>
+                    <span className="text-[13px] font-semibold">Rubric Generator</span>
                 </div>
                 <span className="ml-auto inline-flex items-center gap-1.5 px-2 py-1 rounded-md bg-white border border-slate-200 text-[11px] font-semibold text-slate-600">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" aria-hidden="true" />
@@ -97,12 +97,12 @@ function RubricStudio() {
 
             {/* Objective input (filled, schematic) */}
             <div className="px-6 pt-6 pb-4 border-b border-slate-200 bg-slate-50/60">
-                <label className="block text-[11px] font-bold text-slate-600 uppercase tracking-widest mb-2">Learning objective</label>
+                <label className="block text-[11px] font-semibold text-slate-600 uppercase tracking-widest mb-2">Learning objective</label>
                 <div className="flex items-center gap-3">
                     <div className="flex-1 bg-white border border-slate-300 rounded-lg px-3.5 py-2.5 text-[13px] text-slate-800 leading-snug">
                         {objective}
                     </div>
-                    <span className="px-4 py-2.5 rounded-lg bg-indigo-600 text-white text-[13px] font-bold shadow-sm whitespace-nowrap">Generate</span>
+                    <span className="px-4 py-2.5 rounded-lg bg-indigo-600 text-white text-[13px] font-semibold shadow-sm whitespace-nowrap">Generate</span>
                 </div>
             </div>
 
@@ -110,7 +110,7 @@ function RubricStudio() {
             <div className="p-4 sm:p-6 overflow-x-auto">
                 <table className="w-full text-left border-collapse min-w-[640px]">
                     <thead>
-                        <tr className="text-[11px] font-bold text-slate-600 uppercase tracking-widest">
+                        <tr className="text-[11px] font-semibold text-slate-600 uppercase tracking-widest">
                             <th className="px-3 py-3 w-40">Criterion</th>
                             <th className="px-3 py-3">Emerging</th>
                             <th className="px-3 py-3">Proficient</th>
@@ -121,7 +121,7 @@ function RubricStudio() {
                         {criteria.map((row) => (
                             <tr key={row.name}>
                                 <td className="px-3 py-4">
-                                    <span className="text-[13px] font-bold text-slate-900">{row.name}</span>
+                                    <span className="text-[13px] font-semibold text-slate-900">{row.name}</span>
                                 </td>
                                 {row.cells.map((cell, i) => (
                                     <td key={i} className="px-3 py-4">
@@ -136,8 +136,8 @@ function RubricStudio() {
                         {/* Progressive-reveal row — skeleton still populating (latency UX) */}
                         <tr>
                             <td className="px-3 py-4">
-                                <span className="text-[13px] font-bold text-slate-900">Counter-argument</span>
-                                <span className="block mt-1 text-[10px] font-semibold text-indigo-600 uppercase tracking-wide">Generating…</span>
+                                <span className="text-[13px] font-semibold text-slate-900">Counter-argument</span>
+                                <span className="block mt-1 text-[11px] font-semibold text-indigo-600 uppercase tracking-wide">Generating…</span>
                             </td>
                             {[0, 1, 2].map((i) => (
                                 <td key={i} className="px-3 py-4">
@@ -155,7 +155,7 @@ function RubricStudio() {
 
             {/* Legend */}
             <div className="px-6 py-4 border-t border-slate-200 bg-slate-50 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6">
-                <span className="text-[11px] font-bold text-slate-600 uppercase tracking-widest">Confidence signal</span>
+                <span className="text-[11px] font-semibold text-slate-600 uppercase tracking-widest">Confidence signal</span>
                 <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[12px] text-slate-700">
                     <span className="inline-flex items-center gap-2"><TierChip tier="verified" /> high-evidence match — approve fast</span>
                     <span className="inline-flex items-center gap-2"><TierChip tier="suggested" /> usable draft — read before accepting</span>
@@ -169,7 +169,7 @@ function RubricStudio() {
 /* ─── Section ───────────────────────────────────────────────── */
 export function InfosysUI() {
     return (
-        <section className="py-24 px-6 bg-slate-50 relative overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-slate-50 relative overflow-hidden">
             <div className="absolute inset-0 z-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: "radial-gradient(#000 1px, transparent 1px)", backgroundSize: "24px 24px" }} aria-hidden="true" />
 
             <div className="container mx-auto max-w-[1100px] relative z-10">
@@ -179,10 +179,10 @@ export function InfosysUI() {
                     viewport={{ once: true }}
                     className="mb-8 max-w-2xl"
                 >
-                    <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-100 border border-indigo-200 text-indigo-700 text-[11px] font-black uppercase tracking-[0.2em] mb-6">
+                    <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-100 border border-indigo-200 text-indigo-700 text-[11px] font-semibold uppercase tracking-[0.2em] mb-6">
                         04f — The Designed Artifact
                     </div>
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tight text-slate-900 mb-4">
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tight text-slate-900 mb-6">
                         The confidence signal, in context
                     </h2>
                     <p className="text-lg text-slate-700 font-medium leading-relaxed">
@@ -199,7 +199,7 @@ export function InfosysUI() {
                     viewport={{ once: true }}
                     className="mb-6 inline-flex items-start gap-2 rounded-lg bg-white border border-slate-300 px-3.5 py-2 text-[12px] text-slate-700 leading-relaxed shadow-sm"
                 >
-                    <span className="font-bold text-slate-900">Illustrative reconstruction</span>
+                    <span className="font-semibold text-slate-900">Illustrative reconstruction</span>
                     <span className="text-slate-600">— not a client screen. Rebuilt to show the interaction pattern; all rubric content is invented for this demo.</span>
                 </motion.div>
 

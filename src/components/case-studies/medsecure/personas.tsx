@@ -10,10 +10,10 @@ const PERSONAS = [
         tag: "Urban Patient",
         age: "28 · Software Engineer · Bangalore",
         avatar: "P",
-        avatarBg: "bg-violet-500",
-        tagColor: "text-violet-700 bg-violet-50 border-violet-200",
+        avatarBg: "bg-zinc-900",
+        tagColor: "text-zinc-600 bg-zinc-100 border-zinc-200",
         icon: Wifi,
-        iconColor: "text-violet-500",
+        iconColor: "text-zinc-600",
         connectivity: "Online",
         location: "Bangalore",
         locationIcon: MapPin,
@@ -25,18 +25,18 @@ const PERSONAS = [
         ],
         designImplication: "Digital-first, privacy-focused UI. Fast QR-based record sharing for appointments.",
         quote: "I want to own my own health data, not beg every hospital for a printout.",
-        accentGrad: "from-violet-50 to-purple-50",
-        border: "border-violet-100",
+        accentGrad: "from-zinc-100 to-zinc-100",
+        border: "border-zinc-200",
     },
     {
         name: "Ramesh Kumar",
         tag: "Rural Patient",
         age: "52 · Farmer · Hisar, Haryana",
         avatar: "R",
-        avatarBg: "bg-amber-500",
-        tagColor: "text-amber-700 bg-amber-50 border-amber-200",
+        avatarBg: "bg-zinc-900",
+        tagColor: "text-zinc-600 bg-zinc-100 border-zinc-200",
         icon: WifiOff,
-        iconColor: "text-amber-500",
+        iconColor: "text-zinc-600",
         connectivity: "Intermittent 4G",
         location: "Haryana",
         locationIcon: MapPin,
@@ -48,18 +48,18 @@ const PERSONAS = [
         ],
         designImplication: "Offline-first PWA, icon-based navigation, Hindi voice support, SMS fallback for OTP.",
         quote: "When papers got lost in flood, I didn't know what medicines I was on.",
-        accentGrad: "from-amber-50 to-orange-50",
-        border: "border-amber-100",
+        accentGrad: "from-zinc-100 to-zinc-100",
+        border: "border-zinc-200",
     },
     {
         name: "Dr. Rajesh Mehta",
         tag: "ER Physician",
         age: "41 · Emergency Medicine · AIIMS Delhi",
         avatar: "D",
-        avatarBg: "bg-[#005EB8]",
-        tagColor: "text-blue-700 bg-blue-50 border-blue-200",
+        avatarBg: "bg-zinc-900",
+        tagColor: "text-zinc-600 bg-zinc-100 border-zinc-200",
         icon: Hospital,
-        iconColor: "text-[#005EB8]",
+        iconColor: "text-zinc-900",
         connectivity: "Hospital WiFi",
         location: "New Delhi",
         locationIcon: Stethoscope,
@@ -71,14 +71,14 @@ const PERSONAS = [
         ],
         designImplication: "Critical-info-first layout. Blood group and allergies visible on scan. Maximum 2 taps to full history.",
         quote: "In the golden 60 seconds, I can't be navigating 5 login screens.",
-        accentGrad: "from-blue-50 to-sky-50",
-        border: "border-blue-100",
+        accentGrad: "from-zinc-100 to-zinc-100",
+        border: "border-zinc-200",
     },
 ];
 
 export function Personas() {
     return (
-        <section className="py-24 px-6 bg-zinc-50 relative">
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 relative">
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(0,94,184,0.04),transparent_60%)]" aria-hidden="true" />
 
             <div className="container mx-auto max-w-6xl relative z-10">
@@ -88,14 +88,14 @@ export function Personas() {
                     viewport={{ once: true }}
                     className="mb-16"
                 >
-                    <p className="text-xs font-mono font-bold text-[#005EB8] uppercase tracking-[0.2em] mb-4">
-                        02 — User Research
+                    <p className="text-xs font-mono font-semibold text-zinc-900 mb-4">
+                        02 — User research
                     </p>
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-6">
-                        Three Users. <span className="text-zinc-500">One System.</span>
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-6">
+                        Three users. <span className="text-zinc-500">One system.</span>
                     </h2>
                     <p className="text-xl text-zinc-600 max-w-2xl leading-relaxed">
-                        Each persona represented a fundamentally different context — connectivity, literacy, urgency. All three had to be served simultaneously.
+                        Each persona represented a different context — connectivity, literacy, urgency. All three had to be served simultaneously.
                     </p>
                 </motion.div>
 
@@ -108,24 +108,24 @@ export function Personas() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: i * 0.12 }}
-                            className={`rounded-[2rem] border ${persona.border} bg-gradient-to-br ${persona.accentGrad} p-8 overflow-hidden relative flex flex-col`}
+                            className={`rounded-3xl border ${persona.border} bg-white p-8 overflow-hidden relative flex flex-col`}
                             aria-label={`Persona: ${persona.name}`}
                         >
                             {/* Top - Avatar + Name */}
                             <div className="flex items-center gap-4 mb-6">
-                                <div className={`w-14 h-14 rounded-2xl ${persona.avatarBg} flex items-center justify-center text-white text-xl font-black shadow-lg`}>
+                                <div className={`w-14 h-14 rounded-2xl ${persona.avatarBg} flex items-center justify-center text-white text-xl font-semibold shadow-lg`}>
                                     {persona.avatar}
                                 </div>
                                 <div>
-                                    <div className="font-black text-zinc-900 text-lg">{persona.name}</div>
-                                    <span className={`inline-flex px-2 py-0.5 rounded-full text-xs font-bold border ${persona.tagColor}`}>
+                                    <div className="font-semibold text-zinc-900 text-lg">{persona.name}</div>
+                                    <span className={`inline-flex px-2 py-0.5 rounded-full text-xs font-semibold border ${persona.tagColor}`}>
                                         {persona.tag}
                                     </span>
                                 </div>
                             </div>
 
                             <div className="text-xs text-zinc-500 font-medium mb-4 flex items-center gap-1.5">
-                                <User className="w-3 h-3" aria-hidden="true" />
+                                <User strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" />
                                 {persona.age}
                             </div>
 
@@ -137,17 +137,17 @@ export function Personas() {
 
                             {/* Goal */}
                             <div className="mb-5">
-                                <h3 className="text-xs font-mono font-bold uppercase tracking-widest text-zinc-400 mb-2">Goal</h3>
+                                <h3 className="text-xs font-mono font-medium text-zinc-500 mb-2">Goal</h3>
                                 <p className="text-sm text-zinc-700 leading-relaxed font-medium">{persona.goal}</p>
                             </div>
 
                             {/* Pain Points */}
                             <div className="mb-5 flex-1">
-                                <h3 className="text-xs font-mono font-bold uppercase tracking-widest text-zinc-400 mb-2">Pain Points</h3>
+                                <h3 className="text-xs font-mono font-medium text-zinc-500 mb-2">Pain points</h3>
                                 <ul className="space-y-2" role="list">
                                     {persona.painPoints.map((p, j) => (
                                         <li key={j} className="flex gap-2 items-start text-sm text-zinc-600">
-                                            <span className="text-red-400 font-bold shrink-0 mt-0.5">·</span>
+                                            <span className="text-zinc-500 font-semibold shrink-0 mt-0.5">·</span>
                                             <span>{p}</span>
                                         </li>
                                     ))}
@@ -156,7 +156,7 @@ export function Personas() {
 
                             {/* Design Implication */}
                             <div className="mb-6 p-4 rounded-2xl bg-white/60 border border-white/80">
-                                <h3 className="text-xs font-mono font-bold uppercase tracking-widest text-zinc-400 mb-1">Design Implication</h3>
+                                <h3 className="text-xs font-mono font-medium text-zinc-500 mb-1">Design implication</h3>
                                 <p className="text-sm text-zinc-700 font-semibold">{persona.designImplication}</p>
                             </div>
 

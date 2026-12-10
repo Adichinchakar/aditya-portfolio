@@ -7,19 +7,7 @@ import { useRef, useState } from "react";
 import { CASE_STUDIES } from "./next-case-study";
 import { cn } from "@/lib/utils";
 
-const SLUG_COLORS: Record<string, string> = {
-    "simplifai-design-system": "bg-indigo-500/20",
-    "aulys": "bg-emerald-500/20",
-    "aulys-code": "bg-blue-500/20",
-    "simplifai": "bg-purple-500/20",
-    "medsecure": "bg-blue-500/20",
-    "nexus-banking": "bg-amber-500/20",
-    "infosys": "bg-violet-500/20",
-    "orbit": "bg-rose-500/20",
-    "ai-match-engine": "bg-indigo-500/20",
-};
-
-function ParallaxCard({ study, scrollRef, onClick }: { study: any, scrollRef: React.RefObject<HTMLDivElement | null>, onClick: (e: React.MouseEvent) => void }) {
+function ParallaxCard({ study, scrollRef, onClick }: { study: (typeof CASE_STUDIES)[number], scrollRef: React.RefObject<HTMLDivElement | null>, onClick: (e: React.MouseEvent) => void }) {
     const cardRef = useRef<HTMLAnchorElement>(null);
     const { scrollXProgress } = useScroll({
         target: cardRef,
@@ -37,12 +25,12 @@ function ParallaxCard({ study, scrollRef, onClick }: { study: any, scrollRef: Re
             ref={cardRef}
             href={`/work/${study.slug}`} 
             onClick={onClick}
-            className="group relative flex-none w-[85vw] md:w-[400px] lg:w-[450px] aspect-[4/3] rounded-3xl overflow-hidden snap-center outline-none bg-zinc-900 border border-white/5 transition-all duration-500 hover:border-white/20 hover:-translate-y-2 hover:shadow-2xl hover:shadow-white/5 cursor-grab active:cursor-grabbing"
+            className="group relative flex-none w-[85vw] md:w-[400px] lg:w-[450px] aspect-[4/3] rounded-3xl overflow-hidden snap-center focus-inset bg-zinc-900 border border-white/5 transition-[border-color,translate,box-shadow] duration-500 hover:border-white/20 hover:-translate-y-2 hover:shadow-2xl hover:shadow-white/5 cursor-grab active:cursor-grabbing"
             draggable={false}
         >
             <motion.div 
                 style={{ x: bgX }}
-                className={cn("absolute inset-0 -left-[20%] -right-[20%] opacity-40 transition-opacity duration-500 group-hover:opacity-80 mix-blend-screen", SLUG_COLORS[study.slug] || "bg-zinc-500/20")} 
+                className="absolute inset-0 -left-[20%] -right-[20%] bg-zinc-900/20 opacity-40 transition-opacity duration-500 group-hover:opacity-80 mix-blend-screen" 
             />
             
             <motion.div 
@@ -50,20 +38,20 @@ function ParallaxCard({ study, scrollRef, onClick }: { study: any, scrollRef: Re
                 className="absolute inset-0 p-8 flex flex-col justify-end bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent z-10"
             >
                 {study.conceptual && (
-                    <span className="self-start px-2 py-0.5 mb-3 rounded-full border border-amber-400/40 bg-amber-400/10 text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                    <span className="self-start px-2 py-0.5 mb-3 rounded-full border border-zinc-300/40 bg-zinc-300/10 text-xs font-semibold text-zinc-500">
                         Concept
                     </span>
                 )}
-                <h3 className="text-2xl md:text-3xl font-bold mb-3 tracking-tight text-white/90 group-hover:text-white transition-colors">
+                <h3 className="text-2xl md:text-3xl font-medium mb-3 tracking-tight text-white/90 group-hover:text-white transition-colors">
                     {study.title}
                 </h3>
-                <p className="text-zinc-400 text-sm line-clamp-2 mb-6 group-hover:text-zinc-300 transition-colors">
+                <p className="text-zinc-500 text-sm line-clamp-2 mb-6 group-hover:text-zinc-300 transition-colors">
                     {study.description}
                 </p>
                 
-                <div className="flex items-center gap-2 text-sm font-semibold tracking-wide text-white uppercase mt-auto opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
-                    Read Case Study
-                    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                <div className="flex items-center gap-2 text-sm font-semibold text-white mt-auto opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100 group-focus-visible:translate-y-0 transition-[opacity,translate] duration-500">
+                    Read case study
+                    <ArrowRight strokeWidth={1.5} className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </div>
             </motion.div>
         </Link>
@@ -135,7 +123,7 @@ export function NextCaseStudyHero({ currentSlug }: { currentSlug: string }) {
     return (
         <section
             ref={containerRef}
-            className="relative min-h-[80vh] w-full bg-zinc-950 overflow-hidden flex flex-col justify-center text-white py-24"
+            className="relative min-h-[80vh] w-full bg-zinc-950 overflow-hidden flex flex-col justify-center text-white py-24 md:py-32"
         >
             {/* Parallax Background */}
             <motion.div
@@ -154,26 +142,26 @@ export function NextCaseStudyHero({ currentSlug }: { currentSlug: string }) {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.8, ease: "easeOut" }}
-                            className="text-zinc-400 font-mono text-xs md:text-sm tracking-[0.3em] uppercase mb-4 block font-bold"
+                            className="text-zinc-500 font-mono text-xs md:text-sm mb-4 block font-semibold"
                         >
-                            Keep Exploring
+                            Keep exploring
                         </motion.span>
                         <motion.h2
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.8, ease: "easeOut", delay: 0.1 }}
-                            className="text-3xl md:text-5xl font-black tracking-tight"
+                            className="text-3xl md:text-5xl font-medium tracking-tight"
                         >
-                            More Case Studies
+                            More case studies
                         </motion.h2>
                     </div>
                     <div className="hidden md:flex items-center gap-4">
-                        <button onClick={scrollLeft} aria-label="Scroll to previous case studies" className="p-4 rounded-full border border-white/10 hover:bg-white/10 transition-colors backdrop-blur-md cursor-pointer outline-none focus:ring-2 focus:ring-white/20">
-                            <ChevronLeft className="w-5 h-5" aria-hidden="true" />
+                        <button onClick={scrollLeft} aria-label="Scroll to previous case studies" className="p-4 rounded-full border border-white/10 hover:bg-white transition-colors cursor-pointer">
+                            <ChevronLeft strokeWidth={1.5} className="w-4.5 h-4.5" aria-hidden="true" />
                         </button>
-                        <button onClick={scrollRight} aria-label="Scroll to next case studies" className="p-4 rounded-full border border-white/10 hover:bg-white/10 transition-colors backdrop-blur-md cursor-pointer outline-none focus:ring-2 focus:ring-white/20">
-                            <ChevronRight className="w-5 h-5" aria-hidden="true" />
+                        <button onClick={scrollRight} aria-label="Scroll to next case studies" className="p-4 rounded-full border border-white/10 hover:bg-white transition-colors cursor-pointer">
+                            <ChevronRight strokeWidth={1.5} className="w-4.5 h-4.5" aria-hidden="true" />
                         </button>
                     </div>
                 </div>
@@ -212,9 +200,9 @@ export function NextCaseStudyHero({ currentSlug }: { currentSlug: string }) {
                 <div className="flex justify-center mt-4 relative z-20">
                     <Link
                         href="/work"
-                        className="group flex items-center gap-2 text-zinc-400 hover:text-white text-sm font-medium transition-colors px-8 py-4 rounded-full border border-white/10 hover:bg-white/5"
+                        className="group flex items-center gap-2 text-zinc-500 hover:text-white text-sm font-medium transition-colors px-8 py-4 rounded-lg border border-white/10 hover:bg-white/5"
                     >
-                        <Grid className="w-4 h-4" />
+                        <Grid strokeWidth={1.5} className="w-4 h-4" />
                         <span>View All Projects</span>
                     </Link>
                 </div>

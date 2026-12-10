@@ -14,7 +14,6 @@ import {
     ServerCog,
     ShieldCheck,
     Github,
-    Package,
     Figma,
     GitPullRequest,
 } from "lucide-react";
@@ -27,40 +26,38 @@ const GITHUB_URL = "https://github.com/Adichinchakar/aulys-code-extension-showca
 
 function Hero() {
     return (
-        <section className="relative pt-32 pb-20 px-6 overflow-hidden bg-zinc-50">
-            <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-blue-500/8 rounded-full blur-[140px] pointer-events-none -z-10" aria-hidden="true" />
-            <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-indigo-500/6 rounded-full blur-[120px] pointer-events-none -z-10" aria-hidden="true" />
+        <section className="relative pt-12 md:pt-20 pb-20 px-6 overflow-hidden bg-zinc-50">
 
             <div className="container mx-auto max-w-6xl relative z-10">
                 <Link
                     href="/work"
-                    className="inline-flex items-center gap-2 text-zinc-600 hover:text-zinc-900 mb-12 transition-colors group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 rounded-md px-2 py-1 -ml-2"
+                    className="inline-flex items-center gap-2 text-zinc-600 hover:text-zinc-900 mb-12 transition-colors group rounded-md px-2 py-1 -ml-2"
                 >
-                    <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" aria-hidden="true" />
+                    <ArrowLeft strokeWidth={1.5} className="w-4 h-4 group-hover:-translate-x-1 transition-transform" aria-hidden="true" />
                     <span className="text-sm font-semibold tracking-wide">Back to Case Studies</span>
                 </Link>
 
-                <div className="grid lg:grid-cols-2 gap-16 items-center">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                     <motion.div
                         initial={{ opacity: 0, y: 24 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ type: "spring" as const, stiffness: 260, damping: 22 }}
                     >
                         <div
-                            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-700 text-sm font-semibold mb-8 backdrop-blur-md"
+                            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-zinc-900/10 border border-zinc-900/20 text-zinc-600 text-sm font-semibold mb-8"
                             aria-label="Case study type: VS Code extension, real product, in beta"
                         >
                             <span className="relative flex h-2 w-2" aria-hidden="true">
-                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75 motion-reduce:animate-none" />
-                                <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500" />
+                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-zinc-300 opacity-75 motion-reduce:animate-none" />
+                                <span className="relative inline-flex rounded-full h-2 w-2 bg-zinc-900" />
                             </span>
                             VS Code Extension · Solo Built · Live in Beta
                         </div>
 
-                        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tighter text-zinc-900 mb-6 leading-[1.05]">
+                        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium tracking-tighter text-zinc-900 mb-6 leading-[1.05]">
                             Aulys Code:<br />
-                            <span className="text-zinc-600 font-bold">
-                                Accessibility, As You Type.
+                            <span className="text-zinc-600 font-semibold">
+                                Accessibility, as you type.
                             </span>
                         </h1>
 
@@ -72,7 +69,7 @@ function Hero() {
                         </p>
 
                         <div className="flex flex-wrap items-center gap-3 mb-8">
-                            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-900 text-white text-xs font-bold tracking-wide">
+                            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-900 text-white text-xs font-semibold tracking-wide">
                                 Design Engineer · Founder · Solo Builder
                             </span>
                             <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-100 text-zinc-700 text-xs font-semibold">
@@ -84,10 +81,10 @@ function Hero() {
                             href={GITHUB_URL}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-blue-600 text-white font-semibold shadow-lg hover:bg-blue-500 hover:-translate-y-0.5 transition-all w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
+                            className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-900 hover:-translate-y-0.5 transition-[background-color,translate] w-fit"
                             aria-label="View Aulys Code on GitHub (opens in new tab)"
                         >
-                            <Github className="w-4 h-4" aria-hidden="true" />
+                            <Github strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" />
                             View on GitHub
                         </Link>
                     </motion.div>
@@ -100,44 +97,43 @@ function Hero() {
                         className="relative"
                         aria-label="Editor preview showing an inline accessibility diagnostic"
                     >
-                        <div className="relative rounded-[1.5rem] border border-white/50 bg-zinc-900 overflow-hidden shadow-[0_20px_60px_rgb(0,0,0,0.18)]">
+                        <div className="relative rounded-3xl border border-white/50 bg-zinc-900 overflow-hidden shadow-[0_20px_60px_rgb(0,0,0,0.18)]">
                             <div className="flex items-center gap-2 px-4 py-3 border-b border-white/10 bg-zinc-900/80">
                                 <div className="flex gap-2" aria-hidden="true">
-                                    <div className="w-3 h-3 rounded-full bg-red-400/60" />
-                                    <div className="w-3 h-3 rounded-full bg-yellow-400/60" />
-                                    <div className="w-3 h-3 rounded-full bg-green-500/70" />
+                                    <div className="w-3 h-3 rounded-full bg-zinc-300/60" />
+                                    <div className="w-3 h-3 rounded-full bg-zinc-300/60" />
+                                    <div className="w-3 h-3 rounded-full bg-zinc-900/70" />
                                 </div>
-                                <span className="ml-2 text-xs font-mono text-zinc-400">Dashboard.tsx</span>
+                                <span className="ml-2 text-xs font-mono text-zinc-500">Dashboard.tsx</span>
                             </div>
 
                             <div className="p-5 font-mono text-[13px] leading-relaxed">
                                 <div className="text-zinc-500">return (</div>
                                 <div className="pl-4">
-                                    <span className="text-rose-300/90 underline decoration-wavy decoration-rose-400/70 underline-offset-4">
+                                    <span className="text-zinc-400/90 underline decoration-wavy decoration-zinc-300/70 underline-offset-4">
                                         &lt;img src=&quot;/logo.png&quot; /&gt;
                                     </span>
                                 </div>
                                 <div className="text-zinc-500">)</div>
 
-                                <div className="mt-4 rounded-lg border border-rose-500/30 bg-rose-500/10 p-3">
-                                    <div className="text-[11px] font-bold uppercase tracking-widest text-rose-300 mb-1">
+                                <div className="mt-4 rounded-lg border border-zinc-900/30 bg-zinc-900/10 p-3">
+                                    <div className="text-xs font-semibold text-zinc-500 mb-1">
                                         WCAG 1.1.1 · Missing alt text
                                     </div>
                                     <div className="text-xs text-zinc-300 leading-relaxed">
-                                        Images need an <span className="text-blue-300">alt</span> attribute so screen readers can describe them.
+                                        Images need an <span className="text-zinc-500">alt</span> attribute so screen readers can describe them.
                                     </div>
                                     <div className="mt-2 flex gap-2">
-                                        <span className="inline-flex items-center gap-1 rounded-md bg-blue-500/20 border border-blue-400/30 px-2 py-1 text-[11px] font-semibold text-blue-200">
-                                            <Wand2 className="w-3 h-3" aria-hidden="true" /> Quick Fix
+                                        <span className="inline-flex items-center gap-1 rounded-md bg-zinc-900/20 border border-zinc-300/30 px-2 py-1 text-xs font-semibold text-zinc-200">
+                                            <Wand2 strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" /> Quick Fix
                                         </span>
-                                        <span className="inline-flex items-center gap-1 rounded-md bg-white/5 border border-white/10 px-2 py-1 text-[11px] font-semibold text-zinc-300">
-                                            <MessageSquare className="w-3 h-3" aria-hidden="true" /> Ask Aulys AI
+                                        <span className="inline-flex items-center gap-1 rounded-md bg-white/5 border border-white/10 px-2 py-1 text-xs font-semibold text-zinc-300">
+                                            <MessageSquare strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" /> Ask Aulys AI
                                         </span>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        <div className="absolute -top-10 -right-10 w-48 h-48 bg-blue-500/20 rounded-full blur-[60px] pointer-events-none -z-10" aria-hidden="true" />
                     </motion.div>
                 </div>
             </div>
@@ -159,7 +155,7 @@ function Section({
     children: React.ReactNode;
 }) {
     return (
-        <section className="px-6 py-20 bg-zinc-50">
+        <section className="px-6 py-24 md:py-32 bg-zinc-50">
             <div className="container mx-auto max-w-5xl">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -168,10 +164,10 @@ function Section({
                     transition={{ duration: 0.5 }}
                 >
                     <div className="flex items-center gap-3 mb-4">
-                        <span className="font-mono text-xs font-bold text-blue-600 tracking-widest">{index}</span>
-                        <span className="text-xs font-bold uppercase tracking-[0.2em] text-zinc-500">{label}</span>
+                        <span className="font-mono text-xs font-semibold text-zinc-600 tracking-widest">{index}</span>
+                        <span className="text-xs font-semibold text-zinc-500">{label}</span>
                     </div>
-                    <h2 className="text-3xl md:text-4xl font-black tracking-tighter text-zinc-900 mb-8 max-w-3xl">
+                    <h2 className="text-3xl md:text-4xl font-medium tracking-tighter text-zinc-900 mb-6 max-w-3xl">
                         {title}
                     </h2>
                     {children}
@@ -185,7 +181,7 @@ function Section({
 
 function Problem() {
     return (
-        <Section index="01" label="The Problem" title="Accessibility audits happen too late to matter.">
+        <Section index="01" label="The problem" title="Accessibility audits happen too late to matter.">
             <div className="grid md:grid-cols-2 gap-6 text-zinc-600 leading-relaxed font-medium">
                 <p>
                     The standard accessibility loop is broken by timing. A developer ships a feature, an
@@ -230,17 +226,17 @@ const FEATURES = [
 
 function Features() {
     return (
-        <Section index="02" label="What It Does" title="The signal, where the code is written.">
+        <Section index="02" label="What it does" title="The signal, where the code is written.">
             <div className="grid sm:grid-cols-2 gap-5">
                 {FEATURES.map((f) => (
                     <div
                         key={f.title}
-                        className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-[0_4px_20px_rgb(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.06)] hover:border-blue-500/30 transition-all"
+                        className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-[0_4px_20px_rgb(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.06)] hover:border-zinc-900/30 transition-[box-shadow,border-color]"
                     >
-                        <div className="inline-flex p-2.5 rounded-xl bg-blue-500/10 mb-4">
-                            <f.icon className="w-5 h-5 text-blue-600" aria-hidden="true" />
+                        <div className="inline-flex p-2.5 rounded-xl bg-zinc-900/10 mb-4">
+                            <f.icon className="w-5 h-5 text-zinc-600" aria-hidden="true" />
                         </div>
-                        <h3 className="text-lg font-bold text-zinc-900 mb-2 tracking-tight">{f.title}</h3>
+                        <h3 className="text-lg font-medium text-zinc-900 mb-2">{f.title}</h3>
                         <p className="text-sm text-zinc-600 leading-relaxed">{f.body}</p>
                     </div>
                 ))}
@@ -286,8 +282,8 @@ function Architecture() {
                         <div className="inline-flex p-2.5 rounded-xl bg-zinc-100 mb-4">
                             <l.icon className="w-5 h-5 text-zinc-700" aria-hidden="true" />
                         </div>
-                        <h3 className="text-base font-bold text-zinc-900 tracking-tight">{l.title}</h3>
-                        <div className="font-mono text-[11px] text-blue-600 mb-3">{l.stack}</div>
+                        <h3 className="text-base font-medium text-zinc-900">{l.title}</h3>
+                        <div className="font-mono text-xs text-zinc-600 mb-3">{l.stack}</div>
                         <p className="text-sm text-zinc-600 leading-relaxed">{l.body}</p>
                     </div>
                 ))}
@@ -306,32 +302,32 @@ const PIPELINE = [
 
 function Ecosystem() {
     return (
-        <Section index="04" label="The Ecosystem" title="One engine, every stage you build.">
+        <Section index="04" label="The ecosystem" title="One engine, every stage you build.">
             <p className="text-zinc-600 leading-relaxed font-medium mb-8 max-w-3xl">
                 The VS Code extension was never the whole product — it&apos;s one surface of a shared
                 WCAG engine. The CLI now ships that same engine into CI (live on npm as{" "}
                 <span className="font-mono text-sm text-zinc-800">aulys</span>), so accessibility is
-                enforced at every stage a team builds, not just in one developer&apos;s editor.
+                enforced at every stage a team builds, beyond one developer&apos;s editor.
             </p>
 
-            <div className="rounded-2xl border border-zinc-200 bg-zinc-900 p-5 mb-8 font-mono text-[13px] text-zinc-300 max-w-xl">
+            <div className="rounded-2xl border border-zinc-200 bg-zinc-900 p-6 mb-8 font-mono text-[13px] text-zinc-300 max-w-xl">
                 <div className="text-zinc-500"># enforce WCAG in CI — same rules as the editor</div>
-                <div><span className="text-blue-400">npm</span> i -g aulys</div>
-                <div><span className="text-blue-400">aulys</span> lint ./src --fail-on serious</div>
+                <div><span className="text-zinc-500">npm</span> i -g aulys</div>
+                <div><span className="text-zinc-500">aulys</span> lint ./src --fail-on serious</div>
             </div>
 
             <div className="grid sm:grid-cols-3 gap-5">
                 {PIPELINE.map((p, i) => (
                     <div key={p.surface} className="relative rounded-2xl border border-zinc-200 bg-white p-6">
                         <div className="flex items-center gap-2 mb-3">
-                            <div className="inline-flex p-2 rounded-lg bg-blue-500/10">
-                                <p.icon className="w-4 h-4 text-blue-600" aria-hidden="true" />
+                            <div className="inline-flex p-2 rounded-lg bg-zinc-900/10">
+                                <p.icon className="w-4 h-4 text-zinc-600" aria-hidden="true" />
                             </div>
-                            <span className="font-mono text-[11px] font-bold uppercase tracking-widest text-blue-600">
+                            <span className="font-mono text-xs font-semibold text-zinc-600">
                                 0{i + 1} · {p.stage}
                             </span>
                         </div>
-                        <h3 className="text-base font-bold text-zinc-900 tracking-tight">{p.surface}</h3>
+                        <h3 className="text-base font-medium text-zinc-900">{p.surface}</h3>
                         <p className="text-sm text-zinc-600 leading-relaxed mt-1">{p.note}</p>
                     </div>
                 ))}
@@ -359,8 +355,8 @@ function Quality() {
             <div className="grid sm:grid-cols-3 gap-5">
                 {QUALITY.map((q) => (
                     <div key={q.value} className="rounded-2xl border border-zinc-200 bg-white p-6">
-                        <q.icon className="w-5 h-5 text-blue-600 mb-3" aria-hidden="true" />
-                        <div className="text-xl font-black text-zinc-900 tracking-tight mb-1">{q.value}</div>
+                        <q.icon className="w-5 h-5 text-zinc-600 mb-3" aria-hidden="true" />
+                        <div className="text-xl font-semibold text-zinc-900 mb-1">{q.value}</div>
                         <p className="text-sm text-zinc-600 leading-relaxed">{q.label}</p>
                     </div>
                 ))}
@@ -392,10 +388,10 @@ function Reflection() {
                 href={GITHUB_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 mt-10 px-6 py-3 rounded-full bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-800 hover:-translate-y-0.5 transition-all w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
+                className="inline-flex items-center gap-2 mt-10 px-6 py-3 rounded-lg bg-zinc-900 text-white font-semibold shadow-lg hover:bg-zinc-800 hover:-translate-y-0.5 transition-[background-color,translate] w-fit"
                 aria-label="Read the source on GitHub (opens in new tab)"
             >
-                <Github className="w-4 h-4" aria-hidden="true" />
+                <Github strokeWidth={1.5} className="w-4 h-4" aria-hidden="true" />
                 Read the source
             </Link>
         </Section>
@@ -406,7 +402,7 @@ function Reflection() {
 
 export default function AulysCodePage() {
     return (
-        <div className="min-h-screen bg-zinc-50 text-zinc-800 selection:bg-blue-500/30">
+        <div className="min-h-screen bg-zinc-50 text-zinc-800 selection:bg-zinc-900/30">
             <Hero />
             <CaseStudyTldr
                 hook="Accessibility audits run too late — after the code ships. So I moved them into the editor, flagging WCAG violations live as you type."
@@ -419,12 +415,12 @@ export default function AulysCodePage() {
                 role="Design Engineer · Founder · Solo Builder"
                 timeline="Aulys Accessibility Ecosystem"
                 readTime="9 min read"
-                accentClass="text-blue-700"
+                accentClass="text-zinc-600"
                 spotlight="rgba(59, 130, 246, 0.10)"
             />
             <Problem />
             <HookModel
-                accentColor="text-blue-400"
+                accentColor="text-zinc-500"
                 external="A merged pull request fails an accessibility check in CI — the violation is already on the main branch."
                 internal="Developer friction: 'I don't want to learn a 90-page spec just to add an image. I want to know the moment I get it wrong.'"
                 action="The squiggle appears under the markup as it's typed — no separate tool, no audit to schedule."

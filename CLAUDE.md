@@ -17,10 +17,40 @@ Showcases work, case studies, and accessibility expertise.
 
 ## 2. Critical Rules (Never Violate)
 
-- Design: follow `D:\Second Brain - Obsidian\Aulys Ecosystem\010_GLOBAL_DESIGN_SYSTEM.md`
-- The portfolio itself must be WCAG 2.2 AA compliant — this is a credibility signal
-- No external font loading that causes CLS (use `next/font` only)
+### Evidence
+- **Every number carries a named source or a stated method, or it does not ship.**
+  One metric, one owner, one value, one method. A figure that cannot be sourced gets
+  deleted, never softened into "materially faster" or "step-change in adoption".
+- **Never describe behaviour the code does not have.** Before writing any claim about
+  how something works, grep for it. The repo is public; a reviewer can disprove prose
+  in one search, and one disproved claim discredits every true one beside it.
+- **Synthetic UI must say it is synthetic.** Any hand-built mockup simulating a product
+  carries a source comment and a visible on-page label. Pattern to copy:
+  `src/components/case-studies/infosys/infosys-ui.tsx` (comment at :13, badge at :202).
+- No "not just X — Y" constructions. No hollow adverbs (truly, deeply, rigorously,
+  fundamentally). No single template applied across every project — uniformity reads as
+  machine output.
+
+### Design
+- **The portfolio has its own visual direction, derived from Aditya.** It is NOT
+  governed by the Aulys product design system. The Aulys global design system doc in
+  the Obsidian vault (`Aulys Ecosystem/010_GLOBAL_DESIGN_SYSTEM.md`) applies to
+  **Aulys products only** — Figma plugin, Web Scanner, Dashboard. Do not apply its
+  dark-premium palette, glassmorphism or radial glows to this portfolio.
+- One tinted neutral ramp, three text roles, one accent used rarely. No hue gradients,
+  no gradient text, no colored glows or blur blobs, no glass as decoration.
+- Type weights 400–600. No `font-black`. Sentence case — no uppercase tracked labels.
+- Motion explains a state change or it goes. Name transitioned properties; never
+  `transition-all`. No looping animation on anything that is not live.
+- Nested radii: inner radius = outer radius minus the padding between them.
+
+### Platform
+- The portfolio itself must be WCAG 2.2 AA compliant — this is the credibility signal
+- `next/image` only, never a raw `<img>`, never a hotlinked third-party image
+- No external font loading that causes CLS (use `next/font` only); keep families to two
 - No client-side data fetching for static content — use static generation
+- `src/data/projects.ts` is the single source of truth for project metadata. JSON-LD,
+  the work index and the `[slug]` route all derive from it — never restate by hand.
 
 ---
 
@@ -104,7 +134,15 @@ this file. Keep under 300 lines.
 
 ## 9. Job Search System
 
-**Status:** Active notice period (May–Aug 2026). Landing a role is mission-critical.
+**Status (Nov 2026):** Retained at Infosys with a raise; promotion to JL6 expected Jan–Mar 2027.
+Not in an active search and not on notice. Open to change, but on his own timeline.
+
+**Sequence:** studying for the IAAP CPACC certification first; job search begins after that exam,
+targeting Senior / Lead Product Designer roles with an accessibility-specialist angle.
+
+**Therefore:** the public site must not broadcast job-seeking intent — his employer can read it.
+No "interviewing now", no availability dates, no `availability: InStock` in JSON-LD. Position on
+the accessibility + AI specialism instead. Job-search prep work stays local, not published.
 
 **System files:**
 - `job-search/JOB_SEARCH_SYSTEM.md` — sprint plan, tools reference, agent behaviour rules

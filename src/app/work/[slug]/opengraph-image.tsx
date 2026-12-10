@@ -1,73 +1,19 @@
 import { ImageResponse } from "next/og";
+import { PROJECTS } from "@/data/projects";
 
 export const runtime = "edge";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-const CASE_STUDIES: Record<string, {
-    title: string;
-    company: string;
-    category: string;
-    metric: string;
-    accent: string;
-}> = {
-    simplifai: {
-        title: "Workflow Engine",
-        company: "Simplifai",
-        category: "Enterprise SaaS · AI Automation",
-        metric: "73% user adoption increase",
-        accent: "#a855f7",
-    },
-    aulys: {
-        title: "Accessibility Engine",
-        company: "Aulys",
-        category: "AI Figma Plugin · WCAG 2.2",
-        metric: "500+ frames · under 10 seconds",
-        accent: "#10b981",
-    },
-    "aulys-code": {
-        title: "Code Accessibility Extension",
-        company: "Aulys Code",
-        category: "VS Code Extension · WCAG · AI",
-        metric: "Real-time WCAG in the IDE",
-        accent: "#3b82f6",
-    },
-    "simplifai-design-system": {
-        title: "Design System",
-        company: "Simplifai",
-        category: "Design Systems · Enterprise",
-        metric: "42% faster dev cycles",
-        accent: "#6366f1",
-    },
-    medsecure: {
-        title: "Medical Records Platform",
-        company: "MedSecure",
-        category: "Blockchain · Healthcare · ABDM",
-        metric: "Concept · projected impact",
-        accent: "#3b82f6",
-    },
-    "nexus-banking": {
-        title: "Fintech App Strategy",
-        company: "Nexus",
-        category: "FinTech · UX Strategy",
-        metric: "Unsolicited strategy case study",
-        accent: "#f59e0b",
-    },
-    infosys: {
-        title: "AI Educational Tools",
-        company: "Infosys × Imagine Learning",
-        category: "GenAI · Enterprise · EdTech",
-        metric: "70% reduction in assessment time",
-        accent: "#8b5cf6",
-    },
-    orbit: {
-        title: "Spatial Onboarding",
-        company: "Orbit",
-        category: "Apple Vision Pro · AI",
-        metric: "3 weeks → 3 hours context-building",
-        accent: "#ec4899",
-    },
-};
+// Derived from src/data/projects.ts: one value per metric, never restated here.
+const CASE_STUDIES: Record<string, { title: string; company: string; category: string; metric: string; accent: string }> =
+    Object.fromEntries(PROJECTS.map((p) => [p.slug, {
+        title: p.conceptual ? "Concept" : "Case study",
+        company: p.company,
+        category: p.tags.join(" · "),
+        metric: p.metric,
+        accent: "#B3261E",
+    }]));
 
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
     const { slug } = await params;
@@ -76,7 +22,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
         company: "Aditya Chinchakar",
         category: "Product Design",
         metric: "",
-        accent: "#6366f1",
+        accent: "#B3261E",
     };
 
     return new ImageResponse(
@@ -204,7 +150,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
                                 width: 44,
                                 height: 44,
                                 borderRadius: "50%",
-                                background: `linear-gradient(135deg, ${study.accent}, #6366f1)`,
+                                background: `${study.accent}`,
                                 display: "flex",
                                 alignItems: "center",
                                 justifyContent: "center",

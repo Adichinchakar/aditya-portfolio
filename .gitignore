@@ -58,3 +58,72 @@ public/illustrations/
 mock1.jpeg
 mock2.jpeg
 screens/
+
+# ── Generated output, scratch scripts and debug dumps ──────────────────────
+# Untracked Nov 2026. These are working artifacts, not project content.
+*.log
+a11y-debug.txt
+a11y-errors.txt
+axe-infosys-out.txt
+axe-json.json
+axe-results*.txt
+axe-verification*.txt
+axe-reports/
+eslint.json
+eslint_output*.txt
+firefox_debug*.txt
+firefox_work_error.txt
+install_log.txt
+server_log.txt
+lint.txt
+linkedin_text.txt
+linkedin_utf8.txt
+report.json
+test_error.txt
+test_failures*.txt
+test_firefox_line.txt
+test_output*.txt
+test_results*.txt
+test_results.json
+test-results/
+playwright-report/
+backup_hero_mockups/
+
+# Loose screenshots at the repo root (keep public/ and src/ images)
+/*.png
+/*.jpeg
+/*.jpg
+
+# One-off scratch scripts
+/fix-projects.js
+/fix_eslint.js
+/generate-illustrations.js
+/parse.js
+/recover.js
+/refactor-projects.js
+/refine-illustrations.js
+/refine-remaining-illustrations.js
+/update-all-illustrations.js
+/update-card.js
+/update-illustration.js
+
+# Stitch / design-tool exports kept locally
+/role-concepts.html
+/stitch_*.html
+
+# Session working file — delete after use
+/NEXT_SESSION_VISUAL.md
+
+# Local-only: AI-tool configs, knowledge graph, job-search prep (Dec 2026)
+.agent/
+.agents/
+.qoder/
+unslop/
+skills-lock.json
+graphify-out/
+job-search/
+transcript.*
+a11y-after.txt
+INSPIRATION_PLAN.md
+VISUAL_PLAN.md
+supabase/

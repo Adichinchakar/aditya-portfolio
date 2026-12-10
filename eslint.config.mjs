@@ -12,12 +12,28 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Root-level scratch scripts and AI-tool / report output folders.
+    "*.js",
+    ".agents/**",
+    ".agent/**",
+    ".qoder/**",
+    ".claude/**",
+    "unslop/**",
+    "graphify-out/**",
+    "legacy_nextjs/**",
+    "dist/**",
+    "playwright-report/**",
+    "test-results/**",
+    ".playwright-mcp/**",
+    "backup_hero_mockups/**",
+    "hero-mockups/**",
+    "screens/**",
   ]),
   {
     rules: {
       "react/no-unescaped-entities": "off",
-      "@typescript-eslint/no-unused-vars": "off",
-      "@typescript-eslint/no-explicit-any": "off",
+      "@typescript-eslint/no-unused-vars": "warn",
+      "@typescript-eslint/no-explicit-any": "warn",
       "react/jsx-no-comment-textnodes": "off"
     }
   }

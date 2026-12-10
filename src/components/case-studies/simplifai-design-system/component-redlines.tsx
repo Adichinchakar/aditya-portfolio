@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "@/lib/motion";
-import { Check, Info, MousePointer2, Ruler, ShieldCheck, Zap } from "lucide-react";
+import { Info, MousePointer2, Ruler, ShieldCheck, Zap } from "lucide-react";
 import { Card } from "@/components/ui/card";
 
 export function ComponentRedlines() {
@@ -10,18 +10,18 @@ export function ComponentRedlines() {
     const [hoveredElement, setHoveredElement] = useState<string | null>(null);
 
     return (
-        <section className="py-24 px-6 bg-zinc-50 border-t border-zinc-100 overflow-hidden">
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 border-t border-zinc-100 overflow-hidden">
             <div className="max-w-7xl mx-auto space-y-16">
 
                 {/* Header */}
                 <div className="max-w-3xl space-y-5">
-                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-50 border border-violet-200 text-violet-700 text-xs font-bold uppercase tracking-widest">
+                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-50 border border-violet-200 text-violet-700 text-xs font-semibold uppercase tracking-widest">
                         <Ruler className="w-3.5 h-3.5" />
                         Redlines & Specs
                     </div>
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900">
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900">
                         Designed to spec.<br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-600 to-blue-600">Built to precision.</span>
+                        <span className="">Built to precision.</span>
                     </h2>
                     <p className="text-lg text-zinc-500 font-medium max-w-xl">
                         Every component is a precise assembly of tokens. Hover the node in inspect mode to reveal its full token specification.
@@ -32,17 +32,17 @@ export function ComponentRedlines() {
                     {/* Main Showcase Area */}
                     <div className="lg:col-span-2 relative">
                         {/* Toolbar */}
-                        <div className="absolute top-4 left-1/2 -translate-x-1/2 z-20 bg-white/90 backdrop-blur border border-zinc-200 rounded-full p-1.5 flex gap-2 shadow-xl">
+                        <div className="absolute top-4 left-1/2 -translate-x-1/2 z-20 bg-white border border-zinc-200 rounded-full p-1.5 flex gap-2 shadow-xl">
                             <button
                                 onClick={() => setIsInspectMode(false)}
-                                className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${!isInspectMode ? "bg-white text-zinc-900" : "text-zinc-600 hover:text-zinc-900"
+                                className={`px-4 py-2 rounded-full text-sm font-medium transition-[background-color,color] ${!isInspectMode ? "bg-white text-zinc-900" : "text-zinc-600 hover:text-zinc-900"
                                     }`}
                             >
                                 Preview
                             </button>
                             <button
                                 onClick={() => setIsInspectMode(true)}
-                                className={`px-4 py-2 rounded-full text-sm font-medium flex items-center gap-2 transition-all ${isInspectMode ? "bg-blue-50 text-blue-700 border border-blue-300" : "text-zinc-600 hover:text-zinc-900"
+                                className={`px-4 py-2 rounded-full text-sm font-medium flex items-center gap-2 transition-[background-color,color,border-color] ${isInspectMode ? "bg-blue-50 text-blue-700 border border-blue-300" : "text-zinc-600 hover:text-zinc-900"
                                     }`}
                             >
                                 <Ruler className="w-4 h-4" />
@@ -109,7 +109,7 @@ export function ComponentRedlines() {
                                     <ShieldCheck className="w-6 h-6" />
                                 </div>
                                 <div className="space-y-1">
-                                    <h4 className="text-emerald-700 font-bold">WCAG 2.2 AAA Compliant</h4>
+                                    <h4 className="text-emerald-700 font-medium">WCAG 2.2 AAA compliant</h4>
                                     <p className="text-sm text-emerald-700 leading-relaxed">
                                         Automated checks ensure <span className="font-semibold">4.5:1 contrast</span> and
                                         <span className="font-semibold"> 44px touch targets</span> on all interactive elements.
@@ -125,10 +125,10 @@ export function ComponentRedlines() {
                                     <Zap className="w-6 h-6" />
                                 </div>
                                 <div className="space-y-1">
-                                    <h4 className="text-purple-700 font-bold">Development Velocity</h4>
-                                    <div className="text-3xl font-bold text-zinc-900">42% <span className="text-lg font-normal text-purple-700">faster</span></div>
+                                    <h4 className="text-purple-700 font-medium">Development velocity</h4>
+                                    <div className="text-3xl font-semibold text-zinc-900">28 <span className="text-lg font-normal text-purple-700">components</span></div>
                                     <p className="text-sm text-purple-600">
-                                        Reduction in UI dev time after implementing the tokenized system.
+                                        Assembled from tokens instead of rebuilt per team. Builds got faster; I never instrumented it properly, so there is no number here.
                                     </p>
                                 </div>
                             </div>
@@ -162,11 +162,11 @@ function MockAINode({ isInspectMode, onHover }: { isInspectMode: boolean, onHove
                         <Zap className="w-5 h-5" />
                     </div>
                     <div>
-                        <h3 className="text-zinc-900 font-medium">Text Analysis</h3>
+                        <h3 className="text-zinc-900 font-medium">Text analysis</h3>
                         <p className="text-xs text-zinc-500">v2.1.0 • Stable</p>
                     </div>
                 </div>
-                <div className="px-2 py-1 bg-emerald-500/10 text-emerald-400 text-[10px] uppercase tracking-wider font-bold rounded border border-emerald-500/20">
+                <div className="px-2 py-1 bg-emerald-500/10 text-emerald-400 text-[11px] uppercase tracking-wider font-semibold rounded border border-emerald-500/20">
                     Active
                 </div>
             </div>
@@ -176,7 +176,7 @@ function MockAINode({ isInspectMode, onHover }: { isInspectMode: boolean, onHove
                 onMouseEnter={(e) => { e.stopPropagation(); onHover("body"); }}
                 onMouseLeave={(e) => { e.stopPropagation(); onHover("container"); }}
             >
-                {isInspectMode && <div className="absolute left-6 top-6 bottom-6 w-[1px] bg-pink-500/50"><span className="absolute left-1 top-1/2 -translate-y-1/2 bg-pink-500 text-[10px] text-zinc-900 px-1">24px</span></div>}
+                {isInspectMode && <div className="absolute left-6 top-6 bottom-6 w-[1px] bg-pink-500/50"><span className="absolute left-1 top-1/2 -translate-y-1/2 bg-pink-500 text-[11px] text-zinc-900 px-1">24px</span></div>}
                 {isInspectMode && <div className="absolute right-6 top-6 bottom-6 w-[1px] bg-pink-500/50"></div>}
 
                 <div className="flex gap-2 relative">
@@ -234,19 +234,19 @@ function RedlineOverlay({ type, value, className }: { type: string, value: strin
             {type === 'padding' && (
                 <>
                     <div className="absolute inset-0 border border-blue-500/30 bg-blue-500/5" />
-                    <span className="absolute top-1 left-1 bg-blue-500 text-[9px] text-zinc-900 px-1 rounded-sm">{value}</span>
+                    <span className="absolute top-1 left-1 bg-blue-500 text-[11px] text-zinc-900 px-1 rounded-sm">{value}</span>
                 </>
             )}
             {type === 'size' && (
                 <div className="absolute -right-2 top-1/2 -translate-y-1/2 translate-x-full pl-2 flex items-center">
-                    <span className="bg-pink-500 text-[10px] text-zinc-900 px-1.5 py-0.5 rounded">{value}</span>
+                    <span className="bg-pink-500 text-[11px] text-zinc-900 px-1.5 py-0.5 rounded">{value}</span>
                     <div className="w-2 h-[1px] bg-pink-500 absolute left-0" />
                 </div>
             )}
             {type === 'target' && (
                 <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 translate-y-full pt-1 flex flex-col items-center">
                     <div className="h-2 w-[1px] bg-red-500" />
-                    <span className="bg-red-500 text-[10px] text-zinc-900 px-1.5 py-0.5 rounded whitespace-nowrap">{value}</span>
+                    <span className="bg-red-500 text-[11px] text-zinc-900 px-1.5 py-0.5 rounded whitespace-nowrap">{value}</span>
                 </div>
             )}
         </motion.div>
@@ -254,7 +254,7 @@ function RedlineOverlay({ type, value, className }: { type: string, value: strin
 }
 
 function TokenSpecs({ id }: { id: string }) {
-    const specs: Record<string, any> = {
+    const specs: Record<string, { name: string; tokens: { label: string; value: string }[] }> = {
         container: {
             name: "Surface / Card",
             tokens: [
@@ -301,9 +301,9 @@ function TokenSpecs({ id }: { id: string }) {
             key={id}
             className="space-y-4"
         >
-            <h3 className="font-semibold text-zinc-900 border-b border-zinc-200 pb-2">{data.name}</h3>
+            <h3 className="font-medium text-zinc-900 border-b border-zinc-200 pb-2">{data.name}</h3>
             <ul className="space-y-3">
-                {data.tokens.map((t: any, i: number) => (
+                {data.tokens.map((t, i) => (
                     <li key={i} className="flex justify-between items-center text-sm">
                         <span className="text-zinc-500">{t.label}</span>
                         <code className="text-blue-700 bg-blue-50 border border-blue-200 px-1.5 py-0.5 rounded text-xs font-mono">{t.value}</code>

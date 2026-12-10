@@ -14,7 +14,7 @@ interface FlowNode {
     id: string;
     type: NodeType;
     label: string;
-    icon: React.ElementType;
+    icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
     description: string;
     col: number; // layout column (0-indexed)
     row: number; // layout row within column (0-indexed)
@@ -105,7 +105,7 @@ function FlowCanvas({ useCase, activeNode, setActiveNode }: { useCase: UseCase; 
     const getNode = (id: string) => data.nodes.find(n => n.id === id)!;
 
     return (
-        <div className="relative w-full overflow-x-auto" tabIndex={0} role="region" aria-label="Interactive flow canvas">
+        <div className="product relative w-full overflow-x-auto" tabIndex={0} role="region" aria-label="Interactive flow canvas">
             <div style={{ width: CANVAS_W, height: CANVAS_H }} className="relative mx-auto">
                 {/* Dot grid */}
                 <div
@@ -160,7 +160,7 @@ function FlowCanvas({ useCase, activeNode, setActiveNode }: { useCase: UseCase; 
                         <motion.div
                             key={`${node.id}-${useCase}`}
                             className={cn(
-                                "absolute flex items-center gap-2.5 p-2.5 pr-4 rounded-xl cursor-pointer transition-all duration-200 z-10 w-[164px] will-change-transform",
+                                "absolute flex items-center gap-2.5 p-2.5 pr-4 rounded-xl cursor-pointer transition-[scale,box-shadow] duration-200 z-10 w-[164px] will-change-transform",
                                 s.card,
                                 isActive && "scale-105 ring-2 ring-purple-300/60"
                             )}
@@ -176,8 +176,8 @@ function FlowCanvas({ useCase, activeNode, setActiveNode }: { useCase: UseCase; 
                                 <node.icon className="w-4 h-4" />
                             </div>
                             <div className="flex flex-col min-w-0">
-                                <span className={cn("text-[9px] uppercase tracking-wider font-bold px-1.5 py-0.5 rounded w-fit mb-0.5", s.badge)}>{node.type}</span>
-                                <span className="font-bold text-xs text-zinc-900 leading-tight">{node.label}</span>
+                                <span className={cn("text-[11px] uppercase tracking-wider font-semibold px-1.5 py-0.5 rounded w-fit mb-0.5", s.badge)}>{node.type}</span>
+                                <span className="font-semibold text-xs text-zinc-900 leading-tight">{node.label}</span>
                             </div>
                         </motion.div>
                     );
@@ -195,7 +195,7 @@ export function FlowPreview() {
     const activeNodeData = data.nodes.find(n => n.id === activeNode);
 
     return (
-        <section className="py-24 px-6 bg-zinc-50 border-t border-zinc-100">
+        <section className="py-24 md:py-32 px-6 bg-zinc-50 border-t border-zinc-100">
             <div className="container mx-auto max-w-6xl">
 
                 {/* Chapter label */}
@@ -207,7 +207,7 @@ export function FlowPreview() {
                 </div>
 
                 <div className="mb-6">
-                    <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-zinc-900 mb-3">
+                    <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-zinc-900 mb-3">
                         The Flow Builder
                     </h2>
                     <p className="text-lg text-zinc-600 font-medium max-w-2xl">
@@ -222,16 +222,15 @@ export function FlowPreview() {
                     viewport={{ once: true }}
                     className="rounded-2xl bg-zinc-900 p-5 mb-8 flex flex-col md:flex-row md:items-center gap-4 relative overflow-hidden"
                 >
-                    <div className="absolute right-0 top-0 bottom-0 w-80 bg-gradient-to-l from-indigo-600/20 to-transparent pointer-events-none" />
                     <div className="flex-1 relative z-10">
                         <p className="text-white font-medium text-sm leading-relaxed">
-                            <span className="text-indigo-400 font-bold">Scenario: </span>
+                            <span className="text-indigo-400 font-semibold">Scenario: </span>
                             {data.story}
                         </p>
                     </div>
                     <div className="flex items-center gap-3 shrink-0 relative z-10 bg-white/10 rounded-xl px-5 py-3 border border-white/10">
                         <div>
-                            <div className="text-white font-black text-2xl">{data.metric}</div>
+                            <div className="text-white font-semibold text-2xl tabular-nums">{data.metric}</div>
                             <div className="text-zinc-600 text-xs font-medium">{data.metricLabel}</div>
                         </div>
                     </div>
@@ -243,7 +242,7 @@ export function FlowPreview() {
                         <button
                             key={key}
                             onClick={() => { setActiveCase(key); setActiveNode(null); }}
-                            className={`px-5 py-2 rounded-lg text-sm font-bold transition-all duration-300 ${activeCase === key
+                            className={`px-5 py-2 rounded-lg text-sm font-semibold transition-[background-color,color,box-shadow,border-color] duration-300 ${activeCase === key
                                 ? "bg-white text-zinc-900 shadow-sm border border-zinc-200"
                                 : "text-zinc-600 hover:text-zinc-800"
                                 }`}
@@ -319,13 +318,13 @@ export function FlowPreview() {
                     className="mt-6 rounded-2xl border border-zinc-200 bg-white p-5 flex flex-col md:flex-row md:items-center justify-between gap-4"
                 >
                     <p className="text-sm text-zinc-600 font-medium max-w-xl">
-                        <span className="font-bold text-zinc-900">Design impact:</span> This single canvas replaced the need for 3 manual approval processes. The visual programming model tested at a <span className="font-bold text-purple-700">92% task-completion rate</span> vs 41% for the previous text-config interface.
+                        <span className="font-semibold text-zinc-900">Design impact:</span> This single canvas replaced the need for 3 manual approval processes. The visual programming model tested at a <span className="font-semibold text-purple-700">92% task-completion rate</span> vs 41% for the previous text-config interface.
                     </p>
                     <div className="flex items-center gap-2 shrink-0">
-                        <span className="text-2xl font-black text-zinc-900">92%</span>
+                        <span className="text-2xl font-semibold text-zinc-900">92%</span>
                         <span className="text-xs text-zinc-600 font-medium leading-tight">task completion<br />rate (usability test)</span>
                         <ArrowRight className="w-4 h-4 text-zinc-300" />
-                        <span className="text-2xl font-black text-zinc-900">41%</span>
+                        <span className="text-2xl font-semibold text-zinc-900">41%</span>
                         <span className="text-xs text-zinc-600 font-medium leading-tight">before<br />redesign</span>
                     </div>
                 </motion.div>

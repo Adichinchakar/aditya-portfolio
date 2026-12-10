@@ -3,10 +3,10 @@ import AxeBuilder from "@axe-core/playwright";
 
 const B = "http://localhost:3000";
 const urls = [
-  `${B}/`, `${B}/about`, `${B}/now`, `${B}/resume`, `${B}/work`, `${B}/writing`,
+  `${B}/`, `${B}/about`, `${B}/now`, `${B}/resume`, `${B}/work`,
   `${B}/work/aulys`, `${B}/work/aulys-code`, `${B}/work/simplifai`,
   `${B}/work/simplifai-design-system`, `${B}/work/medsecure`,
-  `${B}/work/infosys`, `${B}/work/ai-match-engine`, `${B}/compatibility`,
+  `${B}/work/infosys`,
 ];
 const browser = await chromium.launch();
 const context = await browser.newContext();

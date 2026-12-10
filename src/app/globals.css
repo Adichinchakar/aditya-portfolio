@@ -249,21 +249,6 @@ h6 {
   background: var(--color-zinc-400);
 }
 
-/* Dark scrollbar for AgentConsole terminal */
-.custom-scrollbar::-webkit-scrollbar {
-  width: 4px;
-}
-.custom-scrollbar::-webkit-scrollbar-track {
-  background: transparent;
-}
-.custom-scrollbar::-webkit-scrollbar-thumb {
-  background: #3f3f46; /* zinc-700 */
-  border-radius: 9999px;
-}
-.custom-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: #52525b; /* zinc-600 */
-}
-
 /* Code blocks */
 code,
 pre {
@@ -292,16 +277,6 @@ html.lenis body {
   pointer-events: none;
 }
 
-@keyframes marquee {
-  0% {
-    transform: translateX(0);
-  }
-
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
 @keyframes scan {
   0% { transform: translateY(-100%); }
   50% { transform: translateY(100%); }
@@ -311,10 +286,6 @@ html.lenis body {
 @keyframes dash {
   0% { stroke-dashoffset: 8; }
   100% { stroke-dashoffset: 0; }
-}
-
-.animate-marquee {
-  animation: marquee 35s linear infinite;
 }
 
 .pattern-grid {
@@ -337,11 +308,6 @@ html.lenis body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-
-  /* Stop marquee scrolling */
-  .animate-marquee {
-    animation: none !important;
   }
 
   /* Stop lenis smooth scrolling */

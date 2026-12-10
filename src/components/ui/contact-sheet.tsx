@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "@/lib/motion";
 import * as Dialog from "@radix-ui/react-dialog";
 import { X, Mail, Calendar, ArrowRight, ExternalLink } from "lucide-react";
@@ -13,6 +13,12 @@ interface ContactSheetProps {
 
 export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
     const [mounted, setMounted] = useState(false);
+    // Opened from header buttons, not a Radix trigger. Layout effects run before Radix moves
+    // focus into the sheet, so this still sees the button that opened it.
+    const returnFocusTo = useRef<HTMLElement | null>(null);
+    useLayoutEffect(() => {
+        if (isOpen) returnFocusTo.current = document.activeElement as HTMLElement | null;
+    }, [isOpen]);
 
     useEffect(() => {
         setMounted(true);
@@ -43,7 +49,16 @@ export function ContactSheet({ isOpen, onClose }: ContactSheetProps) {
                     />
 
                     {/* Sliding Panel */}
-                    <Dialog.Content asChild forceMount aria-modal="true" aria-describedby={undefined}>
+                    <Dialog.Content
+                        asChild
+                        forceMount
+                        aria-modal="true"
+                        aria-describedby={undefined}
+                        onCloseAutoFocus={(e) => {
+                            e.preventDefault();
+                            returnFocusTo.current?.focus();
+                        }}
+                    >
                     <motion.div
                         initial={{ x: "100%" }}
                         animate={{ x: 0 }}

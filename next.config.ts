@@ -12,14 +12,13 @@ const nextConfig: NextConfig = {
   images: {
     qualities: [75, 90, 95],
   },
-  // Off the site since R1 (2026-11-26). Files kept until deletion is approved.
-  // Temporary (307) so the routes can return without cached permanent redirects.
+  // Removed from the site (R1, 2026-11-26; code deleted 2026-12). Permanent so old links settle.
   async redirects() {
     return [
-      { source: "/writing", destination: "/", permanent: false },
-      { source: "/writing/:slug*", destination: "/", permanent: false },
-      { source: "/compatibility", destination: "/", permanent: false },
-      { source: "/work/ai-match-engine", destination: "/work", permanent: false },
+      { source: "/writing", destination: "/", permanent: true },
+      { source: "/writing/:slug*", destination: "/", permanent: true },
+      { source: "/compatibility", destination: "/", permanent: true },
+      { source: "/work/ai-match-engine", destination: "/work", permanent: true },
     ];
   },
   async headers() {

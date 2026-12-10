@@ -7,8 +7,7 @@ export default function robots(): MetadataRoute.Robots {
             {
                 userAgent: "*",
                 allow: "/",
-                // /dashboard is an unlinked demo kept for reference only.
-                disallow: ["/api/", "/_next/", "/dashboard"],
+                disallow: ["/_next/"],
             },
         ],
         sitemap: `${SITE_URL}/sitemap.xml`,
